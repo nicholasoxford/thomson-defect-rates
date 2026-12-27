@@ -1,0 +1,2865 @@
+ZIP and companion verified. All 771 members match the expanded tree.
+732 modules, acyclic imports, 731 in the conclusion's import closure.
+No flagged constructs in proof sources. This is not a kernel check.
+info: downloading https://releases.lean-lang.org/lean4/v4.35.0/lean-4.35.0-linux.tar.zst
+info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.35.0
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision '56a005855ea17e0b0958f73ec801ae140b0a1679' from https://github.com/leanprover-community/mathlib4.git
+info: mathlib: checking out revision '56a005855ea17e0b0958f73ec801ae140b0a1679'
+info: plausible: materializing new dependency
+info: plausible: fetching revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04'
+info: aesop: materializing new dependency
+info: aesop: fetching revision '4a174c490d8707121c4a9290800489f105d85e07' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '4a174c490d8707121c4a9290800489f105d85e07'
+info: Qq: materializing new dependency
+info: Qq: fetching revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8'
+info: batteries: materializing new dependency
+info: batteries: fetching revision '66e469188fe07963e5cf666c7d4433f45b8131c5' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '66e469188fe07963e5cf666c7d4433f45b8131c5'
+info: Cli: materializing new dependency
+info: Cli: fetching revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8'
+✔ [1/5] Built Cache.Cli (282ms)
+✔ [3/8] Built Cache.Lean (338ms)
+✔ [5/8] Built Batteries.Tactic.OpenPrivate (768ms)
+✔ [6/12] Built Cache.IO (1.2s)
+✔ [7/12] Built Cache.Hashing (539ms)
+✔ [8/12] Built Cache.Env (282ms)
+✔ [9/12] Built Cache.Infra (306ms)
+✔ [10/12] Built Cache.Location (375ms)
+✔ [11/15] Built Cache.Requests (1.5s)
+✔ [12/19] Built Cache.Marker (326ms)
+✔ [13/20] Built Cache.Upload.Curl (339ms)
+✔ [14/20] Built Cache.Upload.Rclone (396ms)
+✔ [16/42] Built Cache.Upload.Azure (329ms)
+✔ [17/42] Built Cache.Query (440ms)
+✔ [18/42] Built Cache.Upload.S3 (421ms)
+✔ [19/42] Built Cache.Cli:c.o (138ms)
+✔ [20/42] Built Cache.Lean:c.o (166ms)
+✔ [21/42] Built Batteries.Tactic.OpenPrivate:c.o (1.1s)
+✔ [22/42] Built Cache.IO:c.o (1.6s)
+✔ [23/42] Built Cache.Hashing:c.o (572ms)
+✔ [24/42] Built Cache.Env:c.o (166ms)
+✔ [25/42] Built Cache.Infra:c.o (186ms)
+✔ [26/42] Built Cache.Location:c.o (247ms)
+✔ [27/42] Built Cache.Requests:c.o (2.5s)
+✔ [28/42] Built Cache.Marker:c.o (150ms)
+✔ [29/42] Built Cache.Upload.Curl:c.o (203ms)
+✔ [30/42] Built Cache.Upload.Azure:c.o (151ms)
+✔ [31/42] Built Cache.Upload.Rclone:c.o (253ms)
+✔ [32/42] Built Cache.Query:c.o (279ms)
+✔ [33/42] Built Cache.Upload.S3:c.o (296ms)
+✔ [34/42] Built Cache.Warning (442ms)
+✔ [35/42] Built Cache.Upload.Defs (343ms)
+✔ [36/42] Built Cache.Warning:c.o (316ms)
+✔ [37/42] Built Cache.Upload.Defs:c.o (178ms)
+✔ [38/42] Built Cache.Upload (317ms)
+✔ [39/42] Built Cache.Upload:c.o (120ms)
+✔ [40/42] Built Cache.Main (838ms)
+✔ [41/42] Built Cache.Main:c.o (991ms)
+✔ [42/42] Built cache:exe (620ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 9031 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/9031 = 0%, 219 KB/s]Downloaded: 141 file(s) [attempted 141/9031 = 1%, 724 KB/s]Downloaded: 287 file(s) [attempted 287/9031 = 3%, 1226 KB/s]Downloaded: 425 file(s) [attempted 425/9031 = 4%, 836 KB/s]Downloaded: 536 file(s) [attempted 536/9031 = 5%, 647 KB/s]Downloaded: 671 file(s) [attempted 671/9031 = 7%, 2961 KB/s]Downloaded: 797 file(s) [attempted 797/9031 = 8%, 1284 KB/s]Downloaded: 907 file(s) [attempted 907/9031 = 10%, 1245 KB/s]Downloaded: 1015 file(s) [attempted 1015/9031 = 11%, 3731 KB/s]Downloaded: 1175 file(s) [attempted 1175/9031 = 13%, 3411 KB/s]Downloaded: 1244 file(s) [attempted 1244/9031 = 13%, 1287 KB/s]Downloaded: 1380 file(s) [attempted 1380/9031 = 15%, 1370 KB/s]Downloaded: 1483 file(s) [attempted 1483/9031 = 16%, 2328 KB/s]Downloaded: 1626 file(s) [attempted 1626/9031 = 18%, 1045 KB/s]Downloaded: 1737 file(s) [attempted 1737/9031 = 19%, 7962 KB/s]Downloaded: 1908 file(s) [attempted 1908/9031 = 21%, 3040 KB/s]Downloaded: 2000 file(s) [attempted 2000/9031 = 22%, 711 KB/s]Downloaded: 2134 file(s) [attempted 2134/9031 = 23%, 1060 KB/s]Downloaded: 2251 file(s) [attempted 2251/9031 = 24%, 1070 KB/s]Downloaded: 2392 file(s) [attempted 2392/9031 = 26%, 643 KB/s]Downloaded: 2494 file(s) [attempted 2494/9031 = 27%, 22622 KB/s]Downloaded: 2632 file(s) [attempted 2632/9031 = 29%, 3936 KB/s]Downloaded: 2738 file(s) [attempted 2738/9031 = 30%, 2237 KB/s]Downloaded: 2889 file(s) [attempted 2889/9031 = 31%, 5092 KB/s]Downloaded: 3018 file(s) [attempted 3018/9031 = 33%, 136 KB/s]Downloaded: 3152 file(s) [attempted 3152/9031 = 34%, 1223 KB/s]Downloaded: 3285 file(s) [attempted 3285/9031 = 36%, 1126 KB/s]Downloaded: 3410 file(s) [attempted 3410/9031 = 37%, 2216 KB/s]Downloaded: 3518 file(s) [attempted 3518/9031 = 38%, 4223 KB/s]Downloaded: 3596 file(s) [attempted 3596/9031 = 39%, 1003 KB/s]Downloaded: 3717 file(s) [attempted 3717/9031 = 41%, 1601 KB/s]Downloaded: 3850 file(s) [attempted 3850/9031 = 42%, 1606 KB/s]Downloaded: 3966 file(s) [attempted 3966/9031 = 43%, 1692 KB/s]Downloaded: 4103 file(s) [attempted 4103/9031 = 45%, 2983 KB/s]Downloaded: 4251 file(s) [attempted 4251/9031 = 47%, 2279 KB/s]Downloaded: 4349 file(s) [attempted 4349/9031 = 48%, 197 KB/s]Downloaded: 4511 file(s) [attempted 4511/9031 = 49%, 2850 KB/s]Downloaded: 4708 file(s) [attempted 4708/9031 = 52%, 3362 KB/s]Downloaded: 4785 file(s) [attempted 4785/9031 = 52%, 407 KB/s]Downloaded: 4909 file(s) [attempted 4909/9031 = 54%, 1896 KB/s]Downloaded: 5039 file(s) [attempted 5039/9031 = 55%, 3063 KB/s]Downloaded: 5165 file(s) [attempted 5165/9031 = 57%, 2300 KB/s]Downloaded: 5325 file(s) [attempted 5325/9031 = 58%, 1139 KB/s]Downloaded: 5478 file(s) [attempted 5478/9031 = 60%, 1996 KB/s]Downloaded: 5636 file(s) [attempted 5636/9031 = 62%, 4461 KB/s]Downloaded: 5745 file(s) [attempted 5745/9031 = 63%, 6253 KB/s]Downloaded: 5896 file(s) [attempted 5896/9031 = 65%, 1421 KB/s]Downloaded: 5963 file(s) [attempted 5963/9031 = 66%, 1392 KB/s]Downloaded: 6116 file(s) [attempted 6116/9031 = 67%, 2062 KB/s]Downloaded: 6264 file(s) [attempted 6264/9031 = 69%, 1692 KB/s]Downloaded: 6429 file(s) [attempted 6429/9031 = 71%, 486 KB/s]Downloaded: 6594 file(s) [attempted 6594/9031 = 73%, 1943 KB/s]Downloaded: 6735 file(s) [attempted 6735/9031 = 74%, 6967 KB/s]Downloaded: 6890 file(s) [attempted 6890/9031 = 76%, 5693 KB/s]Downloaded: 7039 file(s) [attempted 7039/9031 = 77%, 1389 KB/s]Downloaded: 7141 file(s) [attempted 7141/9031 = 79%, 4855 KB/s]Downloaded: 7239 file(s) [attempted 7239/9031 = 80%, 3783 KB/s]Downloaded: 7404 file(s) [attempted 7404/9031 = 81%, 1668 KB/s]Downloaded: 7573 file(s) [attempted 7573/9031 = 83%, 4967 KB/s]Downloaded: 7720 file(s) [attempted 7720/9031 = 85%, 987 KB/s]Downloaded: 7873 file(s) [attempted 7873/9031 = 87%, 906 KB/s]Downloaded: 8017 file(s) [attempted 8017/9031 = 88%, 545 KB/s]Downloaded: 8150 file(s) [attempted 8150/9031 = 90%, 758 KB/s]Downloaded: 8306 file(s) [attempted 8306/9031 = 91%, 1505 KB/s]Downloaded: 8401 file(s) [attempted 8401/9031 = 93%, 962 KB/s]Downloaded: 8548 file(s) [attempted 8548/9031 = 94%, 1891 KB/s]Downloaded: 8723 file(s) [attempted 8723/9031 = 96%, 1066 KB/s]Downloaded: 8894 file(s) [attempted 8894/9031 = 98%, 3604 KB/s]Downloaded: 9031 file(s) [attempted 9031/9031 = 100%, 3604 KB/s]
+Still decompressing downloaded files...
+Decompressed 9031 file(s)
+Already decompressed 9031 file(s)
+ZIP and companion verified. All 771 members match the expanded tree.
+732 modules, acyclic imports, 731 in the conclusion's import closure.
+No flagged constructs in proof sources. This is not a kernel check.
+Matched 9 dependency checkouts including Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Verified source graph and manifests. 732 modules. No proofs checked.
+1/732 Marking 1.17s elapsed=1.54s
+2/732 Coulomb 2.92s elapsed=3.30s
+3/732 LegendreBound 7.41s elapsed=7.78s
+4/732 Hexagon 4.69s elapsed=7.98s
+5/732 LocalGap 8.76s elapsed=10.30s
+6/732 LegendreProfile 3.60s elapsed=11.38s
+7/732 Order 3.44s elapsed=13.75s
+8/732 LegendreModes 2.94s elapsed=14.32s
+9/732 Upper 2.33s elapsed=16.08s
+10/732 CapProfile 4.03s elapsed=18.36s
+11/732 Existence 2.45s elapsed=18.53s
+12/732 HexMarking 3.79s elapsed=22.14s
+13/732 StrainProduct 3.79s elapsed=22.32s
+14/732 Shell 17.34s elapsed=25.32s
+15/732 Packing 3.23s elapsed=25.38s
+16/732 Energy 3.69s elapsed=29.07s
+17/732 Absorption 4.22s elapsed=29.54s
+18/732 Budget 3.41s elapsed=32.48s
+19/732 Angular 10.73s elapsed=33.05s
+20/732 Holonomy 4.70s elapsed=34.24s
+21/732 DualTest 3.36s elapsed=35.83s
+22/732 StrainCounts 3.06s elapsed=36.11s
+23/732 StrainBridge 3.77s elapsed=39.88s
+24/732 RoundCenter 6.31s elapsed=40.55s
+25/732 RadialStars 6.36s elapsed=42.20s
+26/732 HeightLaw 3.60s elapsed=44.15s
+27/732 StrainSum 4.37s elapsed=44.24s
+28/732 Flux 3.40s elapsed=47.64s
+29/732 CompetitorShell 4.71s elapsed=48.86s
+30/732 EmptyCap 8.35s elapsed=50.55s
+31/732 CompetitorFill 3.26s elapsed=52.12s
+32/732 CapLip 5.04s elapsed=52.68s
+33/732 CompetitorPartition 4.71s elapsed=56.83s
+34/732 CleanWindows 4.45s elapsed=57.13s
+35/732 FineStar 6.70s elapsed=57.25s
+36/732 CompetitorNeutral 3.13s elapsed=59.96s
+37/732 Charge 3.79s elapsed=60.92s
+38/732 Corner 5.52s elapsed=62.77s
+39/732 Neighbors 3.69s elapsed=64.60s
+40/732 CompetitorRows 4.64s elapsed=64.60s
+41/732 EdgeAngles 3.70s elapsed=66.47s
+42/732 CapLimit 3.38s elapsed=67.99s
+43/732 CompetitorHex 4.33s elapsed=68.93s
+44/732 InverseTolerance 3.92s elapsed=70.39s
+45/732 Addition 3.82s elapsed=71.81s
+46/732 CellKernel 3.57s elapsed=72.50s
+47/732 Cumulative 3.82s elapsed=74.21s
+48/732 CapEnergy 4.00s elapsed=75.81s
+49/732 CellLaw 3.31s elapsed=75.81s
+50/732 AtlasCylinder 3.99s elapsed=78.20s
+51/732 ChargedTest 2.95s elapsed=78.76s
+52/732 AtlasRounding 3.54s elapsed=79.35s
+53/732 AtlasOrientation 2.72s elapsed=82.07s
+54/732 AtlasCubic 3.87s elapsed=82.07s
+55/732 StrainFrame 4.05s elapsed=82.81s
+56/732 AtlasAngle 2.57s elapsed=84.64s
+57/732 AtlasShift 3.62s elapsed=85.69s
+58/732 AtlasBulk 5.20s elapsed=88.01s
+59/732 StrainHex 3.98s elapsed=88.62s
+60/732 CapCost 3.91s elapsed=89.60s
+61/732 AtlasChord 3.41s elapsed=91.42s
+62/732 AtlasRoot 4.64s elapsed=93.26s
+63/732 StrainGround 3.83s elapsed=93.43s
+64/732 AtlasChordSigns 4.59s elapsed=96.01s
+65/732 AtlasRootDeriv 4.53s elapsed=97.79s
+66/732 DyadicGeo 4.83s elapsed=98.26s
+67/732 AtlasChordBalance 3.81s elapsed=99.82s
+68/732 AtlasPartial 3.38s elapsed=101.64s
+69/732 CircleSix 3.88s elapsed=101.68s
+70/732 AtlasSegment 5.78s elapsed=105.60s
+71/732 DyadicGeoLocal 4.10s elapsed=105.74s
+72/732 CircleFrame 5.37s elapsed=107.05s
+73/732 AtlasEdgeChain 3.57s elapsed=109.17s
+74/732 AtlasLeafSlope 3.59s elapsed=109.33s
+75/732 CircleBand 4.15s elapsed=111.20s
+76/732 AtlasComparison 3.45s elapsed=112.78s
+77/732 AtlasTaylor 3.86s elapsed=113.04s
+78/732 AtlasBlend 3.77s elapsed=114.97s
+79/732 AtlasTaylorBounds 4.33s elapsed=117.37s
+80/732 AtlasMatched 4.78s elapsed=117.56s
+81/732 AtlasBlendChain 3.29s elapsed=118.26s
+82/732 AtlasTaylorDeriv 3.52s elapsed=120.89s
+83/732 AtlasFamily 4.09s elapsed=121.65s
+84/732 CircleNeighbors 4.72s elapsed=122.98s
+85/732 AtlasTaylorTips 3.78s elapsed=124.67s
+86/732 DyadicGeoAverage 4.44s elapsed=126.09s
+87/732 AtlasPolynomial 3.81s elapsed=128.48s
+88/732 AnalyticEnergy 5.60s elapsed=128.58s
+89/732 AtlasBlendProduct 3.13s elapsed=129.22s
+90/732 AnalyticEnergyExpansion 3.12s elapsed=131.70s
+91/732 AtlasPolynomialNorm 3.25s elapsed=131.73s
+92/732 AtlasCutoff 4.02s elapsed=133.24s
+93/732 AtlasScaleNorm 3.73s elapsed=135.46s
+94/732 DyadicGeoModes 3.99s elapsed=135.69s
+95/732 CircleCount 3.17s elapsed=136.41s
+96/732 AtlasBlendLocal 2.60s elapsed=138.30s
+97/732 AtlasDyadicChain 3.33s elapsed=138.79s
+98/732 AtlasBlendBound 3.37s elapsed=139.78s
+99/732 HoleMeanCore 3.47s elapsed=141.77s
+100/732 AtlasFiber 3.31s elapsed=145.08s
+101/732 SphericalCrystallization.FastIntervals 6.68s elapsed=145.47s
+102/732 SphericalCrystallization.External.Triangular.Basic 6.23s elapsed=146.01s
+103/732 AtlasMixedBox 2.81s elapsed=147.89s
+104/732 HoleMeanMoments 3.56s elapsed=149.03s
+105/732 AtlasBlendPull 3.04s elapsed=150.94s
+106/732 AtlasSubdivision 3.72s elapsed=152.74s
+107/732 CircleArea 4.91s elapsed=155.85s
+108/732 DyadicGeoShell 6.15s elapsed=158.89s
+109/732 AtlasTwoScale 5.46s elapsed=161.31s
+110/732 AtlasCoords 4.92s elapsed=163.82s
+111/732 AnalyticEnergyTransfer 5.64s elapsed=166.95s
+112/732 Arc 4.55s elapsed=168.37s
+113/732 ZonalDistinctDiff 4.12s elapsed=171.08s
+114/732 CirclePenalty 5.47s elapsed=173.84s
+115/732 AtlasChainScale 4.39s elapsed=175.46s
+116/732 DyadicGeoCircles 4.39s elapsed=178.24s
+117/732 AnalyticEnergyHoles 4.88s elapsed=180.35s
+118/732 AtlasSharedSide 4.04s elapsed=182.28s
+119/732 HoleMean 3.42s elapsed=183.76s
+120/732 AtlasBoxOpen 2.80s elapsed=186.57s
+121/732 AtlasPerturb 4.41s elapsed=186.69s
+122/732 HoleSpan 2.81s elapsed=189.38s
+123/732 AtlasBoxDeriv 4.27s elapsed=190.96s
+124/732 HoleExpansion 3.67s elapsed=193.05s
+125/732 AtlasOrientationCommon 3.32s elapsed=194.28s
+126/732 DyadicGeoCover 4.19s elapsed=197.24s
+127/732 SphericalCrystallization.External.Triangular.Certificate.WaveIntervals 51.31s elapsed=197.33s
+128/732 AtlasChainBound 3.42s elapsed=197.70s
+129/732 AnalyticEnergyAssembly 2.91s elapsed=200.60s
+130/732 ZonalDistinctRotation 3.93s elapsed=201.17s
+131/732 StrainConclusion 3.36s elapsed=203.96s
+132/732 ZonalBasis 4.02s elapsed=205.19s
+133/732 Competitor 3.61s elapsed=207.57s
+134/732 SphericalCrystallization.External.Triangular.Envelope.Basic 4.46s elapsed=209.65s
+135/732 EmailRates 3.18s elapsed=210.75s
+136/732 SphericalCrystallization.External.Triangular.Envelope.Analytic 5.07s elapsed=214.72s
+137/732 ZonalSelf 4.32s elapsed=215.08s
+138/732 ZonalDistinct 2.87s elapsed=217.59s
+139/732 AtlasSegmentPiece 3.52s elapsed=218.60s
+140/732 AtlasPotential 4.82s elapsed=223.42s
+141/732 SphericalCrystallization.External.Triangular.Schwartz.TailSpectral 6.44s elapsed=224.04s
+142/732 ZonalDiag 3.50s elapsed=226.92s
+143/732 GeoOverlap 4.04s elapsed=230.96s
+144/732 GeoStarCone 2.55s elapsed=233.51s
+145/732 SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM 7.60s elapsed=241.11s
+146/732 AtlasChainPotential 4.24s elapsed=245.35s
+147/732 TriangleTheta 23.43s elapsed=247.47s
+148/732 AtlasEdgePieces 4.03s elapsed=249.38s
+149/732 EmailProof 2.69s elapsed=250.16s
+150/732 GeoRotations 4.00s elapsed=253.38s
+151/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes 5.47s elapsed=255.63s
+152/732 SphericalCrystallization.External.Triangular.Construction.PeriodicJets 4.82s elapsed=258.19s
+153/732 SphericalCrystallization.External.Triangular.Auxiliary.IntegralBounds 5.28s elapsed=260.91s
+154/732 GeoStarOrientation 4.11s elapsed=262.30s
+155/732 GeoStarLabels 3.85s elapsed=266.15s
+156/732 SphericalCrystallization.External.Triangular.Certificate.WaveExpData 69.15s elapsed=266.48s
+157/732 SphericalCrystallization.External.Triangular.Schwartz.SpectralEnvelope 5.82s elapsed=266.73s
+158/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopeWaves 7.48s elapsed=274.21s
+159/732 SphericalCrystallization.External.Triangular.Construction.TailEnumeration 8.16s elapsed=274.32s
+160/732 SphericalCrystallization.External.Triangular.Certificate.WaveJetsData 14.92s elapsed=281.40s
+161/732 SphericalCrystallization.External.Triangular.Certificate.JetMatrix 21.18s elapsed=302.59s
+162/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm2 5.23s elapsed=307.83s
+163/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm1 5.37s elapsed=313.19s
+164/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiC 40.56s elapsed=314.88s
+165/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm0 5.60s elapsed=318.79s
+166/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiD 47.57s elapsed=321.78s
+167/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorms 4.85s elapsed=323.64s
+168/732 SphericalCrystallization.External.Triangular.Envelope.JetEnvelopeAnalytic 4.64s elapsed=326.42s
+169/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopeSumsBase 4.43s elapsed=328.07s
+170/732 GeoLatitudeFrame 3.80s elapsed=330.23s
+171/732 GeoWeakTests 6.15s elapsed=334.21s
+172/732 AtlasSidePotential 4.12s elapsed=334.34s
+173/732 AtlasSidePlateau 4.16s elapsed=338.51s
+174/732 GeoStarBall 5.08s elapsed=339.29s
+175/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiB 26.23s elapsed=341.11s
+176/732 GeoStarChart 2.81s elapsed=342.10s
+177/732 GeoForms 4.79s elapsed=343.30s
+178/732 GeoLatitudeOrbit 3.22s elapsed=345.32s
+179/732 SphericalCrystallization.External.Triangular.Envelope.TailEnvelopeSeries 5.25s elapsed=348.54s
+180/732 SphericalCrystallization.External.Triangular.Construction.TailJetVector 5.44s elapsed=350.76s
+181/732 SphericalCrystallization.External.Triangular.Envelope.EnvelopeSums 10.79s elapsed=351.90s
+182/732 GeoStarGlue 1.49s elapsed=352.25s
+183/732 SphericalCrystallization.External.Triangular.Auxiliary.MatrixNorm 5.54s elapsed=354.08s
+184/732 GeoStarCocycle 2.98s elapsed=355.23s
+185/732 SphericalCrystallization.External.Triangular.Envelope.KernelBounds 5.76s elapsed=357.66s
+186/732 SphericalCrystallization.External.Triangular.Certificate.MatrixInterval 4.47s elapsed=358.56s
+187/732 GeoLatitude 3.50s elapsed=358.73s
+188/732 AtlasSideTranslation 2.43s elapsed=360.99s
+189/732 GeoFlux 4.46s elapsed=362.13s
+190/732 GeoLayer 3.05s elapsed=364.04s
+191/732 SphericalCrystallization.External.Triangular.Construction.L1Kernel 6.91s elapsed=365.64s
+192/732 GeoPhase 3.79s elapsed=365.92s
+193/732 AtlasSideDisk 4.07s elapsed=368.11s
+194/732 GeoVelocity 2.99s elapsed=368.91s
+195/732 GeoBoundary 2.43s elapsed=370.55s
+196/732 SphericalCrystallization.External.Triangular.Construction.L1Matrix 7.28s elapsed=372.93s
+197/732 SphericalCrystallization.External.Triangular.Construction.Repetition 6.22s elapsed=376.77s
+198/732 GeoStarContinuous 4.52s elapsed=377.45s
+199/732 GeoFaceJet 3.90s elapsed=381.36s
+200/732 SphericalCrystallization.External.Triangular.Construction.RepetitionBound 5.38s elapsed=382.15s
+201/732 GeoCharts 2.72s elapsed=384.07s
+202/732 GeoPolar 3.04s elapsed=385.19s
+203/732 AtlasInlet 3.67s elapsed=387.75s
+204/732 GeoDistortion 4.51s elapsed=389.70s
+205/732 AtlasLeafChart 3.84s elapsed=391.59s
+206/732 GeoFaceMetric 4.34s elapsed=394.04s
+207/732 GeoDevelop 3.23s elapsed=394.81s
+208/732 SphericalCrystallization.External.Triangular.Certificate.Inverse 27.92s elapsed=396.83s
+209/732 GeoFaceAE 3.49s elapsed=397.53s
+210/732 GeoTorsion 3.22s elapsed=398.04s
+211/732 AtlasLeafMatch 3.52s elapsed=401.56s
+212/732 SphericalCrystallization.External.Triangular.Certificate.ParamInterval 6.82s elapsed=404.35s
+213/732 SphericalCrystallization.External.Triangular.Construction.BlockOperators 7.76s elapsed=404.59s
+214/732 GeoSourceKernel 5.21s elapsed=406.76s
+215/732 GeoRoundKernel 2.72s elapsed=409.49s
+216/732 SphericalCrystallization.External.Triangular.Certificate.ParamRHS 6.44s elapsed=410.79s
+217/732 SphericalCrystallization.External.Triangular.Construction.RepetitionOperators 6.79s elapsed=411.38s
+218/732 AtlasLeafClearance 4.21s elapsed=413.70s
+219/732 GeoMaps 3.51s elapsed=414.30s
+220/732 SphericalCrystallization.External.Triangular.Certificate.Param 4.24s elapsed=415.61s
+221/732 AtomicGap 3.59s elapsed=417.89s
+222/732 GeoNormalKernel 4.78s elapsed=418.48s
+223/732 GeoTangentKernel 3.49s elapsed=421.96s
+224/732 SphericalCrystallization.External.Triangular.Auxiliary.Bernstein 5.25s elapsed=423.14s
+225/732 SphericalCrystallization.External.Triangular.Certificate.Polytope 7.85s elapsed=423.47s
+226/732 HankelPlane 3.57s elapsed=425.53s
+227/732 AtlasLeafScale 3.06s elapsed=426.20s
+228/732 SphericalCrystallization.External.Triangular.Certificate.PolytopeInterval 5.07s elapsed=428.54s
+229/732 AtlasLeafFork 3.81s elapsed=430.01s
+230/732 AbelSmall 3.68s elapsed=432.22s
+231/732 AtlasScales 3.37s elapsed=433.38s
+232/732 SphericalCrystallization.External.Triangular.Certificate.ParamU 8.48s elapsed=434.01s
+233/732 AtlasDisk 3.17s elapsed=435.40s
+234/732 AtlasArea 3.09s elapsed=436.47s
+235/732 AtlasTubes 2.90s elapsed=439.37s
+236/732 AbelDiagonal 4.15s elapsed=439.55s
+237/732 SphericalCrystallization.External.Triangular.Certificate.ParamA 6.86s elapsed=440.86s
+238/732 AtlasLeafLevel 3.48s elapsed=442.85s
+239/732 SphericalCrystallization.External.Triangular.Certificate.ParamNormBase 4.46s elapsed=444.01s
+240/732 Cutoff 3.45s elapsed=444.31s
+241/732 CompactSpatial 2.98s elapsed=445.83s
+242/732 GeoChordBump 3.36s elapsed=447.67s
+243/732 GeoZeroKernel 3.74s elapsed=447.74s
+244/732 SphericalCrystallization.External.Triangular.Envelope.TargetEnvelope 6.15s elapsed=451.98s
+245/732 SphericalCrystallization.External.Triangular.Construction.Schur 4.63s elapsed=452.37s
+246/732 SphericalCrystallization.External.Triangular.Taylor.Taylor 4.80s elapsed=452.47s
+247/732 SphericalCrystallization.External.Triangular.Taylor.TaylorPhase 4.69s elapsed=457.16s
+248/732 SphericalCrystallization.External.Triangular.Certificate.TargetInterval 9.27s elapsed=461.25s
+249/732 SphericalCrystallization.External.Triangular.Construction.ConcreteSchur 8.95s elapsed=461.33s
+250/732 GeoBumpMass 4.90s elapsed=462.06s
+251/732 HankelCutoff 3.57s elapsed=464.83s
+252/732 AtlasLeafAtlas 2.87s elapsed=464.93s
+253/732 SphericalCrystallization.External.Triangular.Certificate.ParamNorm 6.10s elapsed=467.43s
+254/732 AtlasArcs 3.26s elapsed=468.09s
+255/732 AtlasNetwork 4.02s elapsed=472.10s
+256/732 GeoDiskMoment 4.76s elapsed=472.20s
+257/732 SphericalCrystallization.External.Triangular.Certificate.ParamActual 7.54s elapsed=472.47s
+258/732 AtlasLeafGrid 3.06s elapsed=475.17s
+259/732 GeoGreen 4.46s elapsed=476.66s
+260/732 RadialJet 3.77s elapsed=478.94s
+261/732 SphericalCrystallization.External.Triangular.Construction.ActualCorrection 8.48s elapsed=480.95s
+262/732 GeoBumpScale 5.02s elapsed=481.68s
+263/732 SphericalCrystallization.External.Triangular.Taylor.TaylorExp10 22.49s elapsed=503.44s
+264/732 SphericalCrystallization.External.Triangular.Taylor.TaylorExp11 24.81s elapsed=503.75s
+265/732 SphericalCrystallization.External.Triangular.Taylor.TaylorExp01 23.98s elapsed=505.66s
+266/732 SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes 4.85s elapsed=508.59s
+267/732 SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorIdentity 5.60s elapsed=511.26s
+268/732 SphericalCrystallization.External.Triangular.Schwartz.InputCLM 6.28s elapsed=514.87s
+269/732 SphericalCrystallization.External.Triangular.Schwartz.FourierCLM 7.19s elapsed=518.45s
+270/732 CompactQ 4.27s elapsed=519.14s
+271/732 CompactPair 2.49s elapsed=521.63s
+272/732 GeoKernelBounds 3.07s elapsed=524.70s
+273/732 SphericalCrystallization.External.Triangular.Taylor.WaveFunction 8.46s elapsed=526.91s
+274/732 SphericalCrystallization.External.Triangular.Taylor.TaylorExp00 25.50s elapsed=528.94s
+275/732 RadialSegment 3.79s elapsed=530.70s
+276/732 SphericalCrystallization.External.Triangular.Construction.ActualInput 6.59s elapsed=531.29s
+277/732 SphericalCrystallization.External.Triangular.Taylor.TaylorExp 4.31s elapsed=533.25s
+278/732 JetFlux 3.94s elapsed=534.64s
+279/732 GeoGreenDisk 5.99s elapsed=537.28s
+280/732 AtlasSeam 3.65s elapsed=538.29s
+281/732 AtlasLeafNeighbor 5.43s elapsed=538.68s
+282/732 AtlasDepth 2.45s elapsed=540.75s
+283/732 CompactPolar 3.67s elapsed=540.95s
+284/732 HankelAngular 4.01s elapsed=542.69s
+285/732 CompactAverage 2.51s elapsed=543.25s
+286/732 BesselODE 3.63s elapsed=544.59s
+287/732 GeoAxisHeight 2.77s elapsed=546.02s
+288/732 AbelBeta 3.57s elapsed=546.26s
+289/732 GeoMeridian 3.54s elapsed=548.13s
+290/732 CellMassMap 2.82s elapsed=549.09s
+291/732 GeoAxis 1.75s elapsed=549.87s
+292/732 SphericalCrystallization.External.Triangular.Taylor.VariationBound 5.55s elapsed=551.57s
+293/732 CellTileBase 3.33s elapsed=552.42s
+294/732 GeoBasis 3.73s elapsed=553.60s
+295/732 CellMass 4.11s elapsed=556.52s
+296/732 AbelBetaMap 3.74s elapsed=557.34s
+297/732 SphericalCrystallization.External.Triangular.Taylor.CoefficientSpectral 6.92s elapsed=558.49s
+298/732 CompactHankel 2.62s elapsed=559.96s
+299/732 RadialParts 4.30s elapsed=560.83s
+300/732 AtlasCuts 3.10s elapsed=561.59s
+301/732 AtlasLeafDisk 3.66s elapsed=563.62s
+302/732 GeoGreenPairs 3.56s elapsed=564.39s
+303/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave 4.45s elapsed=566.04s
+304/732 GeoBumpReference 5.51s elapsed=569.13s
+305/732 JetRamp 5.63s elapsed=570.01s
+306/732 JetCauchy 4.09s elapsed=570.12s
+307/732 AbelSecant 2.64s elapsed=572.77s
+308/732 GeoGreenTransfer 4.06s elapsed=573.19s
+309/732 GaussCore 4.27s elapsed=574.29s
+310/732 AtlasCylinderArea 3.40s elapsed=576.17s
+311/732 GeoVolumeCalc 2.61s elapsed=576.90s
+312/732 GeoStarDisk 4.14s elapsed=577.33s
+313/732 CellModular 4.46s elapsed=580.63s
+314/732 SphericalCrystallization.External.Triangular.Construction.NodeJets 4.95s elapsed=581.85s
+315/732 SphericalCrystallization.External.Triangular.Construction.FiniteJets 7.01s elapsed=584.34s
+316/732 GeoCapPath 4.21s elapsed=586.06s
+317/732 GeoReach 5.94s elapsed=586.57s
+318/732 SphericalCrystallization.Defs 3.42s elapsed=587.76s
+319/732 GoelLink 2.37s elapsed=590.13s
+320/732 GeoCollar 3.65s elapsed=590.21s
+321/732 SphericalCrystallization.External.Triangular.Construction.DirectWaveJets 6.49s elapsed=592.55s
+322/732 GeoStarCompatible 2.82s elapsed=593.04s
+323/732 CellStrained 3.85s elapsed=593.98s
+324/732 GeoGnomonic 3.62s elapsed=596.18s
+325/732 AtlasCylinderBound 3.84s elapsed=596.88s
+326/732 AtomicProfile 3.20s elapsed=597.18s
+327/732 GeoWeightedKernel 2.96s elapsed=599.14s
+328/732 AbelParam 2.84s elapsed=599.72s
+329/732 AbelError 2.93s elapsed=600.11s
+330/732 TailIntegral 3.14s elapsed=602.28s
+331/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave116 19.15s elapsed=618.87s
+332/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave115 19.39s elapsed=619.50s
+333/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave114 17.91s elapsed=620.19s
+334/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave111 17.28s elapsed=637.47s
+335/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave112 18.27s elapsed=637.77s
+336/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave113 19.15s elapsed=638.02s
+337/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave110 17.87s elapsed=655.34s
+338/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave106 18.54s elapsed=656.31s
+339/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave105 19.09s elapsed=657.11s
+340/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave103 16.52s elapsed=672.82s
+341/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave104 18.66s elapsed=674.00s
+342/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave102 18.10s elapsed=675.20s
+343/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave101 17.51s elapsed=690.33s
+344/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave100 17.34s elapsed=691.34s
+345/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave016 18.45s elapsed=693.65s
+346/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave015 17.81s elapsed=708.14s
+347/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave014 18.80s elapsed=710.14s
+348/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave013 17.27s elapsed=710.93s
+349/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave012 18.42s elapsed=726.56s
+350/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave011 17.58s elapsed=727.72s
+351/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave010 19.75s elapsed=730.68s
+352/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave006 24.64s elapsed=751.20s
+353/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave005 26.71s elapsed=754.43s
+354/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave004 27.17s elapsed=757.85s
+355/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave003 26.78s elapsed=777.98s
+356/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave002 26.33s elapsed=780.76s
+357/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave001 25.49s elapsed=783.33s
+358/732 GeoGreenBlend 4.24s elapsed=785.00s
+359/732 AtlasWire 3.91s elapsed=787.24s
+360/732 AtlasBatch 3.53s elapsed=788.53s
+361/732 HankelTransfer 2.89s elapsed=790.14s
+362/732 AbelTriangle 2.77s elapsed=792.90s
+363/732 SphericalCrystallization.External.Triangular.Construction.NormalizedJets 5.56s elapsed=794.09s
+364/732 MehlerChange 3.84s elapsed=797.93s
+365/732 CellTile 6.34s elapsed=799.24s
+366/732 Mehler 3.72s elapsed=801.65s
+367/732 HankelGaussian 3.55s elapsed=802.80s
+368/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave000 25.63s elapsed=803.61s
+369/732 AbelSwap 3.12s elapsed=804.78s
+370/732 AbelFlat 3.39s elapsed=806.19s
+371/732 CellHeatTail 3.34s elapsed=806.95s
+372/732 GoelRates 3.22s elapsed=807.99s
+373/732 CellShift 3.12s elapsed=809.32s
+374/732 CellGaussianTaylor 3.97s elapsed=810.91s
+375/732 GoelWitness 3.62s elapsed=811.62s
+376/732 CellInterchange 3.34s elapsed=812.66s
+377/732 CellCancellation 3.29s elapsed=814.20s
+378/732 CellAverage 3.58s elapsed=815.20s
+379/732 AbelFlatRows 2.94s elapsed=815.60s
+380/732 MehlerRows 3.12s elapsed=817.32s
+381/732 AbelWave 3.10s elapsed=818.30s
+382/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave00 4.56s elapsed=820.16s
+383/732 GaussCoreDual 3.47s elapsed=820.79s
+384/732 AtomicHankel 2.60s elapsed=820.90s
+385/732 CellCentered 3.30s elapsed=823.46s
+386/732 AbelSquare 3.69s elapsed=824.48s
+387/732 SphericalCrystallization.External.Triangular.Construction.SpectralJetBridge 5.59s elapsed=826.49s
+388/732 AbelInject 3.18s elapsed=827.67s
+389/732 SphericalCrystallization.External.Triangular.Construction.DirectCoordinates 6.45s elapsed=829.91s
+390/732 MehlerMass 3.48s elapsed=829.96s
+391/732 AtlasWireSphere 3.56s elapsed=831.23s
+392/732 GeoGreenSegment 4.18s elapsed=834.09s
+393/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave01 4.56s elapsed=834.53s
+394/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave10 3.88s elapsed=835.11s
+395/732 TailTheorem 3.06s elapsed=837.58s
+396/732 SphericalCrystallization.External.Triangular.Taylor.TaylorWave11 3.68s elapsed=837.77s
+397/732 AbelKernel 3.23s elapsed=838.34s
+398/732 AtomicMargin 2.59s elapsed=840.93s
+399/732 AtomicOrigin 3.78s elapsed=841.55s
+400/732 GeoDyadicCut 4.43s elapsed=842.02s
+401/732 AtomicExtension 3.77s elapsed=844.71s
+402/732 GeoGnomonicJet 3.21s elapsed=844.76s
+403/732 GeoStarAnchored 3.93s elapsed=845.95s
+404/732 GoelBoth 3.67s elapsed=848.42s
+405/732 GoelDistance 4.32s elapsed=849.03s
+406/732 GaussCoreExtension 4.23s elapsed=850.18s
+407/732 AbelRows 3.45s elapsed=852.48s
+408/732 EmailMetrics 4.49s elapsed=854.66s
+409/732 CellMellin 4.17s elapsed=856.66s
+410/732 GoelExact 3.78s elapsed=858.44s
+411/732 CellEwald 3.68s elapsed=860.34s
+412/732 AbelIncrement 2.91s elapsed=861.36s
+413/732 AtomicAssembly 3.16s elapsed=863.50s
+414/732 GeoCapMetric 3.27s elapsed=864.63s
+415/732 GeoGnomonicBounds 3.39s elapsed=866.88s
+416/732 GeoDyadicWeights 3.54s elapsed=868.17s
+417/732 GeoGreenHalf 3.64s elapsed=870.53s
+418/732 AtlasWireSeam 3.47s elapsed=871.64s
+419/732 SphericalCrystallization.External.Triangular.Taylor.TaylorSpectrum 24.47s elapsed=872.90s
+420/732 ProjectionTransfer 2.66s elapsed=873.19s
+421/732 SphericalCrystallization.External.Triangular.Construction.FiniteCoordinates 5.65s elapsed=877.29s
+422/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase 4.53s elapsed=877.43s
+423/732 SphericalCrystallization.External.Triangular.Construction.SpectralProduct 6.83s elapsed=880.01s
+424/732 CellReflect 3.78s elapsed=881.20s
+425/732 AbelCurve 4.19s elapsed=881.48s
+426/732 CellFar 3.53s elapsed=883.55s
+427/732 AbelSimplex 2.57s elapsed=884.05s
+428/732 CellSmear 3.58s elapsed=884.78s
+429/732 CellQuarter 3.06s elapsed=887.12s
+430/732 CellTail 3.67s elapsed=887.21s
+431/732 AbelRestore 3.06s elapsed=887.83s
+432/732 AbelArcOrigin 2.71s elapsed=890.54s
+433/732 CellEven 3.40s elapsed=890.62s
+434/732 AbelExtend 3.58s elapsed=890.70s
+435/732 ProjectionBridge 3.22s elapsed=893.92s
+436/732 SphericalCrystallization.External.Triangular.Construction.TailCoordinates 4.02s elapsed=894.56s
+437/732 SphericalCrystallization.External.Triangular.Signs.RemainderBoxes 5.78s elapsed=896.40s
+438/732 AtlasWireCuts 4.21s elapsed=898.13s
+439/732 GeoGreenReference 4.16s elapsed=898.73s
+440/732 GeoDyadicDistance 3.43s elapsed=899.82s
+441/732 GeoDyadicBounds 4.26s elapsed=902.40s
+442/732 GeoGnomonicInverse 4.14s elapsed=902.86s
+443/732 GeoKernelMotion 3.64s elapsed=903.46s
+444/732 CellMix 2.49s elapsed=905.36s
+445/732 GoelCounts 3.34s elapsed=905.74s
+446/732 GeoKernelTransfer 3.40s elapsed=906.87s
+447/732 CellNormalize 4.66s elapsed=910.39s
+448/732 SphericalCrystallization.External.Triangular.Signs.RemainderNorm 5.11s elapsed=910.47s
+449/732 CellRotate 3.65s elapsed=910.52s
+450/732 GeoBallDomination 1.70s elapsed=912.16s
+451/732 GeoLineLip 2.47s elapsed=912.86s
+452/732 CellOrbit 2.94s elapsed=913.47s
+453/732 GeoGnomonicMeasure 3.11s elapsed=915.27s
+454/732 GeoCapLip 3.46s elapsed=916.33s
+455/732 SphericalCrystallization.External.Triangular.Signs.RemainderData6 9.70s elapsed=923.16s
+456/732 SphericalCrystallization.External.Triangular.Signs.RemainderData5 9.04s elapsed=924.31s
+457/732 SphericalCrystallization.External.Triangular.Signs.RemainderData4 8.58s elapsed=924.90s
+458/732 SphericalCrystallization.External.Triangular.Signs.RemainderData2 7.84s elapsed=932.15s
+459/732 SphericalCrystallization.External.Triangular.Signs.RemainderData3 9.15s elapsed=932.31s
+460/732 SphericalCrystallization.External.Triangular.Signs.RemainderData1 8.76s elapsed=933.66s
+461/732 CellSums 3.17s elapsed=935.48s
+462/732 GeoKernelBase 2.99s elapsed=936.66s
+463/732 GoelEmail 2.68s elapsed=938.16s
+464/732 GeoDyadicMap 3.05s elapsed=939.70s
+465/732 GeoGreenLocal 3.27s elapsed=941.44s
+466/732 SphericalCrystallization.External.Triangular.Signs.RemainderData0 9.52s elapsed=941.67s
+467/732 AtlasWireDepth 3.64s elapsed=943.35s
+468/732 AbelProfile 3.41s elapsed=945.08s
+469/732 AbelJoin 2.68s elapsed=946.03s
+470/732 SphericalCrystallization.External.Triangular.Construction.FiniteProjection 6.34s elapsed=947.78s
+471/732 AbelScaledProjection 3.28s elapsed=948.36s
+472/732 AbelSmoothIncrement 3.20s elapsed=949.23s
+473/732 GeoFaceSign 3.63s elapsed=951.41s
+474/732 AbelSquaredProjection 3.38s elapsed=951.75s
+475/732 AtlasCutUnion 2.67s elapsed=951.90s
+476/732 GeoPlaneDet 3.60s elapsed=955.01s
+477/732 AtlasDifference 3.09s elapsed=958.09s
+478/732 AtlasCoulomb 3.17s elapsed=961.27s
+479/732 SphericalCrystallization.External.Triangular.Construction.ActualTail 9.65s elapsed=961.40s
+480/732 SphericalCrystallization.External.Triangular.Auxiliary.ExponentialTail 12.55s elapsed=964.45s
+481/732 GeoGnomonicDistortion 3.28s elapsed=964.55s
+482/732 AtlasGlobeMesh 2.90s elapsed=967.45s
+483/732 SphericalCrystallization.External.Triangular.Construction.TailInterpolation 6.14s elapsed=967.54s
+484/732 AbelPole 2.62s elapsed=970.17s
+485/732 SphericalCrystallization.External.Triangular.Signs.DeletedExponential 6.06s elapsed=970.51s
+486/732 AbelIdentity 3.36s elapsed=970.81s
+487/732 AbelLift 3.04s elapsed=973.56s
+488/732 SphericalCrystallization.External.Triangular.Construction.FiniteAssembly 4.46s elapsed=974.62s
+489/732 SphericalCrystallization.External.Triangular.Signs.RemainderSums0 5.46s elapsed=976.27s
+490/732 GeoGreenSky 3.46s elapsed=977.02s
+491/732 GeoMixRefWidth 3.08s elapsed=977.70s
+492/732 GoelAtomic 2.30s elapsed=979.32s
+493/732 GeoMixJets 4.16s elapsed=980.42s
+494/732 GeoFixedEstimate 3.42s elapsed=981.12s
+495/732 CellConcrete 3.05s elapsed=982.37s
+496/732 SphericalCrystallization.External.Triangular.Signs.RemainderSums1 5.10s elapsed=985.52s
+497/732 SphericalCrystallization.External.Triangular.Signs.RemainderSums3 4.88s elapsed=985.99s
+498/732 SphericalCrystallization.External.Triangular.Signs.RemainderSums2 5.73s elapsed=988.10s
+499/732 SphericalCrystallization.External.Triangular.Signs.RemainderSums4 5.08s elapsed=990.60s
+500/732 SphericalCrystallization.External.Triangular.Signs.RemainderSums5 5.37s elapsed=991.37s
+501/732 SphericalCrystallization.External.Triangular.Signs.RemainderSums6 5.40s elapsed=993.50s
+502/732 AbelCompact 3.24s elapsed=993.84s
+503/732 RadialScale 3.42s elapsed=996.92s
+504/732 SphericalCrystallization.External.Triangular.Construction.FiniteSystem 4.25s elapsed=998.10s
+505/732 SphericalCrystallization.External.Triangular.Construction.FiniteTargetBridge 7.17s elapsed=998.54s
+506/732 SphericalCrystallization.External.Triangular.Signs.DeletedQuotient 4.86s elapsed=1001.78s
+507/732 AtlasCoulombBound 3.31s elapsed=1001.85s
+508/732 SphericalCrystallization.External.Triangular.Construction.AtomicCurvature 5.75s elapsed=1003.85s
+509/732 AtlasCurveJet 2.64s elapsed=1004.49s
+510/732 SphericalCrystallization.External.Triangular.Signs.DeletedJets 4.79s elapsed=1006.57s
+511/732 SphericalCrystallization.External.Triangular.Construction.FiniteInterpolation 5.51s elapsed=1010.00s
+512/732 SphericalCrystallization.External.Triangular.Construction.CurvatureAnalytic 6.75s elapsed=1010.59s
+513/732 RadialPairCore 4.26s elapsed=1010.83s
+514/732 AbelSolution 3.29s elapsed=1013.29s
+515/732 AtlasRows 2.68s elapsed=1013.51s
+516/732 SphericalCrystallization.External.Triangular.Signs.RemainderPre 5.58s elapsed=1016.17s
+517/732 GeoMixRep 2.79s elapsed=1016.30s
+518/732 GeoKernelDisk 3.56s elapsed=1016.85s
+519/732 GoelProjection 2.42s elapsed=1018.59s
+520/732 AtlasGlobeRoot 4.29s elapsed=1020.59s
+521/732 GeoGnomonicGreen 3.87s elapsed=1020.72s
+522/732 AtlasPlanarPacking 4.05s elapsed=1022.64s
+523/732 AtlasCylinderTile 2.60s elapsed=1023.32s
+524/732 RadialFourier 3.54s elapsed=1024.13s
+525/732 SphericalCrystallization.External.Triangular.Taylor.CurvatureData10 4.90s elapsed=1028.22s
+526/732 SphericalCrystallization.External.Triangular.Taylor.CurvatureData00 5.93s elapsed=1034.14s
+527/732 SphericalCrystallization.External.Triangular.Taylor.CurvatureData11 12.53s elapsed=1035.17s
+528/732 SphericalCrystallization.External.Triangular.Taylor.CurvatureData01 11.13s elapsed=1035.25s
+529/732 AtlasPacking 3.71s elapsed=1037.85s
+530/732 GeoSmooth 2.80s elapsed=1037.97s
+531/732 SphericalCrystallization.External.Triangular.Auxiliary.PolynomialShift 4.06s elapsed=1039.31s
+532/732 GeoCofactor 1.97s elapsed=1039.94s
+533/732 AtlasDebit 3.08s elapsed=1040.93s
+534/732 GeoStress 2.56s elapsed=1042.50s
+535/732 AtlasPush 2.95s elapsed=1043.88s
+536/732 AtlasPlaneKernel 3.69s elapsed=1046.19s
+537/732 AtlasExterior 3.25s elapsed=1047.12s
+538/732 SphericalCrystallization.External.Triangular.Signs.Exceptional 8.48s elapsed=1047.79s
+539/732 RadialPair 3.00s elapsed=1050.12s
+540/732 AtlasGlobeCover 3.57s elapsed=1051.36s
+541/732 GeoAlignedKernel 3.29s elapsed=1053.41s
+542/732 GoelInverse 2.50s elapsed=1053.86s
+543/732 SphericalCrystallization.External.Triangular.Construction.CurvatureSums 8.21s elapsed=1054.40s
+544/732 GeoMixTests 3.54s elapsed=1056.95s
+545/732 RadialBounds 2.78s elapsed=1057.18s
+546/732 SphericalCrystallization.External.Triangular.Construction.FiniteRemainder 5.58s elapsed=1059.44s
+547/732 AtlasCurveBound 3.57s elapsed=1060.75s
+548/732 SphericalCrystallization.External.Triangular.Construction.ActualInterpolation 5.19s elapsed=1062.15s
+549/732 AtlasCoulombPerturb 3.52s elapsed=1062.96s
+550/732 GeoMixRefFactor 3.95s elapsed=1064.70s
+551/732 SphericalCrystallization.External.Triangular.Construction.FinitePairBridge 4.77s elapsed=1067.73s
+552/732 SphericalCrystallization.External.Triangular.Signs.SineBarrierBase 8.57s elapsed=1073.27s
+553/732 SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorError 6.28s elapsed=1074.01s
+554/732 SphericalCrystallization.External.Triangular.Construction.CoefficientAddition 4.18s elapsed=1078.19s
+555/732 SphericalCrystallization.External.Triangular.Signs.SineGridDefs 5.25s elapsed=1078.52s
+556/732 GeoMixRefMetric 3.65s elapsed=1081.84s
+557/732 AtlasCurvePerturb 4.88s elapsed=1083.41s
+558/732 AtlasPlanarLines 3.95s elapsed=1085.78s
+559/732 AtlasPaths 4.06s elapsed=1087.46s
+560/732 RadialWeight 3.74s elapsed=1089.52s
+561/732 RadialDisk 3.34s elapsed=1090.80s
+562/732 RadialAssembly 3.26s elapsed=1092.78s
+563/732 GeoMixProduct 3.06s elapsed=1093.87s
+564/732 GoelAngular 3.20s elapsed=1097.07s
+565/732 GeoKernelCaps 3.53s elapsed=1100.60s
+566/732 SphericalCrystallization.External.Triangular.Construction.CurvatureEnvelope 8.76s elapsed=1101.54s
+567/732 AtlasGlobeCuts 4.30s elapsed=1104.91s
+568/732 GeoConnection 3.50s elapsed=1105.04s
+569/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows00 48.55s elapsed=1110.69s
+570/732 SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval 22.45s elapsed=1133.15s
+571/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows16 48.21s elapsed=1153.11s
+572/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows15 51.06s elapsed=1156.10s
+573/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows14 50.51s elapsed=1183.66s
+574/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows13 49.35s elapsed=1202.46s
+575/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows12 49.04s elapsed=1205.14s
+576/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows11 49.48s elapsed=1233.14s
+577/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows06 46.08s elapsed=1251.21s
+578/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows10 49.28s elapsed=1251.75s
+579/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows05 47.99s elapsed=1281.13s
+580/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows03 50.17s elapsed=1301.92s
+581/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows04 52.56s elapsed=1303.78s
+582/732 SphericalCrystallization.External.Triangular.Signs.SignBase 5.38s elapsed=1309.16s
+583/732 SphericalCrystallization.External.Triangular.Signs.Signs16 9.97s elapsed=1319.13s
+584/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows02 47.56s elapsed=1328.69s
+585/732 SphericalCrystallization.External.Triangular.Signs.Signs15 10.61s elapsed=1329.74s
+586/732 SphericalCrystallization.External.Triangular.Signs.Signs02 11.26s elapsed=1339.95s
+587/732 SphericalCrystallization.External.Triangular.Signs.Signs14 10.28s elapsed=1340.02s
+588/732 SphericalCrystallization.External.Triangular.Signs.Signs12 10.10s elapsed=1350.12s
+589/732 SphericalCrystallization.External.Triangular.Signs.Signs13 10.45s elapsed=1350.40s
+590/732 SphericalCrystallization.External.Triangular.Taylor.TaylorRows01 51.15s elapsed=1353.07s
+591/732 SphericalCrystallization.External.Triangular.Signs.Signs11 11.42s elapsed=1361.55s
+592/732 SphericalCrystallization.External.Triangular.Signs.Signs10 11.77s elapsed=1362.17s
+593/732 SphericalCrystallization.External.Triangular.Signs.Signs01 11.83s elapsed=1364.90s
+594/732 SphericalCrystallization.External.Triangular.Signs.Signs06 12.31s elapsed=1373.85s
+595/732 SphericalCrystallization.External.Triangular.Signs.Signs05 12.15s elapsed=1374.32s
+596/732 SphericalCrystallization.External.Triangular.Signs.Signs04 11.49s elapsed=1376.38s
+597/732 SphericalCrystallization.External.Triangular.Signs.Signs00 8.75s elapsed=1383.08s
+598/732 SphericalCrystallization.External.Triangular.Signs.ExceptionalSign3 9.44s elapsed=1385.82s
+599/732 SphericalCrystallization.External.Triangular.Signs.Signs03 12.69s elapsed=1386.55s
+600/732 SphericalCrystallization.External.Triangular.Signs.ExceptionalSign2 10.09s elapsed=1393.17s
+601/732 SphericalCrystallization.External.Triangular.Signs.ExceptionalSign1 9.51s elapsed=1395.33s
+602/732 GeoGerms 2.73s elapsed=1395.90s
+603/732 SphericalCrystallization.External.Triangular.Signs.ExceptionalSign0 9.91s elapsed=1396.45s
+604/732 GeoAtlasPairs 3.11s elapsed=1399.57s
+605/732 AtlasGlobeDisk 4.73s elapsed=1400.07s
+606/732 SphericalCrystallization.External.Triangular.Signs.DeletedAccuracy 7.29s elapsed=1403.19s
+607/732 GoelCollar 3.72s elapsed=1403.29s
+608/732 GeoMixBounds 3.59s elapsed=1403.66s
+609/732 AtlasRemote 2.96s elapsed=1406.25s
+610/732 RadialControl 3.11s elapsed=1406.30s
+611/732 AtlasCompareLines 3.53s elapsed=1407.19s
+612/732 GeoMixRef 3.72s elapsed=1409.96s
+613/732 SphericalCrystallization.External.Triangular.Signs.SineGrid1 271.58s elapsed=1678.78s
+614/732 SphericalCrystallization.External.Triangular.Signs.SineGrid2 275.79s elapsed=1682.08s
+615/732 SphericalCrystallization.External.Triangular.Signs.SineGrid0 273.41s elapsed=1683.38s
+616/732 SphericalCrystallization.External.Triangular.Signs.GaussianDeleted 8.47s elapsed=1687.26s
+617/732 AtlasUnitMeasure 5.40s elapsed=1688.78s
+618/732 AtlasNear 7.03s elapsed=1689.11s
+619/732 GeoMetricCovariant 3.58s elapsed=1690.84s
+620/732 GeoMixPatchDomain 3.42s elapsed=1692.21s
+621/732 GeoColumn 3.86s elapsed=1692.98s
+622/732 GeoMixPatchRoom 2.83s elapsed=1695.04s
+623/732 SphericalCrystallization.External.Triangular.Schwartz.Gaussian 5.84s elapsed=1696.68s
+624/732 GeoChartMap 3.81s elapsed=1696.79s
+625/732 GeoMetricHessian 4.36s elapsed=1699.40s
+626/732 AtlasLocal 4.28s elapsed=1701.07s
+627/732 SphericalCrystallization.External.Triangular.Schwartz.Regularity 5.70s elapsed=1702.38s
+628/732 AtlasChartLaw 3.37s elapsed=1702.77s
+629/732 GeoMixRefScreen 2.72s elapsed=1705.48s
+630/732 SphericalCrystallization.External.Triangular.Signs.SineGridChecks 5.13s elapsed=1707.51s
+631/732 SphericalCrystallization.External.Triangular.Signs.OrdinaryComparison 6.69s elapsed=1707.76s
+632/732 AtlasTangent 4.63s elapsed=1710.11s
+633/732 GoelPlanar 3.11s elapsed=1710.87s
+634/732 AtlasMatch 3.37s elapsed=1710.89s
+635/732 GeoMixMoments 3.45s elapsed=1713.56s
+636/732 AtlasGlobeInverse 4.23s elapsed=1715.10s
+637/732 GeoSpinRecover 3.58s elapsed=1717.14s
+638/732 GeoKernelDensity 3.62s elapsed=1718.72s
+639/732 SphericalCrystallization.External.Triangular.Signs.ExceptionalComparison 11.63s elapsed=1722.52s
+640/732 SphericalCrystallization.External.Triangular.Signs.SineGridAnalytic 5.78s elapsed=1724.50s
+641/732 SphericalCrystallization.External.Triangular.Signs.SineGridCover 7.70s elapsed=1724.84s
+642/732 SphericalCrystallization.External.Triangular.Energy.Basic 4.54s elapsed=1727.05s
+643/732 SphericalCrystallization.External.Triangular.Construction.FarCurvature 6.90s elapsed=1731.40s
+644/732 SphericalCrystallization.External.Triangular.Signs.SineGlobal 6.71s elapsed=1731.56s
+645/732 GeoMixMetric 4.33s elapsed=1735.88s
+646/732 GeoSpinBounds 5.69s elapsed=1741.58s
+647/732 SphericalCrystallization.External.Triangular.Energy.Mixtures 14.88s elapsed=1741.94s
+648/732 SphericalCrystallization.External.Triangular.Signs.NearSigns 11.78s elapsed=1743.18s
+649/732 AtlasWindow 3.14s elapsed=1745.08s
+650/732 AtlasGlobeArea 4.30s elapsed=1745.87s
+651/732 GoelPhase 3.47s elapsed=1746.65s
+652/732 GeoReflection 3.68s elapsed=1749.55s
+653/732 GeoPolarBounds 3.51s elapsed=1750.16s
+654/732 SphericalCrystallization.External.Triangular.Schwartz.Realness 5.87s elapsed=1750.95s
+655/732 GeoMixPatch 2.91s elapsed=1752.46s
+656/732 AtlasSurface 3.29s elapsed=1754.24s
+657/732 GeoSpinExtension 4.40s elapsed=1754.56s
+658/732 GeoMixPatchMetric 3.39s elapsed=1755.85s
+659/732 GoelSurface 2.99s elapsed=1757.22s
+660/732 GeoFrameAxes 3.17s elapsed=1757.73s
+661/732 AtlasTiles 3.49s elapsed=1759.33s
+662/732 GeoPolarContractions 3.48s elapsed=1761.21s
+663/732 SphericalCrystallization.External.Triangular.Schwartz.FourierPair 5.30s elapsed=1762.53s
+664/732 GeoPositiveCharts 3.69s elapsed=1763.02s
+665/732 AtlasGlobeLattice 3.96s elapsed=1765.18s
+666/732 GeoStretchBuild 4.06s elapsed=1769.23s
+667/732 SphericalCrystallization.External.Triangular.Lattice.LatticeGeometry 8.06s elapsed=1771.08s
+668/732 GeoMixSmall 3.73s elapsed=1772.96s
+669/732 GeoFrameRaw 2.25s elapsed=1775.21s
+670/732 SphericalCrystallization.External.Triangular.Energy.Spectral 6.79s elapsed=1777.87s
+671/732 SphericalCrystallization.External.Triangular.Signs.FarSigns 16.03s elapsed=1778.56s
+672/732 SphericalCrystallization.External.Triangular.Energy.Cutoff 7.59s elapsed=1785.46s
+673/732 SphericalCrystallization.External.Triangular.Construction.Normalization 10.01s elapsed=1788.57s
+674/732 GeoStretchRaw 3.86s elapsed=1789.32s
+675/732 GeoFrameGram 3.72s elapsed=1792.29s
+676/732 GeoOrientShell 3.58s elapsed=1792.89s
+677/732 GeoStretchWeights 2.90s elapsed=1795.19s
+678/732 SphericalCrystallization.External.Triangular.Energy.Theta 20.29s elapsed=1795.50s
+679/732 AtlasGlobeSite 3.62s elapsed=1796.51s
+680/732 GoelTiles 3.19s elapsed=1798.38s
+681/732 GeoFrameTransport 2.94s elapsed=1799.45s
+682/732 SphericalCrystallization.External.Triangular.Energy.LatticePoisson 5.87s elapsed=1801.37s
+683/732 GeoPolarPath 4.03s elapsed=1802.42s
+684/732 AtomicImportedTarget 5.49s elapsed=1804.94s
+685/732 GeoPolarAxisDerivative 4.01s elapsed=1806.44s
+686/732 WaveCommon 5.82s elapsed=1807.19s
+687/732 AtomicImportedCorrection 7.65s elapsed=1812.59s
+688/732 AtomicImportedWave 5.43s elapsed=1812.62s
+689/732 GoelStretch 3.61s elapsed=1816.24s
+690/732 GeoFrameParallel 3.81s elapsed=1816.41s
+691/732 AtlasGlobeOverlap 3.09s elapsed=1819.33s
+692/732 GeoStretchSizes 4.20s elapsed=1820.61s
+693/732 GeoGlobalTensor 3.24s elapsed=1822.57s
+694/732 SphericalCrystallization.External.Triangular.Energy.PairPoisson 17.16s elapsed=1823.59s
+695/732 GeoFrameTensor 3.18s elapsed=1823.79s
+696/732 AtlasDiskTaylor 4.76s elapsed=1828.55s
+697/732 SphericalCrystallization.External.Triangular.Schwartz.GaussianPair 6.93s elapsed=1829.50s
+698/732 SphericalCrystallization.External.Triangular.Energy.Density 6.59s elapsed=1830.18s
+699/732 AtlasEdgePot 3.97s elapsed=1832.52s
+700/732 SphericalCrystallization.External.Triangular.Energy.GaussianPoisson 4.92s elapsed=1834.42s
+701/732 SphericalCrystallization.External.Triangular.Energy.Schwartz 5.09s elapsed=1835.28s
+702/732 AtlasEdge 3.65s elapsed=1836.16s
+703/732 AtlasDiskChord 3.34s elapsed=1838.61s
+704/732 AtlasDiskVelocity 4.36s elapsed=1838.78s
+705/732 GeoStretchLocal 3.25s elapsed=1839.42s
+706/732 GeoTensorPatches 2.64s elapsed=1841.26s
+707/732 AtlasGlobeTranslate 3.08s elapsed=1841.86s
+708/732 AtlasGlobeTiles 3.12s elapsed=1842.54s
+709/732 GoelMaps 3.20s elapsed=1844.46s
+710/732 AtomicImportedCombination 4.20s elapsed=1846.07s
+711/732 AtlasGlobeChord 4.66s elapsed=1849.12s
+712/732 AtlasDiskMatch 3.53s elapsed=1849.59s
+713/732 AtomicImportedSpectral 7.37s elapsed=1849.91s
+714/732 AtlasChartDeriv 4.02s elapsed=1853.93s
+715/732 SphericalCrystallization.External.Triangular.Energy.Lattice 4.89s elapsed=1854.02s
+716/732 SphericalCrystallization.External.Triangular.Energy.Definitions 5.06s elapsed=1854.66s
+717/732 AtlasInverseCost 3.26s elapsed=1857.27s
+718/732 AtlasInverseDerivative 4.63s elapsed=1858.56s
+719/732 SphericalCrystallization.External.Triangular.Energy.Gaussian 5.14s elapsed=1859.79s
+720/732 AtlasGlobeMatch 3.79s elapsed=1863.59s
+721/732 AtlasGlobePaths 7.50s elapsed=1866.06s
+722/732 AtlasDiskWindow 3.42s elapsed=1867.00s
+723/732 GoelInterior 2.50s elapsed=1868.56s
+724/732 AtomicImportedEnvelope 12.88s elapsed=1870.15s
+725/732 GeoAssemble 3.44s elapsed=1870.44s
+726/732 AtomicImportedMargins 4.03s elapsed=1872.59s
+727/732 AtomicLower 2.92s elapsed=1873.07s
+728/732 GeoFastRates 3.76s elapsed=1874.20s
+729/732 AtlasGlobeFinish 2.99s elapsed=1875.58s
+730/732 GeoDeepAudit 2.58s elapsed=1876.78s
+731/732 AtomicImportedProof 5.54s elapsed=1878.61s
+732/732 ThomsonConclusion 4.33s elapsed=1882.93s
+'Thomson.Competitor.Cylinder.Globe.cut_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Competitor.Cylinder.Globe.atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Competitor.Cylinder.Globe.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'OAI.AtomicTriangular.Construction.interpolation_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.large_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson.Email.Imported.profile : Thomson.Email.AtomicProfile
+Thomson.Email.Imported.rates (charts : Thomson.Email.Atlas Thomson.Competitor.Planar.concrete)
+  (field : Thomson.DyadicGeo.CollarInput) : Thomson.Email.SimultaneousRates ∧ Thomson.Email.Schedule
+Thomson.Email.Imported.rates_local (charts : Thomson.Email.Atlas Thomson.Competitor.Planar.concrete)
+  (fields : Thomson.DyadicGeo.LocalInput) : Thomson.Email.SimultaneousRates ∧ Thomson.Email.Schedule
+Thomson.Email.Imported.lower :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (x : Thomson.Config n),
+      Thomson.Feasible x → ↑n ^ 2 - Thomson.Triangle.constant * ↑n * √↑n - √↑n / 1000000 ≤ Thomson.energy x
+Thomson.Email.Imported.penalty :
+  ∃ D,
+    0 < D ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (x : Thomson.Ground n),
+          Thomson.Trade.cost n x ≤ D * (1 + Thomson.h n * Thomson.Trade.remainder Thomson.Triangle.constant n x)
+
+'Thomson.DyadicGeo.ShellMix.mix_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.mixed_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.test_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.screen_metric_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.mix_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.mixed_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.controls_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.uniform_mixed_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.atlasMaps_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.LocalMetric.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.LocalMetric.hessian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.LocalMetric.polar_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.MapFamily.positiveMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.ScaleData.positive_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.MapFamily.tensor_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.MapFamily.tensor_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Frame.raw_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Frame.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Frame.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellField.Controlled.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.ScaleData.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.ScaleData.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.map_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.collar_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson.DyadicGeo.ShellMix.map_input : Thomson.DyadicGeo.MapInput
+Thomson.DyadicGeo.ShellMix.collar_input : Thomson.DyadicGeo.CollarInput
+Thomson.DyadicGeo.ShellMix.geometry : Thomson.Trade.Geometry
+
+'Thomson.DyadicGeo.DiskMoment.Green.half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Thomson.DyadicGeo.DiskMoment.Green.chart_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Thomson.DyadicGeo.Gnomonic.sky_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Thomson.Email.Verified.all_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.minimum_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.fixed_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.vanishing_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.simultaneous_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson.Email.Verified.minimum_energy :
+  ∃ c C,
+    0 < c ∧
+      0 < C ∧
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (x : Thomson.Ground n),
+            c * ↑n ≤ Thomson.energy ↑x - ↑n ^ 2 + Thomson.Triangle.constant * ↑n * √↑n ∧
+              Thomson.energy ↑x - ↑n ^ 2 + Thomson.Triangle.constant * ↑n * √↑n ≤ C * ↑n
+Thomson.Email.Verified.fixed_tolerance :
+  ∃ τ,
+    0 < τ ∧
+      ∀ (η : ℝ),
+        0 < η →
+          η ≤ τ →
+            ∃ B,
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀ (x : Thomson.Ground n),
+                  1 < Thomson.h n * min ↑(Thomson.K n x η) ↑(Thomson.Email.geodesicCount n x η) ∧
+                    Thomson.h n * max ↑(Thomson.K n x η) ↑(Thomson.Email.geodesicCount n x η) ≤ B
+Thomson.Email.Verified.vanishing_tolerance (η : ℕ → ℝ) (positive : ∀ (n : ℕ), 0 < η n)
+  (limit : Filter.Tendsto η Filter.atTop (nhds 0)) (M : ℝ) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (x : Thomson.Ground n),
+      M < Thomson.h n * min ↑(Thomson.K n x (η n)) ↑(Thomson.Email.geodesicCount n x (η n)) ∧
+        M < Thomson.h n * ↑(Thomson.Email.exceptionsFor n x (η n)).card
+
+All 48 proof dependency reports passed.
+Starting census
+Checking names and kinds in 732 modules
+Count AbelArcOrigin 10
+Count AbelBeta 13
+Count AbelBetaMap 9
+Count AbelCompact 5
+Count AbelCurve 14
+Count AbelDiagonal 9
+Count AbelError 11
+Count AbelExtend 16
+Count AbelFlat 15
+Count AbelFlatRows 4
+Count AbelIdentity 5
+Count AbelIncrement 12
+Count AbelInject 6
+Count AbelJoin 9
+Count AbelKernel 10
+Duplicate AbelLift Thomson.Email.liftRad.eq_1
+Count AbelLift 7
+Count AbelParam 2
+Duplicate AbelPole Thomson.Email.liftRad.eq_1
+Duplicate AbelPole Thomson.Email.restored.eq_1
+Count AbelPole 8
+Count AbelProfile 18
+Count AbelRestore 4
+Count AbelRows 17
+Duplicate AbelScaledProjection Thomson.Email.halfAbel.eq_1
+Count AbelScaledProjection 7
+Count AbelSecant 7
+Count AbelSimplex 2
+Count AbelSmall 4
+Duplicate AbelSmoothIncrement Thomson.Email.increment.eq_1
+Count AbelSmoothIncrement 3
+Count AbelSolution 3
+Count AbelSquare 24
+Duplicate AbelSquaredProjection Thomson.Email.halfAbel.eq_1
+Count AbelSquaredProjection 4
+Count AbelSwap 18
+Count AbelTriangle 8
+Count AbelWave 9
+Count Absorption 17
+Count Addition 36
+Count AnalyticEnergy 11
+Count AnalyticEnergyAssembly 4
+Count AnalyticEnergyExpansion 29
+Count AnalyticEnergyHoles 19
+AnalyticEnergyTransfer Thomson.AnalyticEnergy.D._unsafe_rec unsafe=false partial=true
+Count AnalyticEnergyTransfer 38
+Count Angular 34
+Count Arc 7
+Count AtlasAngle 4
+Count AtlasArcs 6
+Count AtlasArea 3
+Count AtlasBatch 44
+Count AtlasBlend 13
+Count AtlasBlendBound 2
+Count AtlasBlendChain 10
+Count AtlasBlendLocal 2
+Count AtlasBlendProduct 1
+Count AtlasBlendPull 2
+Count AtlasBoxDeriv 21
+Count AtlasBoxOpen 6
+Count AtlasBulk 20
+Count AtlasChainBound 24
+Count AtlasChainPotential 34
+Count AtlasChainScale 15
+Count AtlasChartDeriv 20
+Count AtlasChartLaw 3
+Count AtlasChord 47
+Count AtlasChordBalance 8
+Count AtlasChordSigns 32
+Count AtlasCompareLines 3
+Count AtlasComparison 2
+Count AtlasCoords 20
+Count AtlasCoulomb 42
+Count AtlasCoulombBound 7
+Count AtlasCoulombPerturb 35
+Count AtlasCubic 61
+Count AtlasCurveBound 4
+Count AtlasCurveJet 20
+Count AtlasCurvePerturb 3
+Count AtlasCutUnion 17
+Count AtlasCutoff 25
+Count AtlasCuts 39
+Count AtlasCylinder 18
+Count AtlasCylinderArea 25
+Count AtlasCylinderBound 6
+Duplicate AtlasCylinderTile Thomson.DyadicGeo.latRadius.eq_1
+Count AtlasCylinderTile 3
+Count AtlasDebit 15
+Count AtlasDepth 9
+Count AtlasDifference 3
+Count AtlasDisk 10
+Count AtlasDiskChord 3
+Count AtlasDiskMatch 23
+Count AtlasDiskTaylor 19
+Count AtlasDiskVelocity 4
+Count AtlasDiskWindow 12
+Count AtlasDyadicChain 2
+Count AtlasEdge 11
+Count AtlasEdgeChain 9
+Duplicate AtlasEdgePieces Thomson.Competitor.DyadicSquare.Regular.jet.congr_simp
+Count AtlasEdgePieces 81
+Count AtlasEdgePot 4
+Count AtlasExterior 21
+Count AtlasFamily 27
+Count AtlasFiber 19
+Count AtlasGlobeArea 13
+Count AtlasGlobeChord 10
+Count AtlasGlobeCover 30
+Count AtlasGlobeCuts 11
+Count AtlasGlobeDisk 23
+Count AtlasGlobeFinish 21
+Count AtlasGlobeInverse 18
+Count AtlasGlobeLattice 22
+Count AtlasGlobeMatch 4
+Count AtlasGlobeMesh 51
+Count AtlasGlobeOverlap 8
+Count AtlasGlobePaths 76
+Count AtlasGlobeRoot 19
+Count AtlasGlobeSite 21
+Count AtlasGlobeTiles 20
+Count AtlasGlobeTranslate 4
+Count AtlasInlet 53
+Count AtlasInverseCost 5
+Count AtlasInverseDerivative 31
+Count AtlasLeafAtlas 16
+Count AtlasLeafChart 48
+Count AtlasLeafClearance 14
+Count AtlasLeafDisk 8
+Count AtlasLeafFork 47
+Count AtlasLeafGrid 12
+Count AtlasLeafLevel 68
+Count AtlasLeafMatch 8
+Count AtlasLeafNeighbor 8
+Count AtlasLeafScale 7
+Count AtlasLeafSlope 4
+Count AtlasLocal 22
+Count AtlasMatch 8
+Count AtlasMatched 9
+Count AtlasMixedBox 55
+Count AtlasNear 5
+Count AtlasNetwork 25
+AtlasOrientation Thomson.Competitor.DyadicSquare.leaf._unsafe_rec unsafe=false partial=true
+Count AtlasOrientation 57
+Count AtlasOrientationCommon 9
+Count AtlasPacking 10
+Count AtlasPartial 14
+Count AtlasPaths 34
+Duplicate AtlasPerturb Thomson.Competitor.Cylinder.Jet.longitude.eq_1
+Count AtlasPerturb 54
+Count AtlasPlanarLines 5
+Count AtlasPlanarPacking 11
+Count AtlasPlaneKernel 3
+Count AtlasPolynomial 18
+Count AtlasPolynomialNorm 7
+Count AtlasPotential 64
+Count AtlasPush 4
+Count AtlasRemote 31
+Count AtlasRoot 50
+Count AtlasRootDeriv 10
+AtlasRounding Thomson.Competitor.Planar.balanceValue._unsafe_rec unsafe=false partial=true
+Count AtlasRounding 26
+Count AtlasRows 41
+Count AtlasScaleNorm 23
+Count AtlasScales 2
+Count AtlasSeam 37
+Count AtlasSegment 67
+Count AtlasSegmentPiece 9
+Count AtlasSharedSide 31
+Count AtlasShift 10
+Count AtlasSideDisk 7
+Count AtlasSidePlateau 3
+Count AtlasSidePotential 29
+Count AtlasSideTranslation 4
+Count AtlasSubdivision 41
+Count AtlasSurface 47
+Count AtlasTangent 7
+Count AtlasTaylor 27
+Count AtlasTaylorBounds 51
+Count AtlasTaylorDeriv 8
+Duplicate AtlasTaylorTips Thomson.Competitor.Cylinder.Segment.v.eq_1
+Duplicate AtlasTaylorTips Thomson.Competitor.Cylinder.Segment.y₁.eq_1
+Count AtlasTaylorTips 14
+Count AtlasTiles 36
+Count AtlasTubes 45
+Count AtlasTwoScale 14
+Count AtlasUnitMeasure 13
+Count AtlasWindow 42
+Count AtlasWire 43
+Count AtlasWireCuts 26
+Count AtlasWireDepth 8
+Count AtlasWireSeam 17
+Count AtlasWireSphere 46
+Count AtomicAssembly 10
+Count AtomicExtension 4
+Count AtomicGap 5
+Duplicate AtomicHankel Thomson.Email.perturb.eq_1
+Count AtomicHankel 6
+Count AtomicImportedCombination 3
+Count AtomicImportedCorrection 14
+Count AtomicImportedEnvelope 9
+Count AtomicImportedMargins 4
+Count AtomicImportedProof 25
+Count AtomicImportedSpectral 18
+Count AtomicImportedTarget 6
+Count AtomicImportedWave 7
+Count AtomicLower 2
+Count AtomicMargin 6
+Duplicate AtomicOrigin Thomson.Email.perturb.eq_1
+Count AtomicOrigin 11
+Count AtomicProfile 30
+Count BesselODE 13
+Count Budget 13
+Count CapCost 4
+Count CapEnergy 11
+Count CapLimit 7
+Count CapLip 35
+CapProfile Thomson.Legendre.L._unsafe_rec unsafe=false partial=true
+Count CapProfile 22
+Count CellAverage 9
+Count CellCancellation 3
+Count CellCentered 6
+Count CellConcrete 8
+Count CellEven 14
+Duplicate CellEwald Thomson.Competitor.Strain.det.eq_1
+Count CellEwald 12
+Count CellFar 3
+Count CellGaussianTaylor 9
+Count CellHeatTail 7
+Count CellInterchange 5
+Count CellKernel 15
+Count CellLaw 21
+Count CellMass 14
+Count CellMassMap 3
+Count CellMellin 11
+Count CellMix 8
+Count CellModular 28
+Duplicate CellNormalize Thomson.Competitor.Strain.lin.eq_1
+Duplicate CellNormalize Thomson.Competitor.Strain.det.eq_1
+Duplicate CellNormalize Thomson.Competitor.Strain.tr.eq_1
+Duplicate CellNormalize Thomson.Competitor.Strain.norm2.eq_1
+Count CellNormalize 17
+CellOrbit Thomson.Competitor.Planar.orbitLaw._unsafe_rec unsafe=false partial=true
+Count CellOrbit 25
+Count CellQuarter 13
+Count CellReflect 4
+Count CellRotate 9
+Duplicate CellShift Thomson.Competitor.Strain.det.eq_1
+Count CellShift 24
+Count CellSmear 14
+Count CellStrained 25
+Count CellSums 6
+Duplicate CellTail Thomson.Competitor.Planar.kernel.eq_1
+Count CellTail 9
+Count CellTile 1
+Duplicate CellTileBase Thomson.Competitor.Planar.latticeMap.eq_1
+Count CellTileBase 26
+Count Charge 58
+Count ChargedTest 4
+Count CircleArea 15
+Count CircleBand 4
+Count CircleCount 19
+Count CircleFrame 2
+Count CircleNeighbors 15
+Count CirclePenalty 15
+Count CircleSix 18
+Count CleanWindows 25
+Count CompactAverage 1
+Count CompactHankel 11
+Count CompactPair 7
+Count CompactPolar 7
+Count CompactQ 22
+Count CompactSpatial 15
+Count Competitor 37
+Count CompetitorFill 16
+Count CompetitorHex 54
+Count CompetitorNeutral 5
+Count CompetitorPartition 8
+Count CompetitorRows 80
+Count CompetitorShell 26
+Count Corner 14
+Count Coulomb 6
+Count Cumulative 34
+Count Cutoff 17
+Count DualTest 20
+Count DyadicGeo 30
+Count DyadicGeoAverage 16
+Count DyadicGeoCircles 13
+Count DyadicGeoCover 20
+Count DyadicGeoLocal 12
+Count DyadicGeoModes 13
+Count DyadicGeoShell 25
+Count EdgeAngles 9
+Count EmailMetrics 17
+Count EmailProof 5
+Count EmailRates 53
+Count EmptyCap 26
+Count Energy 56
+Count Existence 10
+Count FineStar 36
+Count Flux 10
+Count GaussCore 16
+Count GaussCoreDual 13
+Count GaussCoreExtension 16
+Count GeoAlignedKernel 10
+Count GeoAssemble 5
+Count GeoAtlasPairs 9
+Count GeoAxis 32
+Count GeoAxisHeight 9
+Count GeoBallDomination 1
+Count GeoBasis 26
+Duplicate GeoBoundary Thomson.DyadicGeo.latitudeMean.eq_1
+Count GeoBoundary 11
+Count GeoBumpMass 15
+Count GeoBumpReference 1
+Count GeoBumpScale 5
+Count GeoCapLip 7
+Count GeoCapMetric 5
+Count GeoCapPath 1
+Count GeoChartMap 30
+Count GeoCharts 3
+Count GeoChordBump 13
+Count GeoCofactor 4
+Count GeoCollar 7
+Count GeoColumn 3
+Count GeoConnection 30
+Count GeoDeepAudit 0
+Count GeoDevelop 6
+Count GeoDiskMoment 42
+Count GeoDistortion 7
+Count GeoDyadicBounds 6
+Count GeoDyadicCut 23
+Count GeoDyadicDistance 18
+Count GeoDyadicMap 13
+Count GeoDyadicWeights 45
+Count GeoFaceAE 10
+Count GeoFaceJet 15
+Count GeoFaceMetric 12
+Count GeoFaceSign 12
+Count GeoFastRates 2
+Count GeoFixedEstimate 2
+Count GeoFlux 13
+Count GeoForms 98
+Count GeoFrameAxes 11
+Count GeoFrameGram 16
+Count GeoFrameParallel 3
+Count GeoFrameRaw 6
+Count GeoFrameTensor 4
+Count GeoFrameTransport 9
+Count GeoGerms 3
+Count GeoGlobalTensor 7
+Count GeoGnomonic 46
+Count GeoGnomonicBounds 5
+Count GeoGnomonicDistortion 10
+Count GeoGnomonicGreen 6
+Count GeoGnomonicInverse 9
+Count GeoGnomonicJet 16
+Count GeoGnomonicMeasure 4
+Count GeoGreen 30
+Count GeoGreenBlend 21
+Count GeoGreenDisk 50
+Count GeoGreenHalf 6
+Count GeoGreenLocal 15
+Count GeoGreenPairs 19
+Count GeoGreenReference 32
+Count GeoGreenSegment 20
+Count GeoGreenSky 14
+Count GeoGreenTransfer 34
+Duplicate GeoKernelBase Thomson.DyadicGeo.SourceKernel.vec.eq_1
+Duplicate GeoKernelBase Thomson.DyadicGeo.SourceKernel.coeff.eq_1
+Count GeoKernelBase 5
+Count GeoKernelBounds 2
+Count GeoKernelCaps 43
+Count GeoKernelDensity 4
+Count GeoKernelDisk 1
+Count GeoKernelMotion 3
+Duplicate GeoKernelTransfer Thomson.DyadicGeo.SourceKernel.smoothed.eq_1
+Count GeoKernelTransfer 9
+Count GeoLatitude 6
+Count GeoLatitudeFrame 26
+Count GeoLatitudeOrbit 7
+Count GeoLayer 7
+Count GeoLineLip 1
+Count GeoMaps 22
+Duplicate GeoMeridian Thomson.DyadicGeo.latRadius.eq_1
+Count GeoMeridian 13
+Duplicate GeoMetricCovariant Thomson.DyadicGeo.SourceKernel.change.eq_1
+Duplicate GeoMetricCovariant Thomson.DyadicGeo.SourceKernel.vec.eq_1
+Duplicate GeoMetricCovariant Thomson.DyadicGeo.SourceKernel.coeff.eq_1
+Count GeoMetricCovariant 6
+Count GeoMetricHessian 7
+Count GeoMixBounds 5
+Count GeoMixJets 2
+Count GeoMixMetric 6
+Count GeoMixMoments 4
+Count GeoMixPatch 11
+Count GeoMixPatchDomain 13
+Count GeoMixPatchMetric 3
+Count GeoMixPatchRoom 16
+Count GeoMixProduct 3
+Count GeoMixRef 4
+Count GeoMixRefFactor 5
+Count GeoMixRefMetric 2
+Count GeoMixRefScreen 2
+Count GeoMixRefWidth 4
+Count GeoMixRep 15
+Count GeoMixSmall 19
+Count GeoMixTests 9
+Count GeoNormalKernel 13
+Count GeoOrientShell 8
+Count GeoOverlap 44
+Count GeoPhase 3
+Count GeoPlaneDet 1
+Count GeoPolar 14
+Count GeoPolarAxisDerivative 12
+Count GeoPolarBounds 28
+Duplicate GeoPolarContractions Thomson.DyadicGeo.Axes.form.eq_1
+Count GeoPolarContractions 10
+Count GeoPolarPath 30
+Count GeoPositiveCharts 14
+Count GeoReach 8
+Count GeoReflection 10
+Count GeoRotations 70
+Count GeoRoundKernel 6
+Count GeoSmooth 7
+Count GeoSourceKernel 2
+Count GeoSpinBounds 7
+Count GeoSpinExtension 18
+Duplicate GeoSpinRecover Thomson.DyadicGeo.Axes.eval.eq_1
+Duplicate GeoSpinRecover Thomson.DyadicGeo.Axes.form.eq_1
+Count GeoSpinRecover 10
+Count GeoStarAnchored 6
+Count GeoStarBall 6
+Count GeoStarChart 11
+Count GeoStarCocycle 39
+Count GeoStarCompatible 10
+Count GeoStarCone 4
+Count GeoStarContinuous 9
+Count GeoStarDisk 13
+Count GeoStarGlue 4
+Count GeoStarLabels 29
+Count GeoStarOrientation 14
+Count GeoStress 47
+Count GeoStretchBuild 36
+Count GeoStretchLocal 3
+Duplicate GeoStretchRaw Thomson.DyadicGeo.Frame.trace.eq_1
+Duplicate GeoStretchRaw Thomson.DyadicGeo.Frame.raw.eq_1
+Duplicate GeoStretchRaw Thomson.DyadicGeo.Frame.det.eq_1
+Duplicate GeoStretchRaw Thomson.DyadicGeo.Frame.gram.eq_1
+Count GeoStretchRaw 9
+Count GeoStretchSizes 10
+Count GeoStretchWeights 35
+Count GeoTangentKernel 3
+Count GeoTensorPatches 3
+Count GeoTorsion 46
+Count GeoVelocity 1
+Count GeoVolumeCalc 13
+Count GeoWeakTests 67
+Count GeoWeightedKernel 6
+Count GeoZeroKernel 11
+Count GoelAngular 6
+Count GoelAtomic 1
+Count GoelBoth 1
+Count GoelCollar 6
+Count GoelCounts 6
+Count GoelDistance 12
+Count GoelEmail 2
+Count GoelExact 7
+Count GoelInterior 6
+Count GoelInverse 1
+Count GoelLink 11
+Count GoelMaps 5
+Count GoelPhase 5
+Count GoelPlanar 2
+Count GoelProjection 1
+Count GoelRates 13
+Count GoelStretch 5
+Count GoelSurface 7
+Count GoelTiles 5
+Count GoelWitness 22
+Count HankelAngular 3
+Count HankelCutoff 13
+Duplicate HankelGaussian Thomson.Email.massFinite.eq_1
+Duplicate HankelGaussian Thomson.Email.hankel.eq_1
+Count HankelGaussian 13
+Count HankelPlane 38
+Count HankelTransfer 27
+Count HeightLaw 15
+Count HexMarking 62
+Count Hexagon 23
+Count HoleExpansion 12
+Count HoleMean 25
+Duplicate HoleMeanCore Thomson.h.eq_1
+Count HoleMeanCore 15
+Count HoleMeanMoments 24
+Count HoleSpan 18
+Count Holonomy 28
+Count InverseTolerance 23
+Count JetCauchy 10
+Count JetFlux 10
+Count JetRamp 36
+Count LegendreBound 57
+LegendreModes Thomson.Legendre.pair._unsafe_rec unsafe=false partial=true
+Count LegendreModes 36
+Count LegendreProfile 50
+Count LocalGap 28
+Marking Thomson.Marking.many._unsafe_rec unsafe=false partial=true
+Marking Thomson.Marking.total._unsafe_rec unsafe=false partial=true
+Count Marking 86
+Count Mehler 11
+Count MehlerChange 36
+Count MehlerMass 4
+Count MehlerRows 5
+Count Neighbors 13
+Count Order 22
+Count Packing 23
+Count ProjectionBridge 31
+Count ProjectionTransfer 3
+Count RadialAssembly 23
+Count RadialBounds 33
+Count RadialControl 19
+Count RadialDisk 10
+Count RadialFourier 6
+Count RadialJet 46
+Count RadialPair 1
+Count RadialPairCore 27
+Count RadialParts 32
+Count RadialScale 7
+Count RadialSegment 9
+Count RadialStars 38
+Count RadialWeight 14
+Count RoundCenter 65
+Count Shell 15
+Count SphericalCrystallization.Defs 83
+Count SphericalCrystallization.External.Triangular.Auxiliary.Bernstein 16
+Count SphericalCrystallization.External.Triangular.Auxiliary.ExponentialTail 13
+Count SphericalCrystallization.External.Triangular.Auxiliary.IntegralBounds 7
+Count SphericalCrystallization.External.Triangular.Auxiliary.MatrixNorm 34
+Count SphericalCrystallization.External.Triangular.Auxiliary.PolynomialShift 5
+Count SphericalCrystallization.External.Triangular.Basic 135
+Count SphericalCrystallization.External.Triangular.Certificate.Inverse 198
+Count SphericalCrystallization.External.Triangular.Certificate.JetMatrix 99
+Count SphericalCrystallization.External.Triangular.Certificate.MatrixInterval 19
+Count SphericalCrystallization.External.Triangular.Certificate.Param 12
+Count SphericalCrystallization.External.Triangular.Certificate.ParamA 157
+Count SphericalCrystallization.External.Triangular.Certificate.ParamActual 33
+Count SphericalCrystallization.External.Triangular.Certificate.ParamInterval 82
+Count SphericalCrystallization.External.Triangular.Certificate.ParamNorm 10
+Count SphericalCrystallization.External.Triangular.Certificate.ParamNormBase 2
+Count SphericalCrystallization.External.Triangular.Certificate.ParamRHS 126
+Count SphericalCrystallization.External.Triangular.Certificate.ParamU 130
+Count SphericalCrystallization.External.Triangular.Certificate.Polytope 10
+Count SphericalCrystallization.External.Triangular.Certificate.PolytopeInterval 18
+Count SphericalCrystallization.External.Triangular.Certificate.TargetInterval 246
+Count SphericalCrystallization.External.Triangular.Certificate.WaveExpData 128
+SphericalCrystallization.External.Triangular.Certificate.WaveIntervals OAI.AtomicTriangular.Interval.RI.pow._unsafe_rec unsafe=false partial=true
+SphericalCrystallization.External.Triangular.Certificate.WaveIntervals OAI.AtomicTriangular.Interval.CI.taylor._unsafe_rec unsafe=false partial=true
+SphericalCrystallization.External.Triangular.Certificate.WaveIntervals OAI.AtomicTriangular.Interval.CI.square._unsafe_rec unsafe=false partial=true
+SphericalCrystallization.External.Triangular.Certificate.WaveIntervals OAI.AtomicTriangular.Interval.CI.pow._unsafe_rec unsafe=false partial=true
+Count SphericalCrystallization.External.Triangular.Certificate.WaveIntervals 1119
+Count SphericalCrystallization.External.Triangular.Certificate.WaveJetsData 182
+Count SphericalCrystallization.External.Triangular.Construction.ActualCorrection 49
+Count SphericalCrystallization.External.Triangular.Construction.ActualInput 30
+Count SphericalCrystallization.External.Triangular.Construction.ActualInterpolation 25
+Duplicate SphericalCrystallization.External.Triangular.Construction.ActualTail OAI.AtomicTriangular.Construction.actualTail.congr_simp
+Count SphericalCrystallization.External.Triangular.Construction.ActualTail 19
+Count SphericalCrystallization.External.Triangular.Construction.AtomicCurvature 2
+Count SphericalCrystallization.External.Triangular.Construction.BlockOperators 49
+Count SphericalCrystallization.External.Triangular.Construction.CoefficientAddition 7
+Count SphericalCrystallization.External.Triangular.Construction.ConcreteSchur 53
+Count SphericalCrystallization.External.Triangular.Construction.CurvatureAnalytic 13
+Count SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes 24
+Count SphericalCrystallization.External.Triangular.Construction.CurvatureEnvelope 47
+Count SphericalCrystallization.External.Triangular.Construction.CurvatureSums 105
+Count SphericalCrystallization.External.Triangular.Construction.DirectCoordinates 28
+Duplicate SphericalCrystallization.External.Triangular.Construction.DirectWaveJets OAI.AtomicTriangular.Construction.taylorPhase.eq_1
+Count SphericalCrystallization.External.Triangular.Construction.DirectWaveJets 13
+Duplicate SphericalCrystallization.External.Triangular.Construction.FarCurvature OAI.AtomicTriangular.Construction.pairJJet.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Construction.FarCurvature OAI.AtomicTriangular.Construction.pairJ.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Construction.FarCurvature OAI.AtomicTriangular.Construction.actualJ.eq_1
+Count SphericalCrystallization.External.Triangular.Construction.FarCurvature 26
+Count SphericalCrystallization.External.Triangular.Construction.FiniteAssembly 33
+Count SphericalCrystallization.External.Triangular.Construction.FiniteCoordinates 26
+Duplicate SphericalCrystallization.External.Triangular.Construction.FiniteInterpolation OAI.AtomicTriangular.Construction.actualInput.congr_simp
+Count SphericalCrystallization.External.Triangular.Construction.FiniteInterpolation 19
+Count SphericalCrystallization.External.Triangular.Construction.FiniteJets 29
+Duplicate SphericalCrystallization.External.Triangular.Construction.FinitePairBridge OAI.AtomicTriangular.Construction.inputJJet.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Construction.FinitePairBridge OAI.AtomicTriangular.Construction.Acoefficient.eq_1
+Count SphericalCrystallization.External.Triangular.Construction.FinitePairBridge 12
+Count SphericalCrystallization.External.Triangular.Construction.FiniteProjection 30
+Duplicate SphericalCrystallization.External.Triangular.Construction.FiniteRemainder OAI.AtomicTriangular.Construction.inputJJet.eq_1
+Count SphericalCrystallization.External.Triangular.Construction.FiniteRemainder 15
+Duplicate SphericalCrystallization.External.Triangular.Construction.FiniteSystem OAI.AtomicTriangular.Construction.finiteSolution.eq_1
+Count SphericalCrystallization.External.Triangular.Construction.FiniteSystem 5
+Duplicate SphericalCrystallization.External.Triangular.Construction.FiniteTargetBridge OAI.AtomicTriangular.Construction.actualParameter.eq_1
+Count SphericalCrystallization.External.Triangular.Construction.FiniteTargetBridge 10
+Count SphericalCrystallization.External.Triangular.Construction.L1Kernel 16
+Count SphericalCrystallization.External.Triangular.Construction.L1Matrix 15
+Count SphericalCrystallization.External.Triangular.Construction.NodeJets 24
+Count SphericalCrystallization.External.Triangular.Construction.Normalization 34
+Duplicate SphericalCrystallization.External.Triangular.Construction.NormalizedJets OAI.AtomicTriangular.Construction.taylorPhase.eq_1
+Count SphericalCrystallization.External.Triangular.Construction.NormalizedJets 15
+Count SphericalCrystallization.External.Triangular.Construction.PeriodicJets 13
+Duplicate SphericalCrystallization.External.Triangular.Construction.Repetition OAI.AtomicTriangular.Construction.eta.eq_1
+Count SphericalCrystallization.External.Triangular.Construction.Repetition 33
+Count SphericalCrystallization.External.Triangular.Construction.RepetitionBound 13
+Count SphericalCrystallization.External.Triangular.Construction.RepetitionOperators 36
+Count SphericalCrystallization.External.Triangular.Construction.Schur 14
+Count SphericalCrystallization.External.Triangular.Construction.SpectralJetBridge 6
+Count SphericalCrystallization.External.Triangular.Construction.SpectralProduct 17
+Count SphericalCrystallization.External.Triangular.Construction.TailCoordinates 11
+Count SphericalCrystallization.External.Triangular.Construction.TailEnumeration 67
+Duplicate SphericalCrystallization.External.Triangular.Construction.TailInterpolation OAI.AtomicTriangular.Construction.actualInput.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Construction.TailInterpolation OAI.AtomicTriangular.Construction.actualTrigonometric.congr_simp
+Count SphericalCrystallization.External.Triangular.Construction.TailInterpolation 7
+Count SphericalCrystallization.External.Triangular.Construction.TailJetVector 15
+Count SphericalCrystallization.External.Triangular.Energy.Basic 14
+Count SphericalCrystallization.External.Triangular.Energy.Cutoff 31
+Count SphericalCrystallization.External.Triangular.Energy.Definitions 8
+Count SphericalCrystallization.External.Triangular.Energy.Density 53
+Count SphericalCrystallization.External.Triangular.Energy.Gaussian 12
+Count SphericalCrystallization.External.Triangular.Energy.GaussianPoisson 34
+Count SphericalCrystallization.External.Triangular.Energy.Lattice 5
+Count SphericalCrystallization.External.Triangular.Energy.LatticePoisson 26
+SphericalCrystallization.External.Triangular.Energy.Mixtures OAI.TriangularUniversal.PositiveMixture.difference._unsafe_rec unsafe=false partial=true
+Count SphericalCrystallization.External.Triangular.Energy.Mixtures 173
+Count SphericalCrystallization.External.Triangular.Energy.PairPoisson 9
+Count SphericalCrystallization.External.Triangular.Energy.Schwartz 16
+Count SphericalCrystallization.External.Triangular.Energy.Spectral 22
+Count SphericalCrystallization.External.Triangular.Energy.Theta 27
+Duplicate SphericalCrystallization.External.Triangular.Envelope.Analytic OAI.AtomicTriangular.Construction.damping.eq_1
+Count SphericalCrystallization.External.Triangular.Envelope.Analytic 26
+Count SphericalCrystallization.External.Triangular.Envelope.Basic 17
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes 28
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm0 32
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm1 32
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm2 28
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorms 15
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiB 110
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiC 165
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiD 165
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopeSums 67
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopeSumsBase 13
+Count SphericalCrystallization.External.Triangular.Envelope.EnvelopeWaves 40
+Count SphericalCrystallization.External.Triangular.Envelope.JetEnvelopeAnalytic 9
+Count SphericalCrystallization.External.Triangular.Envelope.KernelBounds 25
+Count SphericalCrystallization.External.Triangular.Envelope.TailEnvelopeSeries 6
+Duplicate SphericalCrystallization.External.Triangular.Envelope.TargetEnvelope OAI.AtomicTriangular.Construction.Z.eq_1
+Count SphericalCrystallization.External.Triangular.Envelope.TargetEnvelope 22
+Duplicate SphericalCrystallization.External.Triangular.Lattice.LatticeGeometry OAI.AtomicTriangular.b.eq_1
+Count SphericalCrystallization.External.Triangular.Lattice.LatticeGeometry 15
+Count SphericalCrystallization.External.Triangular.Schwartz.FourierCLM 27
+Count SphericalCrystallization.External.Triangular.Schwartz.FourierPair 34
+Count SphericalCrystallization.External.Triangular.Schwartz.Gaussian 13
+Count SphericalCrystallization.External.Triangular.Schwartz.GaussianPair 69
+Count SphericalCrystallization.External.Triangular.Schwartz.InputCLM 24
+Duplicate SphericalCrystallization.External.Triangular.Schwartz.Realness OAI.AtomicTriangular.Construction.tailInput.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Schwartz.Realness OAI.AtomicTriangular.Construction.finiteInput.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Schwartz.Realness OAI.AtomicTriangular.Construction.sineFactor.eq_1
+Count SphericalCrystallization.External.Triangular.Schwartz.Realness 33
+Duplicate SphericalCrystallization.External.Triangular.Schwartz.Regularity OAI.AtomicTriangular.Construction.radial.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Schwartz.Regularity OAI.AtomicTriangular.Construction.h.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Schwartz.Regularity OAI.AtomicTriangular.Construction.H.eq_1
+Count SphericalCrystallization.External.Triangular.Schwartz.Regularity 33
+Count SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM 74
+Count SphericalCrystallization.External.Triangular.Schwartz.SpectralEnvelope 16
+Count SphericalCrystallization.External.Triangular.Schwartz.TailSpectral 28
+Count SphericalCrystallization.External.Triangular.Signs.DeletedAccuracy 20
+Count SphericalCrystallization.External.Triangular.Signs.DeletedExponential 23
+Count SphericalCrystallization.External.Triangular.Signs.DeletedJets 15
+Count SphericalCrystallization.External.Triangular.Signs.DeletedQuotient 9
+Count SphericalCrystallization.External.Triangular.Signs.Exceptional 29
+Count SphericalCrystallization.External.Triangular.Signs.ExceptionalComparison 7
+Duplicate SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval OAI.AtomicTriangular.Construction.finiteNode.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval OAI.AtomicTriangular.FiniteCertificate.nearNode.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval 20
+Count SphericalCrystallization.External.Triangular.Signs.ExceptionalSign0 145
+Count SphericalCrystallization.External.Triangular.Signs.ExceptionalSign1 145
+Count SphericalCrystallization.External.Triangular.Signs.ExceptionalSign2 145
+Count SphericalCrystallization.External.Triangular.Signs.ExceptionalSign3 145
+Count SphericalCrystallization.External.Triangular.Signs.FarSigns 19
+Count SphericalCrystallization.External.Triangular.Signs.GaussianDeleted 34
+Duplicate SphericalCrystallization.External.Triangular.Signs.NearSigns OAI.AtomicTriangular.Construction.actualJ.congr_simp
+Count SphericalCrystallization.External.Triangular.Signs.NearSigns 8
+Count SphericalCrystallization.External.Triangular.Signs.OrdinaryComparison 7
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderBoxes OAI.AtomicTriangular.Construction.nearDisplacement.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderBoxes OAI.AtomicTriangular.Construction.curvatureWave.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderBoxes OAI.AtomicTriangular.Construction.nearDisplacementNum.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.RemainderBoxes 25
+Count SphericalCrystallization.External.Triangular.Signs.RemainderData0 24
+Count SphericalCrystallization.External.Triangular.Signs.RemainderData1 24
+Count SphericalCrystallization.External.Triangular.Signs.RemainderData2 24
+Count SphericalCrystallization.External.Triangular.Signs.RemainderData3 24
+Count SphericalCrystallization.External.Triangular.Signs.RemainderData4 24
+Count SphericalCrystallization.External.Triangular.Signs.RemainderData5 24
+Count SphericalCrystallization.External.Triangular.Signs.RemainderData6 24
+Count SphericalCrystallization.External.Triangular.Signs.RemainderNorm 18
+Count SphericalCrystallization.External.Triangular.Signs.RemainderPre 3
+Count SphericalCrystallization.External.Triangular.Signs.RemainderSums0 25
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums1 OAI.AtomicTriangular.Construction.rawRemainderColumn.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums1 OAI.AtomicTriangular.Construction.rawRemainderConstant.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.RemainderSums1 25
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums2 OAI.AtomicTriangular.Construction.rawRemainderColumn.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums2 OAI.AtomicTriangular.Construction.rawRemainderConstant.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.RemainderSums2 25
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums3 OAI.AtomicTriangular.Construction.rawRemainderColumn.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums3 OAI.AtomicTriangular.Construction.rawRemainderConstant.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.RemainderSums3 25
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums4 OAI.AtomicTriangular.Construction.rawRemainderColumn.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums4 OAI.AtomicTriangular.Construction.rawRemainderConstant.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.RemainderSums4 25
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums5 OAI.AtomicTriangular.Construction.rawRemainderColumn.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums5 OAI.AtomicTriangular.Construction.rawRemainderConstant.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.RemainderSums5 25
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums6 OAI.AtomicTriangular.Construction.rawRemainderColumn.eq_1
+Duplicate SphericalCrystallization.External.Triangular.Signs.RemainderSums6 OAI.AtomicTriangular.Construction.rawRemainderConstant.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.RemainderSums6 25
+Duplicate SphericalCrystallization.External.Triangular.Signs.SignBase OAI.AtomicTriangular.Construction.finiteTaylor.eq_1
+Count SphericalCrystallization.External.Triangular.Signs.SignBase 13
+Count SphericalCrystallization.External.Triangular.Signs.Signs00 68
+Count SphericalCrystallization.External.Triangular.Signs.Signs01 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs02 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs03 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs04 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs05 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs06 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs10 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs11 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs12 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs13 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs14 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs15 136
+Count SphericalCrystallization.External.Triangular.Signs.Signs16 136
+Count SphericalCrystallization.External.Triangular.Signs.SineBarrierBase 20
+Count SphericalCrystallization.External.Triangular.Signs.SineGlobal 12
+Count SphericalCrystallization.External.Triangular.Signs.SineGrid0 40
+Count SphericalCrystallization.External.Triangular.Signs.SineGrid1 40
+Count SphericalCrystallization.External.Triangular.Signs.SineGrid2 40
+Count SphericalCrystallization.External.Triangular.Signs.SineGridAnalytic 12
+Count SphericalCrystallization.External.Triangular.Signs.SineGridChecks 2
+Count SphericalCrystallization.External.Triangular.Signs.SineGridCover 14
+Count SphericalCrystallization.External.Triangular.Signs.SineGridDefs 16
+Count SphericalCrystallization.External.Triangular.Taylor.CoefficientSpectral 35
+Count SphericalCrystallization.External.Triangular.Taylor.CurvatureData00 32
+Count SphericalCrystallization.External.Triangular.Taylor.CurvatureData01 32
+Count SphericalCrystallization.External.Triangular.Taylor.CurvatureData10 32
+Count SphericalCrystallization.External.Triangular.Taylor.CurvatureData11 32
+Duplicate SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorError OAI.AtomicTriangular.Construction.pairJJet.eq_1
+Count SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorError 5
+Count SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorIdentity 17
+Count SphericalCrystallization.External.Triangular.Taylor.Taylor 11
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorExp 2
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorExp00 35
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorExp01 35
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorExp10 35
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorExp11 35
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorPhase 24
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows00 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows01 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows02 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows03 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows04 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows05 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows06 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows10 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows11 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows12 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows13 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows14 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows15 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRows16 130
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase 13
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorSpectrum 389
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave 4
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave00 2
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave000 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave001 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave002 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave003 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave004 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave005 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave006 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave01 2
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave010 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave011 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave012 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave013 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave014 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave015 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave016 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave10 2
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave100 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave101 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave102 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave103 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave104 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave105 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave106 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave11 2
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave110 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave111 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave112 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave113 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave114 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave115 65
+Count SphericalCrystallization.External.Triangular.Taylor.TaylorWave116 65
+Duplicate SphericalCrystallization.External.Triangular.Taylor.VariationBound OAI.AtomicTriangular.Construction.frequencyDistance.eq_1
+Count SphericalCrystallization.External.Triangular.Taylor.VariationBound 13
+Duplicate SphericalCrystallization.External.Triangular.Taylor.WaveFunction OAI.AtomicTriangular.Construction.curvatureWave.eq_1
+Count SphericalCrystallization.External.Triangular.Taylor.WaveFunction 26
+Count SphericalCrystallization.FastIntervals 57
+Count StrainBridge 18
+Count StrainConclusion 6
+Count StrainCounts 33
+Count StrainFrame 9
+Count StrainGround 21
+Count StrainHex 9
+Count StrainProduct 6
+Count StrainSum 20
+Count TailIntegral 9
+Count TailTheorem 2
+Count ThomsonConclusion 6
+Count TriangleTheta 53
+Count Upper 35
+Count WaveCommon 24
+Count ZonalBasis 92
+Count ZonalDiag 10
+Count ZonalDistinct 13
+ZonalDistinctDiff Thomson.Spherical.Zonal.DD._unsafe_rec unsafe=false partial=true
+Count ZonalDistinctDiff 36
+Count ZonalDistinctRotation 33
+Count ZonalSelf 13
+Unique checked declaration names: 21727
+census passed in 0.58s
+Starting profile
+Reading Mathlib before replay of 552 modules
+Checking 1/552 Coulomb (6)
+Checking 2/552 Hexagon (23)
+Checking 3/552 Shell (15)
+Checking 4/552 Absorption (17)
+Checking 5/552 Holonomy (28)
+Checking 6/552 RoundCenter (65)
+Checking 7/552 LegendreBound (57)
+Checking 8/552 LegendreProfile (50)
+Checking 9/552 LegendreModes (36)
+Checking 10/552 CapProfile (22)
+Checking 11/552 HeightLaw (15)
+Checking 12/552 Addition (36)
+Checking 13/552 CapLimit (7)
+Checking 14/552 CapLip (35)
+Checking 15/552 CapEnergy (11)
+Checking 16/552 AnalyticEnergy (11)
+Checking 17/552 Energy (56)
+Checking 18/552 AnalyticEnergyExpansion (29)
+Checking 19/552 AnalyticEnergyTransfer (38)
+Checking 20/552 HoleMeanCore (15)
+Checking 21/552 AnalyticEnergyAssembly (4)
+Checking 22/552 CompetitorShell (26)
+Checking 23/552 CompetitorFill (16)
+Checking 24/552 CompetitorPartition (8)
+Checking 25/552 CompetitorNeutral (5)
+Checking 26/552 CompetitorRows (80)
+Checking 27/552 CompetitorHex (54)
+Checking 28/552 Competitor (37)
+Checking 29/552 Charge (58)
+Checking 30/552 LocalGap (28)
+Checking 31/552 Marking (86)
+Checking 32/552 Upper (35)
+Checking 33/552 HexMarking (62)
+Checking 34/552 Angular (34)
+Checking 35/552 Existence (10)
+Checking 36/552 Order (22)
+Checking 37/552 Budget (12)
+Checking 38/552 DualTest (20)
+Checking 39/552 Packing (23)
+Checking 40/552 RadialStars (38)
+Checking 41/552 CleanWindows (25)
+Checking 42/552 ChargedTest (4)
+Checking 43/552 CapCost (4)
+Checking 44/552 EmptyCap (26)
+Checking 45/552 FineStar (36)
+Checking 46/552 Corner (14)
+Checking 47/552 Flux (10)
+Checking 48/552 EdgeAngles (9)
+Checking 49/552 Neighbors (13)
+Checking 50/552 InverseTolerance (23)
+Checking 51/552 Cumulative (34)
+Checking 52/552 StrainCounts (33)
+Checking 53/552 StrainProduct (6)
+Checking 54/552 StrainBridge (18)
+Checking 55/552 StrainSum (20)
+Checking 56/552 StrainGround (21)
+Checking 57/552 StrainFrame (9)
+Checking 58/552 StrainHex (9)
+Checking 59/552 DyadicGeo (30)
+Checking 60/552 DyadicGeoLocal (12)
+Checking 61/552 DyadicGeoAverage (16)
+Checking 62/552 DyadicGeoModes (13)
+Checking 63/552 DyadicGeoShell (25)
+Checking 64/552 DyadicGeoCircles (13)
+Checking 65/552 DyadicGeoCover (20)
+Checking 66/552 CircleSix (18)
+Checking 67/552 CircleBand (4)
+Checking 68/552 CircleFrame (2)
+Checking 69/552 CircleNeighbors (15)
+Checking 70/552 CircleCount (19)
+Checking 71/552 CircleArea (15)
+Checking 72/552 AnalyticEnergyHoles (19)
+Checking 73/552 Arc (7)
+Checking 74/552 CirclePenalty (15)
+Checking 75/552 HoleMeanMoments (24)
+Checking 76/552 HoleMean (25)
+Checking 77/552 HoleSpan (18)
+Checking 78/552 HoleExpansion (12)
+Checking 79/552 StrainConclusion (6)
+Checking 80/552 EmailRates (53)
+Checking 81/552 AtomicGap (5)
+Checking 82/552 HankelPlane (38)
+Checking 83/552 GaussCore (16)
+Checking 84/552 AbelSmall (4)
+Checking 85/552 AbelDiagonal (9)
+Checking 86/552 CompactSpatial (15)
+Checking 87/552 Cutoff (17)
+Checking 88/552 HankelCutoff (13)
+Checking 89/552 RadialJet (46)
+Checking 90/552 JetCauchy (10)
+Checking 91/552 TriangleTheta (53)
+Checking 92/552 AtomicProfile (30)
+Checking 93/552 AtomicExtension (4)
+Checking 94/552 HankelGaussian (12)
+Checking 95/552 AtomicHankel (5)
+Checking 96/552 AtomicMargin (6)
+Checking 97/552 AtomicOrigin (10)
+Checking 98/552 GaussCoreDual (13)
+Checking 99/552 GaussCoreExtension (16)
+Checking 100/552 JetRamp (36)
+Checking 101/552 BesselODE (13)
+Checking 102/552 JetFlux (10)
+Checking 103/552 RadialSegment (9)
+Checking 104/552 RadialParts (32)
+Checking 105/552 TailIntegral (9)
+Checking 106/552 TailTheorem (2)
+Checking 107/552 AtomicAssembly (10)
+Checking 108/552 AbelFlat (15)
+Checking 109/552 AbelSwap (18)
+Checking 110/552 AbelFlatRows (4)
+Checking 111/552 Mehler (11)
+Checking 112/552 MehlerChange (36)
+Checking 113/552 AbelWave (9)
+Checking 114/552 CompactAverage (1)
+Checking 115/552 CompactQ (22)
+Checking 116/552 CompactPair (7)
+Checking 117/552 CompactPolar (6)
+Checking 118/552 HankelAngular (3)
+Checking 119/552 CompactHankel (11)
+Checking 120/552 ZonalDiag (10)
+Checking 121/552 ZonalDistinctDiff (36)
+Checking 122/552 ZonalDistinctRotation (33)
+Checking 123/552 ZonalDistinct (13)
+Checking 124/552 ZonalBasis (92)
+Checking 125/552 ZonalSelf (13)
+Checking 126/552 EmailProof (5)
+Checking 127/552 HankelTransfer (27)
+Checking 128/552 MehlerMass (4)
+Checking 129/552 MehlerRows (5)
+Checking 130/552 ProjectionTransfer (3)
+Checking 131/552 ProjectionBridge (31)
+Checking 132/552 AbelCompact (5)
+Checking 133/552 AbelSquare (24)
+Checking 134/552 AbelCurve (14)
+Checking 135/552 AbelArcOrigin (10)
+Checking 136/552 AbelExtend (16)
+Checking 137/552 AbelBeta (13)
+Checking 138/552 AbelBetaMap (9)
+Checking 139/552 AbelTriangle (8)
+Checking 140/552 AbelInject (6)
+Checking 141/552 AbelSecant (7)
+Checking 142/552 AbelError (11)
+Checking 143/552 AbelParam (2)
+Checking 144/552 AbelKernel (10)
+Checking 145/552 AbelRows (17)
+Checking 146/552 AbelIncrement (12)
+Checking 147/552 AbelSimplex (2)
+Checking 148/552 AbelRestore (4)
+Checking 149/552 AbelProfile (18)
+Checking 150/552 AbelScaledProjection (6)
+Checking 151/552 AbelSquaredProjection (3)
+Checking 152/552 AbelIdentity (5)
+Checking 153/552 AbelLift (6)
+Checking 154/552 AbelJoin (9)
+Checking 155/552 AbelSmoothIncrement (2)
+Checking 156/552 AbelPole (6)
+Checking 157/552 AbelSolution (3)
+Checking 158/552 AtomicLower (2)
+Checking 159/552 SphericalCrystallization.External.Triangular.Basic (135)
+Checking 160/552 SphericalCrystallization.FastIntervals (57)
+Checking 161/552 SphericalCrystallization.External.Triangular.Certificate.WaveIntervals (1119)
+Checking 162/552 SphericalCrystallization.External.Triangular.Envelope.Basic (17)
+Checking 163/552 SphericalCrystallization.External.Triangular.Envelope.Analytic (26)
+Checking 164/552 SphericalCrystallization.External.Triangular.Schwartz.TailSpectral (28)
+Checking 165/552 SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM (74)
+Checking 166/552 SphericalCrystallization.External.Triangular.Schwartz.FourierCLM (27)
+Checking 167/552 WaveCommon (24)
+Checking 168/552 AtomicImportedWave (7)
+Checking 169/552 SphericalCrystallization.External.Triangular.Schwartz.InputCLM (24)
+Checking 170/552 SphericalCrystallization.External.Triangular.Schwartz.Gaussian (13)
+Checking 171/552 SphericalCrystallization.External.Triangular.Schwartz.Regularity (30)
+Checking 172/552 SphericalCrystallization.External.Triangular.Schwartz.Realness (31)
+Checking 173/552 SphericalCrystallization.External.Triangular.Schwartz.FourierPair (34)
+Checking 174/552 AtomicImportedCombination (3)
+Checking 175/552 SphericalCrystallization.External.Triangular.Auxiliary.Bernstein (16)
+Checking 176/552 SphericalCrystallization.External.Triangular.Certificate.WaveExpData (128)
+Checking 177/552 SphericalCrystallization.External.Triangular.Certificate.WaveJetsData (181)
+Checking 178/552 SphericalCrystallization.External.Triangular.Certificate.JetMatrix (99)
+Checking 179/552 SphericalCrystallization.External.Triangular.Auxiliary.MatrixNorm (34)
+Checking 180/552 SphericalCrystallization.External.Triangular.Certificate.MatrixInterval (19)
+Checking 181/552 SphericalCrystallization.External.Triangular.Certificate.Inverse (198)
+Checking 182/552 SphericalCrystallization.External.Triangular.Construction.L1Kernel (16)
+Checking 183/552 SphericalCrystallization.External.Triangular.Construction.L1Matrix (15)
+Checking 184/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes (28)
+Checking 185/552 SphericalCrystallization.External.Triangular.Envelope.JetEnvelopeAnalytic (9)
+Checking 186/552 SphericalCrystallization.External.Triangular.Auxiliary.IntegralBounds (7)
+Checking 187/552 SphericalCrystallization.External.Triangular.Schwartz.SpectralEnvelope (16)
+Checking 188/552 SphericalCrystallization.External.Triangular.Construction.TailJetVector (15)
+Checking 189/552 SphericalCrystallization.External.Triangular.Construction.PeriodicJets (13)
+Checking 190/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm0 (32)
+Checking 191/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm1 (32)
+Checking 192/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm2 (28)
+Checking 193/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorms (15)
+Checking 194/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopeWaves (40)
+Checking 195/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiB (110)
+Checking 196/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiC (165)
+Checking 197/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiD (165)
+Checking 198/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopeSumsBase (13)
+Checking 199/552 SphericalCrystallization.External.Triangular.Envelope.EnvelopeSums (67)
+Checking 200/552 SphericalCrystallization.External.Triangular.Construction.TailEnumeration (67)
+Checking 201/552 SphericalCrystallization.External.Triangular.Envelope.TailEnvelopeSeries (6)
+Checking 202/552 SphericalCrystallization.External.Triangular.Envelope.KernelBounds (25)
+Checking 203/552 SphericalCrystallization.External.Triangular.Construction.BlockOperators (49)
+Checking 204/552 SphericalCrystallization.External.Triangular.Construction.Repetition (33)
+Checking 205/552 SphericalCrystallization.External.Triangular.Construction.RepetitionBound (13)
+Checking 206/552 SphericalCrystallization.External.Triangular.Construction.RepetitionOperators (36)
+Checking 207/552 SphericalCrystallization.External.Triangular.Certificate.Param (12)
+Checking 208/552 SphericalCrystallization.External.Triangular.Certificate.Polytope (10)
+Checking 209/552 SphericalCrystallization.External.Triangular.Certificate.PolytopeInterval (18)
+Checking 210/552 SphericalCrystallization.External.Triangular.Certificate.ParamActual (33)
+Checking 211/552 SphericalCrystallization.External.Triangular.Envelope.TargetEnvelope (21)
+Checking 212/552 AtomicImportedTarget (6)
+Checking 213/552 SphericalCrystallization.External.Triangular.Certificate.ParamInterval (81)
+Checking 214/552 SphericalCrystallization.External.Triangular.Certificate.ParamRHS (126)
+Checking 215/552 SphericalCrystallization.External.Triangular.Certificate.ParamU (130)
+Checking 216/552 SphericalCrystallization.External.Triangular.Certificate.ParamA (157)
+Checking 217/552 SphericalCrystallization.External.Triangular.Certificate.ParamNormBase (2)
+Checking 218/552 SphericalCrystallization.External.Triangular.Certificate.ParamNorm (10)
+Checking 219/552 SphericalCrystallization.External.Triangular.Certificate.TargetInterval (246)
+Checking 220/552 SphericalCrystallization.External.Triangular.Construction.Schur (14)
+Checking 221/552 SphericalCrystallization.External.Triangular.Construction.ConcreteSchur (53)
+Checking 222/552 SphericalCrystallization.External.Triangular.Construction.ActualCorrection (49)
+Checking 223/552 SphericalCrystallization.External.Triangular.Construction.ActualInput (30)
+Checking 224/552 AtomicImportedCorrection (14)
+Checking 225/552 SphericalCrystallization.External.Triangular.Taylor.VariationBound (12)
+Checking 226/552 SphericalCrystallization.External.Triangular.Taylor.Taylor (11)
+Checking 227/552 SphericalCrystallization.External.Triangular.Taylor.TaylorPhase (24)
+Checking 228/552 SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes (24)
+Checking 229/552 SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorIdentity (17)
+Checking 230/552 SphericalCrystallization.External.Triangular.Taylor.WaveFunction (26)
+Checking 231/552 SphericalCrystallization.External.Triangular.Taylor.CoefficientSpectral (35)
+Checking 232/552 SphericalCrystallization.External.Triangular.Construction.NormalizedJets (15)
+Checking 233/552 SphericalCrystallization.External.Triangular.Construction.SpectralJetBridge (6)
+Checking 234/552 SphericalCrystallization.External.Triangular.Construction.SpectralProduct (17)
+Checking 235/552 AtomicImportedSpectral (18)
+Checking 236/552 RadialScale (7)
+Checking 237/552 RadialPairCore (27)
+Checking 238/552 RadialBounds (33)
+Checking 239/552 RadialFourier (6)
+Checking 240/552 RadialPair (1)
+Checking 241/552 RadialAssembly (23)
+Checking 242/552 RadialDisk (10)
+Checking 243/552 RadialWeight (14)
+Checking 244/552 RadialControl (19)
+Checking 245/552 AtomicImportedEnvelope (9)
+Checking 246/552 SphericalCrystallization.External.Triangular.Construction.FiniteJets (28)
+Checking 247/552 SphericalCrystallization.External.Triangular.Construction.NodeJets (24)
+Checking 248/552 SphericalCrystallization.External.Triangular.Construction.DirectWaveJets (12)
+Checking 249/552 SphericalCrystallization.External.Triangular.Construction.DirectCoordinates (28)
+Checking 250/552 SphericalCrystallization.External.Triangular.Construction.FiniteCoordinates (26)
+Checking 251/552 SphericalCrystallization.External.Triangular.Construction.TailCoordinates (11)
+Checking 252/552 SphericalCrystallization.External.Triangular.Construction.FiniteProjection (30)
+Checking 253/552 SphericalCrystallization.External.Triangular.Construction.FiniteAssembly (33)
+Checking 254/552 SphericalCrystallization.External.Triangular.Construction.FiniteSystem (4)
+Checking 255/552 SphericalCrystallization.External.Triangular.Construction.FiniteTargetBridge (9)
+Checking 256/552 SphericalCrystallization.External.Triangular.Construction.ActualTail (18)
+Checking 257/552 SphericalCrystallization.External.Triangular.Construction.TailInterpolation (5)
+Checking 258/552 SphericalCrystallization.External.Triangular.Construction.FiniteInterpolation (18)
+Checking 259/552 SphericalCrystallization.External.Triangular.Construction.ActualInterpolation (25)
+Checking 260/552 SphericalCrystallization.External.Triangular.Construction.FinitePairBridge (11)
+Checking 261/552 SphericalCrystallization.External.Triangular.Construction.CoefficientAddition (7)
+Checking 262/552 SphericalCrystallization.External.Triangular.Construction.AtomicCurvature (2)
+Checking 263/552 SphericalCrystallization.External.Triangular.Construction.CurvatureAnalytic (11)
+Checking 264/552 SphericalCrystallization.External.Triangular.Taylor.CurvatureData00 (32)
+Checking 265/552 SphericalCrystallization.External.Triangular.Taylor.CurvatureData01 (32)
+Checking 266/552 SphericalCrystallization.External.Triangular.Taylor.CurvatureData10 (32)
+Checking 267/552 SphericalCrystallization.External.Triangular.Taylor.CurvatureData11 (32)
+Checking 268/552 SphericalCrystallization.External.Triangular.Construction.CurvatureSums (105)
+Checking 269/552 SphericalCrystallization.External.Triangular.Construction.CurvatureEnvelope (47)
+Checking 270/552 SphericalCrystallization.External.Triangular.Auxiliary.ExponentialTail (13)
+Checking 271/552 SphericalCrystallization.External.Triangular.Signs.DeletedExponential (23)
+Checking 272/552 SphericalCrystallization.External.Triangular.Signs.DeletedQuotient (9)
+Checking 273/552 SphericalCrystallization.External.Triangular.Signs.DeletedJets (15)
+Checking 274/552 SphericalCrystallization.External.Triangular.Taylor.TaylorSpectrum (389)
+Checking 275/552 SphericalCrystallization.External.Triangular.Taylor.TaylorExp00 (35)
+Checking 276/552 SphericalCrystallization.External.Triangular.Taylor.TaylorExp01 (35)
+Checking 277/552 SphericalCrystallization.External.Triangular.Taylor.TaylorExp10 (35)
+Checking 278/552 SphericalCrystallization.External.Triangular.Taylor.TaylorExp11 (35)
+Checking 279/552 SphericalCrystallization.External.Triangular.Taylor.TaylorExp (2)
+Checking 280/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave (4)
+Checking 281/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave000 (65)
+Checking 282/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave001 (65)
+Checking 283/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave002 (65)
+Checking 284/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave003 (65)
+Checking 285/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave004 (65)
+Checking 286/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave005 (65)
+Checking 287/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave006 (65)
+Checking 288/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave00 (2)
+Checking 289/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave010 (65)
+Checking 290/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave011 (65)
+Checking 291/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave012 (65)
+Checking 292/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave013 (65)
+Checking 293/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave014 (65)
+Checking 294/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave015 (65)
+Checking 295/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave016 (65)
+Checking 296/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave01 (2)
+Checking 297/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave100 (65)
+Checking 298/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave101 (65)
+Checking 299/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave102 (65)
+Checking 300/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave103 (65)
+Checking 301/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave104 (65)
+Checking 302/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave105 (65)
+Checking 303/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave106 (65)
+Checking 304/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave10 (2)
+Checking 305/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave110 (65)
+Checking 306/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave111 (65)
+Checking 307/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave112 (65)
+Checking 308/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave113 (65)
+Checking 309/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave114 (65)
+Checking 310/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave115 (65)
+Checking 311/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave116 (65)
+Checking 312/552 SphericalCrystallization.External.Triangular.Taylor.TaylorWave11 (2)
+Checking 313/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase (13)
+Checking 314/552 SphericalCrystallization.External.Triangular.Signs.RemainderBoxes (24)
+Checking 315/552 SphericalCrystallization.External.Triangular.Signs.RemainderNorm (18)
+Checking 316/552 SphericalCrystallization.External.Triangular.Signs.RemainderData0 (24)
+Checking 317/552 SphericalCrystallization.External.Triangular.Signs.RemainderSums0 (25)
+Checking 318/552 SphericalCrystallization.External.Triangular.Signs.RemainderData1 (24)
+Checking 319/552 SphericalCrystallization.External.Triangular.Signs.RemainderSums1 (23)
+Checking 320/552 SphericalCrystallization.External.Triangular.Signs.RemainderData2 (24)
+Checking 321/552 SphericalCrystallization.External.Triangular.Signs.RemainderSums2 (23)
+Checking 322/552 SphericalCrystallization.External.Triangular.Signs.RemainderData3 (24)
+Checking 323/552 SphericalCrystallization.External.Triangular.Signs.RemainderSums3 (23)
+Checking 324/552 SphericalCrystallization.External.Triangular.Signs.RemainderData4 (24)
+Checking 325/552 SphericalCrystallization.External.Triangular.Signs.RemainderSums4 (23)
+Checking 326/552 SphericalCrystallization.External.Triangular.Signs.RemainderData5 (24)
+Checking 327/552 SphericalCrystallization.External.Triangular.Signs.RemainderSums5 (23)
+Checking 328/552 SphericalCrystallization.External.Triangular.Signs.RemainderData6 (24)
+Checking 329/552 SphericalCrystallization.External.Triangular.Signs.RemainderSums6 (23)
+Checking 330/552 SphericalCrystallization.External.Triangular.Signs.RemainderPre (3)
+Checking 331/552 SphericalCrystallization.External.Triangular.Construction.FiniteRemainder (14)
+Checking 332/552 SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorError (4)
+Checking 333/552 SphericalCrystallization.External.Triangular.Signs.DeletedAccuracy (20)
+Checking 334/552 SphericalCrystallization.External.Triangular.Signs.SignBase (13)
+Checking 335/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows10 (130)
+Checking 336/552 SphericalCrystallization.External.Triangular.Signs.Signs10 (136)
+Checking 337/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows11 (130)
+Checking 338/552 SphericalCrystallization.External.Triangular.Signs.Signs11 (136)
+Checking 339/552 AtomicImportedMargins (4)
+Checking 340/552 AtlasEdgePot (4)
+Checking 341/552 CellKernel (15)
+Checking 342/552 CellLaw (21)
+Checking 343/552 AtlasDebit (15)
+Checking 344/552 CellGaussianTaylor (9)
+Checking 345/552 CellModular (28)
+Checking 346/552 CellStrained (25)
+Checking 347/552 CellAverage (9)
+Checking 348/552 CellHeatTail (7)
+Checking 349/552 CellMellin (11)
+Checking 350/552 CellEwald (12)
+Checking 351/552 CellShift (23)
+Checking 352/552 CellCancellation (3)
+Checking 353/552 CellInterchange (5)
+Checking 354/552 CellFar (3)
+Checking 355/552 CellQuarter (13)
+Checking 356/552 CellMassMap (3)
+Checking 357/552 CellMass (14)
+Checking 358/552 CellTileBase (25)
+Checking 359/552 CellTile (1)
+Checking 360/552 CellCentered (6)
+Checking 361/552 CellReflect (4)
+Checking 362/552 CellSmear (14)
+Checking 363/552 CellTail (8)
+Checking 364/552 CellEven (14)
+Checking 365/552 AtlasPlaneKernel (3)
+Checking 366/552 CellMix (8)
+Checking 367/552 CellRotate (9)
+Checking 368/552 CellOrbit (25)
+Checking 369/552 CellNormalize (14)
+Checking 370/552 CellSums (6)
+Checking 371/552 CellConcrete (8)
+Checking 372/552 AtlasRows (41)
+Checking 373/552 AtlasPush (4)
+Checking 374/552 AtlasNear (5)
+Checking 375/552 AtlasDifference (3)
+Checking 376/552 AtlasCoulomb (42)
+Checking 377/552 AtlasCoulombBound (7)
+Checking 378/552 AtlasCurveJet (20)
+Checking 379/552 AtlasCurveBound (4)
+Checking 380/552 AtlasDisk (10)
+Checking 381/552 AtlasPacking (10)
+Checking 382/552 AtlasPlanarPacking (11)
+Checking 383/552 AtlasExterior (21)
+Checking 384/552 AtlasPaths (34)
+Checking 385/552 AtlasPlanarLines (5)
+Checking 386/552 AtlasRemote (31)
+Checking 387/552 AtlasLocal (22)
+Checking 388/552 AtlasCoulombPerturb (35)
+Checking 389/552 AtlasCurvePerturb (3)
+Checking 390/552 AtlasCompareLines (3)
+Checking 391/552 AtlasMatch (8)
+Checking 392/552 AtlasTangent (7)
+Checking 393/552 AtlasWindow (42)
+Checking 394/552 AtlasEdge (11)
+Checking 395/552 GeoAxis (32)
+Checking 396/552 GeoRotations (70)
+Checking 397/552 GeoWeakTests (67)
+Checking 398/552 GeoForms (98)
+Checking 399/552 GeoFlux (13)
+Checking 400/552 GeoAxisHeight (9)
+Checking 401/552 GeoLatitudeFrame (26)
+Checking 402/552 GeoMeridian (13)
+Checking 403/552 GeoBasis (26)
+Checking 404/552 GeoLatitudeOrbit (7)
+Checking 405/552 GeoLatitude (6)
+Checking 406/552 GeoLayer (7)
+Checking 407/552 GeoPhase (3)
+Checking 408/552 GeoBoundary (11)
+Checking 409/552 GeoVelocity (1)
+Checking 410/552 GeoCharts (3)
+Checking 411/552 GeoPolar (14)
+Checking 412/552 GeoDevelop (6)
+Checking 413/552 GeoTorsion (46)
+Checking 414/552 GeoColumn (3)
+Checking 415/552 GeoCofactor (4)
+Checking 416/552 GeoSmooth (7)
+Checking 417/552 GeoStress (47)
+Checking 418/552 GeoConnection (30)
+Checking 419/552 GeoGerms (3)
+Checking 420/552 GeoMaps (22)
+Checking 421/552 GeoChartMap (30)
+Checking 422/552 AtlasArea (3)
+Checking 423/552 AtlasScales (2)
+Checking 424/552 AtlasTubes (45)
+Checking 425/552 AtlasDepth (9)
+Checking 426/552 AtlasArcs (6)
+Checking 427/552 AtlasNetwork (25)
+Checking 428/552 AtlasSeam (37)
+Checking 429/552 AtlasCuts (39)
+Checking 430/552 AtlasSurface (47)
+Checking 431/552 AtlasTiles (36)
+Checking 432/552 GeoCapPath (1)
+Checking 433/552 GeoReach (8)
+Checking 434/552 GeoCollar (7)
+Checking 435/552 EmailMetrics (17)
+Checking 436/552 SphericalCrystallization.Defs (83)
+Checking 437/552 GoelLink (11)
+Checking 438/552 GoelBoth (1)
+Checking 439/552 GoelDistance (12)
+Checking 440/552 GoelRates (13)
+Checking 441/552 GoelWitness (22)
+Checking 442/552 GoelExact (7)
+Checking 443/552 GoelCounts (6)
+Checking 444/552 GoelEmail (2)
+Checking 445/552 GoelAtomic (1)
+Checking 446/552 GoelProjection (1)
+Checking 447/552 GoelInverse (1)
+Checking 448/552 GoelAngular (6)
+Checking 449/552 GoelCollar (6)
+Checking 450/552 GoelPlanar (2)
+Checking 451/552 GoelPhase (5)
+Checking 452/552 GoelSurface (7)
+Checking 453/552 GoelTiles (5)
+Checking 454/552 GoelStretch (5)
+Checking 455/552 GoelMaps (5)
+Checking 456/552 GoelInterior (6)
+Checking 457/552 SphericalCrystallization.External.Triangular.Energy.Basic (14)
+Checking 458/552 SphericalCrystallization.External.Triangular.Energy.Definitions (8)
+Checking 459/552 SphericalCrystallization.External.Triangular.Energy.Theta (27)
+Checking 460/552 SphericalCrystallization.External.Triangular.Energy.Mixtures (173)
+Checking 461/552 SphericalCrystallization.External.Triangular.Lattice.LatticeGeometry (14)
+Checking 462/552 SphericalCrystallization.External.Triangular.Energy.LatticePoisson (26)
+Checking 463/552 SphericalCrystallization.External.Triangular.Energy.PairPoisson (9)
+Checking 464/552 SphericalCrystallization.External.Triangular.Signs.SineBarrierBase (20)
+Checking 465/552 SphericalCrystallization.External.Triangular.Signs.SineGridDefs (16)
+Checking 466/552 SphericalCrystallization.External.Triangular.Signs.SineGridAnalytic (12)
+Checking 467/552 SphericalCrystallization.External.Triangular.Construction.FarCurvature (22)
+Checking 468/552 SphericalCrystallization.External.Triangular.Auxiliary.PolynomialShift (5)
+Checking 469/552 SphericalCrystallization.External.Triangular.Signs.Exceptional (28)
+Checking 470/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows00 (130)
+Checking 471/552 SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval (16)
+Checking 472/552 SphericalCrystallization.External.Triangular.Signs.ExceptionalSign0 (145)
+Checking 473/552 SphericalCrystallization.External.Triangular.Signs.ExceptionalSign1 (145)
+Checking 474/552 SphericalCrystallization.External.Triangular.Signs.ExceptionalSign2 (145)
+Checking 475/552 SphericalCrystallization.External.Triangular.Signs.ExceptionalSign3 (145)
+Checking 476/552 SphericalCrystallization.External.Triangular.Signs.ExceptionalComparison (7)
+Checking 477/552 SphericalCrystallization.External.Triangular.Signs.GaussianDeleted (34)
+Checking 478/552 SphericalCrystallization.External.Triangular.Signs.Signs00 (68)
+Checking 479/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows01 (130)
+Checking 480/552 SphericalCrystallization.External.Triangular.Signs.Signs01 (136)
+Checking 481/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows02 (130)
+Checking 482/552 SphericalCrystallization.External.Triangular.Signs.Signs02 (136)
+Checking 483/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows03 (130)
+Checking 484/552 SphericalCrystallization.External.Triangular.Signs.Signs03 (136)
+Checking 485/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows04 (130)
+Checking 486/552 SphericalCrystallization.External.Triangular.Signs.Signs04 (136)
+Checking 487/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows05 (130)
+Checking 488/552 SphericalCrystallization.External.Triangular.Signs.Signs05 (136)
+Checking 489/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows06 (130)
+Checking 490/552 SphericalCrystallization.External.Triangular.Signs.Signs06 (136)
+Checking 491/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows12 (130)
+Checking 492/552 SphericalCrystallization.External.Triangular.Signs.Signs12 (136)
+Checking 493/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows13 (130)
+Checking 494/552 SphericalCrystallization.External.Triangular.Signs.Signs13 (136)
+Checking 495/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows14 (130)
+Checking 496/552 SphericalCrystallization.External.Triangular.Signs.Signs14 (136)
+Checking 497/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows15 (130)
+Checking 498/552 SphericalCrystallization.External.Triangular.Signs.Signs15 (136)
+Checking 499/552 SphericalCrystallization.External.Triangular.Taylor.TaylorRows16 (130)
+Checking 500/552 SphericalCrystallization.External.Triangular.Signs.Signs16 (136)
+Checking 501/552 SphericalCrystallization.External.Triangular.Signs.OrdinaryComparison (7)
+Checking 502/552 SphericalCrystallization.External.Triangular.Signs.NearSigns (7)
+Checking 503/552 SphericalCrystallization.External.Triangular.Signs.SineGrid0 (40)
+Checking 504/552 SphericalCrystallization.External.Triangular.Signs.SineGrid1 (40)
+Checking 505/552 SphericalCrystallization.External.Triangular.Signs.SineGrid2 (40)
+Checking 506/552 SphericalCrystallization.External.Triangular.Signs.SineGridChecks (2)
+Checking 507/552 SphericalCrystallization.External.Triangular.Signs.SineGridCover (14)
+Checking 508/552 SphericalCrystallization.External.Triangular.Signs.SineGlobal (12)
+Checking 509/552 SphericalCrystallization.External.Triangular.Signs.FarSigns (19)
+Checking 510/552 SphericalCrystallization.External.Triangular.Construction.Normalization (34)
+Checking 511/552 SphericalCrystallization.External.Triangular.Schwartz.GaussianPair (69)
+Checking 512/552 SphericalCrystallization.External.Triangular.Energy.GaussianPoisson (34)
+Checking 513/552 SphericalCrystallization.External.Triangular.Energy.Lattice (5)
+Checking 514/552 SphericalCrystallization.External.Triangular.Energy.Spectral (22)
+Checking 515/552 SphericalCrystallization.External.Triangular.Energy.Cutoff (31)
+Checking 516/552 SphericalCrystallization.External.Triangular.Energy.Density (53)
+Checking 517/552 SphericalCrystallization.External.Triangular.Energy.Schwartz (16)
+Checking 518/552 SphericalCrystallization.External.Triangular.Energy.Gaussian (12)
+Checking 519/552 AtomicImportedProof (25)
+Checking 520/552 AtlasAngle (4)
+Checking 521/552 AtlasOrientation (57)
+Checking 522/552 AtlasCylinder (16)
+Checking 523/552 AtlasCubic (61)
+Checking 524/552 AtlasBulk (20)
+Checking 525/552 AtlasRounding (26)
+Checking 526/552 AtlasShift (10)
+Checking 527/552 AtlasChord (47)
+Checking 528/552 AtlasChordSigns (32)
+Checking 529/552 AtlasChordBalance (8)
+Checking 530/552 AtlasRoot (50)
+Checking 531/552 AtlasSegment (67)
+Checking 532/552 AtlasLeafSlope (4)
+Checking 533/552 AtlasComparison (2)
+Checking 534/552 AtlasMatched (9)
+Checking 535/552 AtlasEdgeChain (9)
+Checking 536/552 AtlasTaylor (27)
+Checking 537/552 AtlasTaylorBounds (51)
+Checking 538/552 AtlasFamily (27)
+Checking 539/552 AtlasRootDeriv (10)
+Checking 540/552 AtlasTaylorDeriv (8)
+Checking 541/552 AtlasDyadicChain (2)
+Checking 542/552 AtlasTaylorTips (12)
+Checking 543/552 AtlasBlend (13)
+Checking 544/552 AtlasCylinderArea (24)
+Checking 545/552 AtlasCylinderTile (2)
+Checking 546/552 AtlasUnitMeasure (13)
+Checking 547/552 AtlasChartLaw (3)
+Checking 548/552 GeoDiskMoment (42)
+Checking 549/552 GeoOverlap (44)
+Checking 550/552 GeoStarCone (4)
+Checking 551/552 GeoStarBall (6)
+Checking 552/552 GeoStarOrientation (14)
+Kernel replay completed. 18877 declarations. 14 unsafe or partial entries excluded by Lean.
+profile passed in 1459.92s
+Starting upper
+Reading Mathlib before replay of 495 modules
+Checking 1/495 Coulomb (6)
+Checking 2/495 Hexagon (23)
+Checking 3/495 Shell (15)
+Checking 4/495 Absorption (17)
+Checking 5/495 Holonomy (28)
+Checking 6/495 RoundCenter (65)
+Checking 7/495 GeoDiskMoment (42)
+Checking 8/495 GeoGreen (30)
+Checking 9/495 GeoGreenDisk (50)
+Checking 10/495 GeoGreenPairs (19)
+Checking 11/495 GeoGreenBlend (21)
+Checking 12/495 GeoGreenSegment (20)
+Checking 13/495 GeoGreenHalf (6)
+Checking 14/495 GeoGreenTransfer (34)
+Checking 15/495 GeoGreenReference (32)
+Checking 16/495 GeoGreenLocal (15)
+Checking 17/495 LegendreBound (57)
+Checking 18/495 LegendreProfile (50)
+Skipping compiler auxiliary Thomson.Legendre.pair._unsafe_rec
+Checking 19/495 LegendreModes (36)
+Skipping compiler auxiliary Thomson.Legendre.L._unsafe_rec
+Checking 20/495 CapProfile (22)
+Checking 21/495 HeightLaw (15)
+Checking 22/495 Addition (36)
+Checking 23/495 CapLimit (7)
+Checking 24/495 CapLip (35)
+Checking 25/495 CapEnergy (11)
+Checking 26/495 AnalyticEnergy (11)
+Checking 27/495 Energy (56)
+Checking 28/495 AnalyticEnergyExpansion (29)
+Skipping compiler auxiliary Thomson.AnalyticEnergy.D._unsafe_rec
+Checking 29/495 AnalyticEnergyTransfer (38)
+Skipping compiler auxiliary Thomson.Spherical.Zonal.DD._unsafe_rec
+Checking 30/495 ZonalDistinctDiff (36)
+Checking 31/495 ZonalDistinctRotation (33)
+Checking 32/495 ZonalDistinct (13)
+Checking 33/495 GeoRotations (70)
+Checking 34/495 GeoLatitudeFrame (26)
+Checking 35/495 GeoMeridian (13)
+Checking 36/495 LocalGap (28)
+Skipping compiler auxiliary Thomson.Marking.many._unsafe_rec
+Skipping compiler auxiliary Thomson.Marking.total._unsafe_rec
+Checking 37/495 Marking (86)
+Checking 38/495 Upper (35)
+Checking 39/495 HexMarking (62)
+Checking 40/495 Angular (34)
+Checking 41/495 Packing (23)
+Checking 42/495 Order (22)
+Checking 43/495 Existence (10)
+Checking 44/495 Budget (13)
+Checking 45/495 DualTest (20)
+Checking 46/495 RadialStars (38)
+Checking 47/495 CleanWindows (25)
+Checking 48/495 Charge (58)
+Checking 49/495 ChargedTest (4)
+Checking 50/495 CapCost (4)
+Checking 51/495 Flux (10)
+Checking 52/495 EmptyCap (26)
+Checking 53/495 FineStar (36)
+Checking 54/495 Corner (14)
+Checking 55/495 EdgeAngles (9)
+Checking 56/495 Neighbors (13)
+Checking 57/495 InverseTolerance (23)
+Checking 58/495 Cumulative (34)
+Checking 59/495 StrainProduct (6)
+Checking 60/495 StrainCounts (33)
+Checking 61/495 StrainBridge (18)
+Checking 62/495 StrainSum (20)
+Checking 63/495 StrainGround (21)
+Checking 64/495 StrainFrame (9)
+Checking 65/495 StrainHex (9)
+Checking 66/495 DyadicGeo (30)
+Checking 67/495 DyadicGeoLocal (12)
+Checking 68/495 DyadicGeoAverage (16)
+Checking 69/495 DyadicGeoModes (13)
+Checking 70/495 DyadicGeoShell (25)
+Checking 71/495 HoleMeanCore (14)
+Checking 72/495 HoleSpan (18)
+Checking 73/495 HoleMeanMoments (24)
+Checking 74/495 HoleMean (25)
+Checking 75/495 CircleSix (18)
+Checking 76/495 CircleFrame (2)
+Checking 77/495 CircleBand (4)
+Checking 78/495 CircleNeighbors (15)
+Checking 79/495 CircleCount (19)
+Checking 80/495 CircleArea (15)
+Checking 81/495 AnalyticEnergyHoles (19)
+Checking 82/495 Arc (7)
+Checking 83/495 CirclePenalty (15)
+Checking 84/495 HoleExpansion (12)
+Checking 85/495 DyadicGeoCircles (13)
+Checking 86/495 DyadicGeoCover (20)
+Checking 87/495 CompetitorShell (26)
+Checking 88/495 CompetitorFill (16)
+Checking 89/495 CompetitorPartition (8)
+Checking 90/495 CompetitorNeutral (5)
+Checking 91/495 CompetitorRows (80)
+Checking 92/495 CompetitorHex (54)
+Checking 93/495 Competitor (37)
+Checking 94/495 AnalyticEnergyAssembly (4)
+Checking 95/495 StrainConclusion (6)
+Checking 96/495 EmailRates (53)
+Checking 97/495 ZonalDiag (10)
+Checking 98/495 ZonalBasis (92)
+Checking 99/495 ZonalSelf (13)
+Checking 100/495 TriangleTheta (53)
+Checking 101/495 EmailProof (5)
+Checking 102/495 GeoWeakTests (67)
+Checking 103/495 GeoForms (98)
+Checking 104/495 GeoFlux (13)
+Checking 105/495 GeoAxisHeight (9)
+Checking 106/495 GeoAxis (32)
+Checking 107/495 GeoBasis (26)
+Checking 108/495 GeoStarOrientation (14)
+Checking 109/495 GeoVolumeCalc (13)
+Checking 110/495 GeoDistortion (7)
+Checking 111/495 GeoStarLabels (29)
+Checking 112/495 GeoOverlap (44)
+Checking 113/495 GeoStarCone (4)
+Checking 114/495 GeoStarBall (6)
+Checking 115/495 GeoStarChart (11)
+Checking 116/495 GeoStarGlue (4)
+Checking 117/495 GeoStarCocycle (39)
+Checking 118/495 GeoStarContinuous (9)
+Checking 119/495 GeoFaceJet (15)
+Checking 120/495 GeoFaceMetric (12)
+Checking 121/495 GeoLayer (7)
+Checking 122/495 GeoFaceAE (10)
+Checking 123/495 GeoNormalKernel (13)
+Checking 124/495 GeoGnomonic (46)
+Checking 125/495 GeoGnomonicJet (16)
+Checking 126/495 GeoGnomonicBounds (5)
+Checking 127/495 GeoGnomonicInverse (9)
+Checking 128/495 GeoBallDomination (1)
+Checking 129/495 GeoGnomonicMeasure (4)
+Checking 130/495 GeoSourceKernel (2)
+Checking 131/495 GeoRoundKernel (6)
+Checking 132/495 GeoChordBump (13)
+Checking 133/495 GeoPhase (3)
+Checking 134/495 GeoVelocity (1)
+Checking 135/495 GeoLatitudeOrbit (7)
+Checking 136/495 GeoLatitude (6)
+Checking 137/495 GeoBoundary (11)
+Checking 138/495 GeoCharts (3)
+Checking 139/495 GeoPolar (14)
+Checking 140/495 GeoDevelop (6)
+Checking 141/495 GeoTorsion (46)
+Checking 142/495 GeoMaps (22)
+Checking 143/495 GeoTangentKernel (3)
+Checking 144/495 GeoZeroKernel (11)
+Checking 145/495 GeoBumpMass (15)
+Checking 146/495 GeoBumpScale (5)
+Checking 147/495 GeoKernelBounds (2)
+Checking 148/495 GeoBumpReference (1)
+Checking 149/495 GeoWeightedKernel (6)
+Checking 150/495 GeoGreenSky (14)
+Checking 151/495 GeoKernelTransfer (9)
+Checking 152/495 GeoKernelBase (5)
+Checking 153/495 GeoFixedEstimate (2)
+Checking 154/495 GeoKernelDisk (1)
+Checking 155/495 GeoStarDisk (13)
+Checking 156/495 GeoStarCompatible (10)
+Checking 157/495 GeoReach (8)
+Checking 158/495 GeoCapPath (1)
+Checking 159/495 GeoCollar (7)
+Checking 160/495 GeoStarAnchored (6)
+Checking 161/495 GeoCapMetric (5)
+Checking 162/495 GeoKernelMotion (3)
+Checking 163/495 GeoLineLip (1)
+Checking 164/495 GeoCapLip (7)
+Checking 165/495 GeoFaceSign (12)
+Checking 166/495 GeoPlaneDet (1)
+Checking 167/495 GeoGnomonicDistortion (10)
+Checking 168/495 GeoGnomonicGreen (6)
+Checking 169/495 GeoAlignedKernel (10)
+Checking 170/495 GeoMetricCovariant (3)
+Checking 171/495 GeoMetricHessian (7)
+Checking 172/495 GeoColumn (3)
+Checking 173/495 GeoSmooth (7)
+Checking 174/495 GeoCofactor (4)
+Checking 175/495 GeoStress (47)
+Checking 176/495 GeoConnection (30)
+Checking 177/495 GeoGerms (3)
+Checking 178/495 GeoChartMap (30)
+Checking 179/495 GeoReflection (10)
+Checking 180/495 GeoPositiveCharts (14)
+Checking 181/495 GeoDyadicCut (23)
+Checking 182/495 GeoDyadicWeights (45)
+Checking 183/495 GeoDyadicBounds (6)
+Checking 184/495 GeoDyadicDistance (18)
+Checking 185/495 GeoDyadicMap (12)
+Checking 186/495 GeoMixJets (2)
+Checking 187/495 GeoMixRefWidth (4)
+Checking 188/495 GeoMixRep (15)
+Checking 189/495 GeoMixTests (9)
+Checking 190/495 GeoMixProduct (3)
+Checking 191/495 GeoMixBounds (5)
+Checking 192/495 GeoKernelCaps (43)
+Checking 193/495 GeoAtlasPairs (9)
+Checking 194/495 GeoMixMoments (4)
+Checking 195/495 GeoMixRefFactor (5)
+Checking 196/495 GeoMixRefMetric (2)
+Checking 197/495 GeoMixRef (4)
+Checking 198/495 GeoMixRefScreen (2)
+Checking 199/495 GeoKernelDensity (4)
+Checking 200/495 GeoMixMetric (6)
+Checking 201/495 GeoMixSmall (19)
+Checking 202/495 GeoMixPatchDomain (13)
+Checking 203/495 GeoMixPatchRoom (16)
+Checking 204/495 GeoMixPatch (11)
+Checking 205/495 GeoMixPatchMetric (3)
+Checking 206/495 GeoSpinExtension (18)
+Checking 207/495 GeoOrientShell (8)
+Checking 208/495 GeoFrameRaw (6)
+Checking 209/495 GeoStretchRaw (9)
+Checking 210/495 GeoGlobalTensor (7)
+Checking 211/495 GeoSpinRecover (10)
+Checking 212/495 GeoSpinBounds (7)
+Checking 213/495 GeoStretchBuild (36)
+Checking 214/495 GeoPolarBounds (28)
+Checking 215/495 GeoPolarContractions (9)
+Checking 216/495 GeoStretchWeights (35)
+Checking 217/495 GeoStretchSizes (10)
+Checking 218/495 GeoTensorPatches (3)
+Checking 219/495 AtomicGap (5)
+Checking 220/495 HankelPlane (38)
+Checking 221/495 Mehler (11)
+Checking 222/495 MehlerChange (36)
+Checking 223/495 AbelSwap (18)
+Checking 224/495 AbelWave (9)
+Checking 225/495 AbelFlat (15)
+Checking 226/495 AbelFlatRows (4)
+Checking 227/495 MehlerRows (5)
+Checking 228/495 Cutoff (17)
+Checking 229/495 CompactSpatial (15)
+Checking 230/495 AbelSmall (4)
+Checking 231/495 AbelDiagonal (9)
+Checking 232/495 HankelCutoff (13)
+Checking 233/495 CompactQ (22)
+Checking 234/495 CompactPair (7)
+Checking 235/495 CompactAverage (1)
+Checking 236/495 HankelAngular (3)
+Checking 237/495 CompactPolar (7)
+Checking 238/495 CompactHankel (11)
+Checking 239/495 HankelTransfer (27)
+Checking 240/495 MehlerMass (4)
+Checking 241/495 ProjectionTransfer (3)
+Checking 242/495 GaussCore (16)
+Checking 243/495 RadialJet (46)
+Checking 244/495 JetCauchy (10)
+Checking 245/495 AtomicProfile (30)
+Checking 246/495 HankelGaussian (11)
+Checking 247/495 AtomicHankel (6)
+Checking 248/495 AtomicMargin (6)
+Checking 249/495 AtomicOrigin (10)
+Checking 250/495 AtomicExtension (3)
+Checking 251/495 GaussCoreDual (13)
+Checking 252/495 GaussCoreExtension (16)
+Checking 253/495 RadialSegment (9)
+Checking 254/495 BesselODE (13)
+Checking 255/495 JetFlux (10)
+Checking 256/495 RadialParts (32)
+Checking 257/495 JetRamp (36)
+Checking 258/495 TailIntegral (9)
+Checking 259/495 TailTheorem (2)
+Checking 260/495 AtomicAssembly (10)
+Checking 261/495 ProjectionBridge (31)
+Checking 262/495 AbelCompact (5)
+Checking 263/495 AbelBeta (13)
+Checking 264/495 AbelBetaMap (9)
+Checking 265/495 AbelSecant (7)
+Checking 266/495 AbelParam (2)
+Checking 267/495 AbelError (11)
+Checking 268/495 AbelKernel (10)
+Checking 269/495 AbelRows (17)
+Checking 270/495 AbelTriangle (8)
+Checking 271/495 AbelInject (6)
+Checking 272/495 AbelIncrement (12)
+Checking 273/495 AbelSimplex (2)
+Checking 274/495 AbelRestore (4)
+Checking 275/495 AbelSquare (24)
+Checking 276/495 AbelCurve (14)
+Checking 277/495 AbelArcOrigin (10)
+Checking 278/495 AbelExtend (16)
+Checking 279/495 AbelProfile (18)
+Checking 280/495 AbelSmoothIncrement (3)
+Checking 281/495 AbelJoin (9)
+Checking 282/495 AbelPole (8)
+Checking 283/495 AbelLift (4)
+Checking 284/495 AbelScaledProjection (6)
+Checking 285/495 AbelSquaredProjection (3)
+Checking 286/495 AbelIdentity (4)
+Checking 287/495 AbelSolution (3)
+Checking 288/495 EmailMetrics (17)
+Checking 289/495 SphericalCrystallization.Defs (83)
+Checking 290/495 GoelLink (11)
+Checking 291/495 GoelRates (13)
+Checking 292/495 GoelWitness (22)
+Checking 293/495 GoelDistance (12)
+Checking 294/495 GoelBoth (1)
+Checking 295/495 GoelExact (7)
+Checking 296/495 GoelCounts (6)
+Checking 297/495 GoelEmail (2)
+Checking 298/495 GoelAtomic (1)
+Checking 299/495 GoelProjection (1)
+Checking 300/495 GoelInverse (1)
+Checking 301/495 GoelAngular (6)
+Checking 302/495 GoelCollar (6)
+Checking 303/495 CellKernel (15)
+Checking 304/495 CellMassMap (3)
+Checking 305/495 CellLaw (21)
+Checking 306/495 CellTileBase (26)
+Checking 307/495 CellMass (13)
+Checking 308/495 CellTile (1)
+Checking 309/495 CellCentered (6)
+Checking 310/495 CellRotate (9)
+Checking 311/495 CellHeatTail (7)
+Checking 312/495 CellInterchange (5)
+Checking 313/495 CellMix (8)
+Skipping compiler auxiliary Thomson.Competitor.Planar.orbitLaw._unsafe_rec
+Checking 314/495 CellOrbit (25)
+Checking 315/495 CellShift (24)
+Checking 316/495 CellGaussianTaylor (9)
+Checking 317/495 CellCancellation (3)
+Checking 318/495 CellFar (3)
+Checking 319/495 CellQuarter (13)
+Checking 320/495 CellModular (28)
+Checking 321/495 CellStrained (25)
+Checking 322/495 CellSmear (14)
+Checking 323/495 CellTail (8)
+Checking 324/495 CellMellin (11)
+Checking 325/495 CellAverage (9)
+Checking 326/495 CellEwald (11)
+Checking 327/495 CellReflect (4)
+Checking 328/495 CellEven (14)
+Checking 329/495 CellNormalize (14)
+Checking 330/495 CellSums (6)
+Checking 331/495 CellConcrete (8)
+Checking 332/495 RadialScale (7)
+Checking 333/495 RadialPairCore (27)
+Checking 334/495 RadialBounds (33)
+Checking 335/495 RadialWeight (14)
+Checking 336/495 RadialDisk (10)
+Checking 337/495 RadialFourier (6)
+Checking 338/495 RadialPair (1)
+Checking 339/495 RadialAssembly (23)
+Checking 340/495 RadialControl (19)
+Checking 341/495 GoelPlanar (2)
+Checking 342/495 AtlasRows (41)
+Checking 343/495 GoelPhase (5)
+Checking 344/495 AtlasDifference (3)
+Checking 345/495 AtlasCoulomb (42)
+Checking 346/495 AtlasCoulombBound (7)
+Checking 347/495 AtlasCurveJet (20)
+Checking 348/495 AtlasCurveBound (4)
+Checking 349/495 AtlasDebit (15)
+Checking 350/495 AtlasPush (4)
+Checking 351/495 AtlasDisk (10)
+Checking 352/495 AtlasPacking (10)
+Checking 353/495 AtlasPlanarPacking (11)
+Checking 354/495 AtlasExterior (21)
+Checking 355/495 AtlasPaths (34)
+Checking 356/495 AtlasPlaneKernel (3)
+Checking 357/495 AtlasPlanarLines (5)
+Checking 358/495 AtlasRemote (31)
+Checking 359/495 AtlasCoulombPerturb (35)
+Checking 360/495 AtlasCurvePerturb (3)
+Checking 361/495 AtlasCompareLines (3)
+Checking 362/495 AtlasMatch (8)
+Checking 363/495 AtlasNear (5)
+Checking 364/495 AtlasLocal (22)
+Checking 365/495 AtlasTangent (7)
+Checking 366/495 AtlasWindow (42)
+Checking 367/495 AtlasArea (3)
+Checking 368/495 AtlasScales (2)
+Checking 369/495 AtlasTubes (45)
+Checking 370/495 AtlasSurface (47)
+Checking 371/495 GoelSurface (7)
+Checking 372/495 AtlasArcs (6)
+Checking 373/495 AtlasNetwork (25)
+Checking 374/495 AtlasSeam (37)
+Checking 375/495 AtlasDepth (9)
+Checking 376/495 AtlasCuts (39)
+Checking 377/495 AtlasTiles (36)
+Checking 378/495 GoelTiles (5)
+Checking 379/495 GoelStretch (5)
+Checking 380/495 GoelMaps (5)
+Checking 381/495 GeoPolarPath (30)
+Checking 382/495 GeoFrameAxes (11)
+Checking 383/495 GeoPolarAxisDerivative (10)
+Checking 384/495 GeoFrameGram (11)
+Checking 385/495 GeoFrameTensor (3)
+Checking 386/495 GeoFrameTransport (9)
+Checking 387/495 GeoFrameParallel (3)
+Checking 388/495 GeoStretchLocal (3)
+Checking 389/495 GeoAssemble (5)
+Checking 390/495 GeoDeepAudit (0)
+Checking 391/495 GeoFastRates (2)
+Checking 392/495 AtlasBatch (44)
+Checking 393/495 AtlasBlend (13)
+Checking 394/495 AtlasBlendChain (10)
+Checking 395/495 AtlasBlendLocal (2)
+Checking 396/495 AtlasPartial (14)
+Checking 397/495 AtlasCylinder (16)
+Checking 398/495 AtlasCubic (61)
+Checking 399/495 AtlasBulk (20)
+Checking 400/495 AtlasRoot (50)
+Skipping compiler auxiliary Thomson.Competitor.Planar.balanceValue._unsafe_rec
+Checking 401/495 AtlasRounding (26)
+Checking 402/495 AtlasShift (10)
+Checking 403/495 AtlasChord (47)
+Checking 404/495 AtlasChordSigns (32)
+Checking 405/495 AtlasChordBalance (8)
+Checking 406/495 AtlasSegment (67)
+Checking 407/495 AtlasEdgeChain (9)
+Checking 408/495 AtlasTaylor (27)
+Checking 409/495 AtlasTaylorBounds (51)
+Checking 410/495 AtlasRootDeriv (10)
+Checking 411/495 AtlasTaylorDeriv (8)
+Checking 412/495 AtlasTaylorTips (14)
+Checking 413/495 AtlasPolynomial (18)
+Checking 414/495 AtlasPolynomialNorm (7)
+Checking 415/495 AtlasBlendProduct (1)
+Checking 416/495 AtlasScaleNorm (23)
+Checking 417/495 AtlasBlendBound (2)
+Checking 418/495 AtlasBlendPull (2)
+Checking 419/495 AtlasCutoff (25)
+Checking 420/495 AtlasCoords (20)
+Checking 421/495 AtlasTwoScale (14)
+Checking 422/495 AtlasChainScale (15)
+Checking 423/495 AtlasAngle (4)
+Skipping compiler auxiliary Thomson.Competitor.DyadicSquare.leaf._unsafe_rec
+Checking 424/495 AtlasOrientation (57)
+Checking 425/495 AtlasLeafSlope (4)
+Checking 426/495 AtlasComparison (2)
+Checking 427/495 AtlasMatched (7)
+Checking 428/495 AtlasFamily (27)
+Checking 429/495 AtlasDyadicChain (2)
+Checking 430/495 AtlasSubdivision (41)
+Checking 431/495 AtlasChainBound (24)
+Checking 432/495 AtlasSharedSide (31)
+Checking 433/495 AtlasOrientationCommon (9)
+Checking 434/495 AtlasSegmentPiece (9)
+Checking 435/495 AtlasEdgePieces (81)
+Checking 436/495 AtlasFiber (19)
+Checking 437/495 AtlasMixedBox (55)
+Checking 438/495 AtlasPerturb (53)
+Checking 439/495 AtlasBoxOpen (6)
+Checking 440/495 AtlasBoxDeriv (21)
+Checking 441/495 AtlasPotential (64)
+Checking 442/495 AtlasChainPotential (33)
+Checking 443/495 AtlasSidePotential (29)
+Checking 444/495 AtlasSidePlateau (3)
+Checking 445/495 AtlasSideTranslation (4)
+Checking 446/495 AtlasSideDisk (7)
+Checking 447/495 AtlasInlet (53)
+Checking 448/495 AtlasLeafFork (47)
+Checking 449/495 AtlasLeafChart (48)
+Checking 450/495 AtlasLeafMatch (8)
+Checking 451/495 AtlasLeafClearance (14)
+Checking 452/495 AtlasLeafScale (7)
+Checking 453/495 AtlasLeafLevel (68)
+Checking 454/495 AtlasLeafAtlas (16)
+Checking 455/495 AtlasLeafGrid (12)
+Checking 456/495 AtlasLeafNeighbor (8)
+Checking 457/495 AtlasLeafDisk (8)
+Checking 458/495 AtlasWire (43)
+Checking 459/495 AtlasCylinderArea (24)
+Checking 460/495 AtlasCylinderBound (5)
+Checking 461/495 AtlasWireSphere (46)
+Checking 462/495 AtlasWireSeam (17)
+Checking 463/495 AtlasWireCuts (26)
+Checking 464/495 AtlasWireDepth (8)
+Checking 465/495 AtlasCutUnion (17)
+Checking 466/495 AtlasGlobeMesh (51)
+Checking 467/495 AtlasGlobeRoot (19)
+Checking 468/495 AtlasCylinderTile (2)
+Checking 469/495 AtlasGlobeCover (30)
+Checking 470/495 AtlasGlobeCuts (11)
+Checking 471/495 AtlasGlobeDisk (23)
+Checking 472/495 AtlasGlobeInverse (18)
+Checking 473/495 AtlasUnitMeasure (13)
+Checking 474/495 AtlasChartLaw (3)
+Checking 475/495 AtlasGlobeArea (13)
+Checking 476/495 AtlasInverseCost (5)
+Checking 477/495 AtlasInverseDerivative (31)
+Checking 478/495 AtlasChartDeriv (20)
+Checking 479/495 AtlasGlobePaths (76)
+Checking 480/495 AtlasGlobeLattice (22)
+Checking 481/495 AtlasGlobeSite (21)
+Checking 482/495 AtlasGlobeChord (10)
+Checking 483/495 AtlasGlobeOverlap (8)
+Checking 484/495 AtlasGlobeTiles (20)
+Checking 485/495 AtlasGlobeTranslate (4)
+Checking 486/495 AtlasDiskMatch (23)
+Checking 487/495 AtlasEdgePot (4)
+Checking 488/495 AtlasEdge (11)
+Checking 489/495 AtlasGlobeMatch (4)
+Checking 490/495 AtlasDiskTaylor (19)
+Checking 491/495 AtlasDiskChord (3)
+Checking 492/495 AtlasDiskVelocity (4)
+Checking 493/495 AtlasDiskWindow (12)
+Checking 494/495 GoelInterior (6)
+Checking 495/495 AtlasGlobeFinish (21)
+Kernel replay completed. 8556 declarations. 9 unsafe or partial entries excluded by Lean.
+upper passed in 33.11s
+Starting conclusion
+replaying ThomsonConclusion
+conclusion passed in 9.35s
+Starting join
+Lean kernel accepted the application of Imported.rates to Globe.atlas and ShellMix.collar_input.
+Conclusion: Thomson.Email.SimultaneousRates ∧ Thomson.Email.Schedule
+join passed in 3.92s
+Starting statements
+'Thomson.Audit.minimizers_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.ordered_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.fixed_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.shrinking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.goel_interface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.shared_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Trade.energy_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Trade.optimal_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Trade.witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Triangle.summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Triangle.integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Triangle.constant_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.spacing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+statements passed in 4.37s
+Clean source verification and statement checks finished.
+ZIP and companion verified. All 771 members match the expanded tree.
+732 modules, acyclic imports, 731 in the conclusion's import closure.
+No flagged constructs in proof sources. This is not a kernel check.
+Matched 9 dependency checkouts including Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.
+	Command being timed: "bash scripts/verify.sh"
+	User time (seconds): 6679.59
+	System time (seconds): 1017.07
+	Percent of CPU this job got: 221%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 58:00.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9739300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 26958
+	Minor (reclaiming a frame) page faults: 73915195
+	Voluntary context switches: 4449356
+	Involuntary context switches: 1336379
+	Swaps: 0
+	File system inputs: 4752112
+	File system outputs: 23663384
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,6 +1,6 @@
 # Verification record
 
-**Separate reproduction in progress.** The results below distinguish the preserved development evidence from new checks. A clean run requires compilation, axiom checks and replay. [Instructions](verification.md) · [Full Actions run](https://github.com/nicholasoxford/thomson-defect-rates/actions/runs/52053487245)
+**Clean Linux reproduction passed.** The build, declaration census, split kernel replay, final application and downstream checks completed with exit status 0. This is machine verification of the specified propositions. The [scope audit](audit.md) addresses their interpretation. [Instructions](verification.md) · [Full Actions run](https://github.com/nicholasoxford/thomson-defect-rates/actions/runs/52053487245)
 
 ## Inputs
 
@@ -9,11 +9,37 @@
 * **Markdown** · `b231123b606297801edc785063bdcb2fd8352cd736df894dfb4cae83900ca0ee`
 * **Source comparison.** A fresh anonymous clone matched the 771 archive members. The separate Markdown is byte-identical to the archived README. All 227 incorporated files and three upstream notices matched Goel's v3 commit. The original project contains no prebuilt objects. [Integrity run](https://github.com/nicholasoxford/thomson-defect-rates/actions/runs/52053466763)
 
-## Fresh checks
+## Clean checkout on Linux
 
-* The import graph, internal manifests and toolchain check passed over all 732 modules. The conclusion has 731 modules in its import closure, including itself. `GeoDeepAudit` is separate. No placeholder, custom axiom or unsafe proof declaration was found in the source inspection.
-* In a clean local checkout on an Apple M1 Pro with 16 GiB RAM, Lean 4.35.0 and Mathlib `56a005855ea17e0b0958f73ec801ae140b0a1679` built `Existence`. An independent traversal from `Thomson.ground_nonempty` reached 27,460 declarations, with only `propext`, `Classical.choice` and `Quot.sound` as axioms.
-* Exporting this existence theorem took 22.37 s. Nanoda 0.4.19 accepted 28,054 exported declarations in 7.84 s. The export includes associated declarations, so its count need not equal a reference walk. This check alone gives no evidence about the rate inequalities.
+[GitHub Actions run 52053487245](https://github.com/nicholasoxford/thomson-defect-rates/actions/runs/52053487245/job/160949774507) ran on 27 December 2026 UTC from a clean checkout of `8da903519abf687926802f7ecd14e0c6292cb88b` with Ubuntu 24.04 x86-64, elan 4.5.0 and Python 3. The run obtained Lean 4.35.0 at `eb6cafb7290e8bd5f2937522d8d804f58f02bafc` and Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679`. All nine dependency revisions were checked before and after. The normal Mathlib cache supplied dependency objects. No project, certificate or previous run objects were supplied. The build used the original compiler flags and the unmodified split replay programs, with a new parallel scheduler. The archived serial invocation was not run separately.
+
+```bash
+JOBS=3 /usr/bin/time -v bash scripts/verify.sh
+```
+
+| Stage | Elapsed seconds | Result |
+| --- | ---: | --- |
+| [Build through ThomsonConclusion](../evidence/linux-8da9035.log#L816) | 1,882.93 | 732 modules completed in dependency order, including 227 upstream sources |
+| [Census](../evidence/linux-8da9035.log#L1749) | 0.58 | 21,727 distinct checked names |
+| [Profile replay](../evidence/linux-8da9035.log#L2305) | 1,459.92 | 552 modules, 18,877 declarations |
+| [Upper replay](../evidence/linux-8da9035.log#L2813) | 33.11 | 495 modules, 8,556 declarations |
+| [Final module](../evidence/linux-8da9035.log#L2816) | 9.35 | `leanchecker` replayed `ThomsonConclusion` |
+| [Application](../evidence/linux-8da9035.log#L2819) | 3.92 | Kernel accepted the constructed inputs directly |
+| [Downstream checks](../evidence/linux-8da9035.log#L2823-L2838) | 4.37 | 14 axiom reports including existence, shared budget, energy and spacing |
+| Setup and other checks, by subtraction | 86.18 | Includes toolchain, dependencies, integrity and report checks |
+| **[Whole script](../evidence/linux-8da9035.log#L2843-L2865)** | **3,480.36** | **58 min 0.36 s, exit 0** |
+
+**Resources.** The runner reported 15 GiB RAM, no swaps in GNU time, and 85 GiB initially free on disk. GNU time reported a maximum resident set of 9,739,300 KiB (about 9.29 GiB), 6,679.59 s user and 1,017.07 s system CPU time. This maximum is not a sum of simultaneous workers. Final disk use was 589 MiB for `.verify`, 7.3 GiB for `lean/.lake` and 3.0 GiB for `~/.elan`, excluding other caches and transient downloads. These are observations, not minimum requirements. Plan for at least 16 GiB RAM and 20 GiB of free space, more on a busy system. Use fewer parallel jobs if necessary. The replay alone can be memory intensive.
+
+**Transcript.** The [exact verification.log artifact](../evidence/linux-8da9035.log) is retained here beyond the Actions retention period. Its SHA-256 is `09e2af26b59570dd616b7e4400042e686e84ca666d5dc37177d77f8e47a1823a`. The artifact captures the timed script. The surrounding workflow log records the runner and disk measurements. The driver saves compiler diagnostics in separate per-module logs and prints the requested report files, so the transcript does not enumerate all compiler warnings.
+
+**What was checked.** A second pass through the transcript matched all 732 completion records to the import order, both complete replay orders to their respective manifests and the 62 distinct axiom reports to the names requested in source. All 62 list precisely `propext`, `Classical.choice` and `Quot.sound`, including the [six endpoints](../evidence/linux-8da9035.log#L883-L888). The import graph is acyclic. The conclusion reaches 731 modules including itself. The separate `GeoDeepAudit` also compiled and was replayed. The source scan flagged no placeholders, custom axioms or unsafe declarations.
+
+**Exclusions and overlaps.** There were 21,812 safe name occurrences, including 85 repeated names ending in `.eq_1` or `.congr_simp`. The census requires equality or matching theorem names, universes, types and mutual groups. It need not identify the proof terms of duplicate theorems. Lean's replay excludes 14 compiler-generated partial `._unsafe_rec` entries in the profile group and nine in the upper group, 14 distinct entries overall. They are auxiliary recursive implementations. The two replays share 316 modules. Adding their declaration counts would double count shared work. Their union covers all modules except the separately replayed conclusion.
+
+## Additional checks on Apple silicon
+
+On an Apple M1 Pro with 16 GiB RAM a separate checkout used the identical archived sources and dependency pins. A reference walk from `Thomson.ground_nonempty` reached 27,460 declarations with only the three standard axioms. Exporting the existence theorem took 22.37 s. Nanoda 0.4.19 accepted 28,054 exported declarations in 7.84 s. The export includes associated declarations, so its count need not equal a reference walk. This preliminary check concerns nonemptiness only.
 
 ## Evidence supplied in the ZIP
 
