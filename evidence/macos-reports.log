@@ -1,0 +1,160 @@
+[AtlasCoulombBound]
+AtlasCoulombBound.lean:1:0: warning:
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+
+[AtlasGlobeFinish]
+'Thomson.Competitor.Cylinder.Globe.cut_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Competitor.Cylinder.Globe.atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Competitor.Cylinder.Globe.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[AtomicImportedProof]
+'OAI.AtomicTriangular.Construction.interpolation_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.large_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson.Email.Imported.profile : Thomson.Email.AtomicProfile
+Thomson.Email.Imported.rates (charts : Thomson.Email.Atlas Thomson.Competitor.Planar.concrete)
+  (field : Thomson.DyadicGeo.CollarInput) : Thomson.Email.SimultaneousRates ∧ Thomson.Email.Schedule
+Thomson.Email.Imported.rates_local (charts : Thomson.Email.Atlas Thomson.Competitor.Planar.concrete)
+  (fields : Thomson.DyadicGeo.LocalInput) : Thomson.Email.SimultaneousRates ∧ Thomson.Email.Schedule
+Thomson.Email.Imported.lower :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (x : Thomson.Config n),
+      Thomson.Feasible x → ↑n ^ 2 - Thomson.Triangle.constant * ↑n * √↑n - √↑n / 1000000 ≤ Thomson.energy x
+Thomson.Email.Imported.penalty :
+  ∃ D,
+    0 < D ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (x : Thomson.Ground n),
+          Thomson.Trade.cost n x ≤ D * (1 + Thomson.h n * Thomson.Trade.remainder Thomson.Triangle.constant n x)
+
+[GeoDeepAudit]
+'Thomson.DyadicGeo.ShellMix.mix_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.mixed_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.test_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.screen_metric_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.mix_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.mixed_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.controls_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.uniform_mixed_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.atlasMaps_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.LocalMetric.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.LocalMetric.hessian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.LocalMetric.polar_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.MapFamily.positiveMaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.ScaleData.positive_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.MapFamily.tensor_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.MapFamily.tensor_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Frame.raw_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Frame.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Frame.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellField.Controlled.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.ScaleData.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.ScaleData.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.map_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.collar_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.ShellMix.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson.DyadicGeo.ShellMix.map_input : Thomson.DyadicGeo.MapInput
+Thomson.DyadicGeo.ShellMix.collar_input : Thomson.DyadicGeo.CollarInput
+Thomson.DyadicGeo.ShellMix.geometry : Thomson.Trade.Geometry
+
+[GeoGreenHalf]
+'Thomson.DyadicGeo.DiskMoment.Green.half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[GeoGreenLocal]
+'Thomson.DyadicGeo.DiskMoment.Green.chart_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[GeoGreenSky]
+'Thomson.DyadicGeo.Gnomonic.sky_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[SphericalCrystallization.External.Triangular.Construction.CurvatureAnalytic]
+SphericalCrystallization/External/Triangular/Construction/CurvatureAnalytic.lean:100:115: warning: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+[SphericalCrystallization.External.Triangular.Construction.FiniteRemainder]
+SphericalCrystallization/External/Triangular/Construction/FiniteRemainder.lean:43:10: warning: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+[SphericalCrystallization.External.Triangular.Energy.Mixtures]
+SphericalCrystallization/External/Triangular/Energy/Mixtures.lean:211:71: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SphericalCrystallization/External/Triangular/Energy/Mixtures.lean:215:71: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+[SphericalCrystallization.External.Triangular.Signs.GaussianDeleted]
+SphericalCrystallization/External/Triangular/Signs/GaussianDeleted.lean:48:83: warning: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SphericalCrystallization/External/Triangular/Signs/GaussianDeleted.lean:104:35: warning: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SphericalCrystallization/External/Triangular/Signs/GaussianDeleted.lean:116:41: warning: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SphericalCrystallization/External/Triangular/Signs/GaussianDeleted.lean:128:72: warning: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+[ThomsonConclusion]
+'Thomson.Email.Verified.all_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.minimum_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.fixed_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.vanishing_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.simultaneous_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson.Email.Verified.minimum_energy :
+  ∃ c C,
+    0 < c ∧
+      0 < C ∧
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (x : Thomson.Ground n),
+            c * ↑n ≤ Thomson.energy ↑x - ↑n ^ 2 + Thomson.Triangle.constant * ↑n * √↑n ∧
+              Thomson.energy ↑x - ↑n ^ 2 + Thomson.Triangle.constant * ↑n * √↑n ≤ C * ↑n
+Thomson.Email.Verified.fixed_tolerance :
+  ∃ τ,
+    0 < τ ∧
+      ∀ (η : ℝ),
+        0 < η →
+          η ≤ τ →
+            ∃ B,
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀ (x : Thomson.Ground n),
+                  1 < Thomson.h n * min ↑(Thomson.K n x η) ↑(Thomson.Email.geodesicCount n x η) ∧
+                    Thomson.h n * max ↑(Thomson.K n x η) ↑(Thomson.Email.geodesicCount n x η) ≤ B
+Thomson.Email.Verified.vanishing_tolerance (η : ℕ → ℝ) (positive : ∀ (n : ℕ), 0 < η n)
+  (limit : Filter.Tendsto η Filter.atTop (nhds 0)) (M : ℝ) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (x : Thomson.Ground n),
+      M < Thomson.h n * min ↑(Thomson.K n x (η n)) ↑(Thomson.Email.geodesicCount n x (η n)) ∧
+        M < Thomson.h n * ↑(Thomson.Email.exceptionsFor n x (η n)).card
+
+[Statements and KernelJoin]
+'Thomson.Audit.minimizers_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.ordered_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.fixed_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.shrinking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.goel_interface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.shared_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Trade.energy_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Trade.optimal_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Trade.witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Triangle.summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Triangle.integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Triangle.constant_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.spacing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean kernel accepted the application of Imported.rates to Globe.atlas and ShellMix.collar_input.
+Conclusion: Thomson.Email.SimultaneousRates ∧ Thomson.Email.Schedule

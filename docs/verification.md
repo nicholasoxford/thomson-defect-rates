@@ -57,6 +57,23 @@ cd ..
 
 For a quick change to the inspection code only, write a separate client file containing `import ThomsonConclusion` followed by `#print Thomson.Email.SimultaneousRates`, `#print Thomson.Email.Admissible` or `#print axioms Thomson.Email.Verified.all_rates`. Run it with the same environment. Keep the original proof files unchanged.
 
+## 4. Cross-check with the upstream types and a second checker
+
+For the optional checks, keep the objects produced in step 2 and run from the repository root. This command uses the same Lake environment. The only extra disk use of consequence is a temporary declaration export written inside `.verify`. Its size and SHA-256 are printed during the run.
+
+```bash
+set -o pipefail
+cd lean
+LEAN_NUM_THREADS=1 lake env python3 ../scripts/crosscheck.py 2>&1 | tee ../../thomson-crosscheck.log
+cd ..
+```
+
+* [Compatibility.lean](../audit/Compatibility.lean) checks five statements in Goel's configuration and Riesz conventions. The last two assert divergence for **every** witness and existence of at least one witness for every such optimal sequence.
+* [Dependencies.lean](../audit/Dependencies.lean) reads the kernel constants of the six final declarations and `Thomson.ground_nonempty`. It follows type and value references, rejects reachable partial and unsafe entries and allows only the three standard axioms. The script checks that the profile, atlas and collar construction are reached and that two conditional shortcuts using Goel's theorem are absent. Reachability cannot by itself verify a proof.
+* [crosscheck.py](../scripts/crosscheck.py) exports those seven roots and their dependencies with `leanexport`. It passes the export to `nanoda_bin`, a separate type checker. Both executables ship with the pinned toolchain used for the recorded run. The [configuration](../audit/nanoda.json) requires an error on any other axiom. The `proofs` field under `pp_options` controls pretty-printing. Proofs are checked. The driver requires the success message and all seven requested names in the printed declarations.
+
+Nanoda checks the exported declarations, including dependencies outside this archive. It relies on the exporter to select and represent them correctly. No assertion of bit-for-bit identical exports across platforms is needed. The additional audit clients are elaborated by Lean and are outside the exported roots. This procedure does not run Goel's Comparator infrastructure or register anything externally.
+
 ## Original serial verifier
 
 The preserved path uses a temporary build directory and removes it on exit. It repeats the compilation. The wrapper above retains objects and adds downstream statement checks. To reproduce the historical procedure independently of the new scheduler, use a separate checkout and run the following instead.

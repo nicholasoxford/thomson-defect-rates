@@ -1,0 +1,26 @@
+{
+  "use_stdin": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "Thomson.ground_nonempty",
+    "Thomson.Email.Verified.all_rates",
+    "Thomson.Email.Verified.minimum_energy",
+    "Thomson.Email.Verified.fixed_tolerance",
+    "Thomson.Email.Verified.vanishing_tolerance",
+    "Thomson.Email.Verified.simultaneous_test",
+    "Thomson.Email.Verified.schedule"
+  ],
+  "pp_to_stdout": true,
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

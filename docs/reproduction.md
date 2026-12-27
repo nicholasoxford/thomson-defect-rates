@@ -39,7 +39,15 @@ JOBS=3 /usr/bin/time -v bash scripts/verify.sh
 
 ## Additional checks on Apple silicon
 
-On an Apple M1 Pro with 16 GiB RAM a separate checkout used the identical archived sources and dependency pins. A reference walk from `Thomson.ground_nonempty` reached 27,460 declarations with only the three standard axioms. Exporting the existence theorem took 22.37 s. Nanoda 0.4.19 accepted 28,054 exported declarations in 7.84 s. The export includes associated declarations, so its count need not equal a reference walk. This preliminary check concerns nonemptiness only.
+A second [source build](../evidence/macos-build.log) completed on an Apple M1 Pro, 16 GiB RAM, macOS 26.2 arm64. A local clone of `91fba6b` had no project objects. Its Lake dependencies alone were prepared in a separate directory with the same toolchain and Lake file, then moved into the checkout. The generated lock is the one in the repository. Installing Lean took 36.12 s, resolving and caching dependencies with `lake update` took 98.76 s, and a subsequent cache check took 16.74 s.
+
+The build used the `8da9035` driver and four single-threaded compiler workers at most. It took **4,717.99 s** (1 h 18 min 37.99 s) under macOS `time -l`, which reported 6,050,332,672 bytes maximum resident set. This figure excludes aggregate pressure across workers. During the three large finite reductions two workers at a time were briefly paused in two intervals of about 47 and 45 seconds to relieve heavy system paging. All work resumed in the same processes with unchanged flags and inputs. Choose one or two workers on a similar laptop. The objects and logs occupied 596 MiB, Lake 7.2 GiB and the toolchain 2.8 GiB.
+
+After checking that the archive and Lean tree were identical, the checkout advanced to `8da9035` for the downstream checks. The 48 reports matched the requested names and contained only the three standard axioms. [Statements and KernelJoin](../evidence/macos-reports.log#L144-L160) passed together in 40.50 s. The complete two-group replay and census were performed on Linux. On the Mac the additional checks below used the independently built objects.
+
+The [combined diagnostic and axiom output](../evidence/macos-reports.log) includes all nonempty compiler logs, grouped by module with trailing whitespace trimmed. Nine warnings appeared. [AtlasCoulombBound](../lean/proof/AtlasCoulombBound.lean#L1) imports a deprecated module accepted by the pinned version. Four upstream files generated eight [unused tactic warnings](../evidence/macos-reports.log#L79-L109). All compiled without source edits.
+
+**Goel compatibility and reachability.** All five [checks on Goel's domain](../audit/Compatibility.lean) passed in 15.53 s. A separate reference traversal took 25.54 s. It reached 82,328 declarations from the six original endpoints and `Thomson.ground_nonempty`, with no unsafe or partial declarations and only the three standard axioms. It found the profile, atlas and collar input and neither of the two implications assuming a qualitative sphere theorem. This also checks that the partial helpers excluded by the census are outside the reachable proof terms.
 
 ## Evidence supplied in the ZIP
 

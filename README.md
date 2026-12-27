@@ -12,7 +12,7 @@ How many points in a minimum-energy configuration of $N$ charges on the unit sph
 
 ## Read the statements first
 
-The [six final declarations](lean/proof/ThomsonConclusion.lean) start with `Thomson.Email.Verified.all_rates`. The [standalone statement checks](audit/Statements.lean) expose the exact quantifiers and the common-neighbor condition. All bounds below concern **every global minimizer**, eventually in $N$.
+The [six final declarations](lean/proof/ThomsonConclusion.lean) start with `Thomson.Email.Verified.all_rates`. The [standalone statement checks](audit/Statements.lean) expose the exact quantifiers and the common-neighbor condition. For a version in Goel's own types, start with [the exceptional-set criterion and its two consequences](audit/Compatibility.lean#L50-L79). All bounds below concern **every global minimizer**, eventually in $N$.
 
 | Question | Statement in the sources | Declaration |
 | --- | --- | --- |
