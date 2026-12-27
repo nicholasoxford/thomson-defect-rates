@@ -1,0 +1,31 @@
+'Thomson.Email.Verified.all_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.minimum_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.fixed_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.vanishing_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.simultaneous_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Verified.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson.Email.Verified.minimum_energy :
+  ∃ c C,
+    0 < c ∧
+      0 < C ∧
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (x : Thomson.Ground n),
+            c * ↑n ≤ Thomson.energy ↑x - ↑n ^ 2 + Thomson.Triangle.constant * ↑n * √↑n ∧
+              Thomson.energy ↑x - ↑n ^ 2 + Thomson.Triangle.constant * ↑n * √↑n ≤ C * ↑n
+Thomson.Email.Verified.fixed_tolerance :
+  ∃ τ,
+    0 < τ ∧
+      ∀ (η : ℝ),
+        0 < η →
+          η ≤ τ →
+            ∃ B,
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∀ (x : Thomson.Ground n),
+                  1 < Thomson.h n * min ↑(Thomson.K n x η) ↑(Thomson.Email.geodesicCount n x η) ∧
+                    Thomson.h n * max ↑(Thomson.K n x η) ↑(Thomson.Email.geodesicCount n x η) ≤ B
+Thomson.Email.Verified.vanishing_tolerance (η : ℕ → ℝ) (positive : ∀ (n : ℕ), 0 < η n)
+  (limit : Filter.Tendsto η Filter.atTop (nhds 0)) (M : ℝ) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (x : Thomson.Ground n),
+      M < Thomson.h n * min ↑(Thomson.K n x (η n)) ↑(Thomson.Email.geodesicCount n x (η n)) ∧
+        M < Thomson.h n * ↑(Thomson.Email.exceptionsFor n x (η n)).card

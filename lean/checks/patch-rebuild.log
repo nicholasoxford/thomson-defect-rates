@@ -1,0 +1,394 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checked 29 dependency reports. ['Classical.choice', 'Quot.sound', 'propext']
+1 176 Coulomb
+2 176 GeoDistortion
+3 176 Hexagon
+4 176 LocalGap
+5 176 Marking
+6 176 Upper
+7 176 HexMarking
+8 176 Angular
+9 176 Packing
+10 176 Shell
+11 176 Order
+12 176 Existence
+13 176 Budget
+14 176 DualTest
+15 176 RadialStars
+16 176 EmptyCap
+17 176 FineStar
+18 176 Neighbors
+19 176 GeoStarOrientation
+20 176 GeoStarLabels
+21 176 GeoOverlap
+22 176 GeoStarCone
+23 176 GeoStarBall
+24 176 GeoStarChart
+25 176 GeoStarGlue
+26 176 GeoStarCocycle
+27 176 GeoStarContinuous
+28 176 GeoFaceJet
+29 176 Absorption
+30 176 Holonomy
+31 176 RoundCenter
+32 176 CapLip
+33 176 LegendreBound
+34 176 LegendreProfile
+35 176 LegendreModes
+36 176 CapProfile
+37 176 HeightLaw
+38 176 CleanWindows
+39 176 Charge
+40 176 ChargedTest
+41 176 Addition
+42 176 CapLimit
+43 176 CapEnergy
+44 176 CapCost
+45 176 Flux
+46 176 Corner
+47 176 EdgeAngles
+48 176 InverseTolerance
+49 176 Cumulative
+50 176 StrainProduct
+51 176 StrainCounts
+52 176 StrainBridge
+53 176 StrainSum
+54 176 StrainGround
+55 176 StrainFrame
+56 176 StrainHex
+57 176 DyadicGeo
+58 176 DyadicGeoLocal
+59 176 DyadicGeoAverage
+60 176 GeoFaceMetric
+61 176 GeoLayer
+62 176 GeoFaceAE
+63 176 GeoStarDisk
+64 176 GeoStarCompatible
+65 176 DyadicGeoModes
+66 176 DyadicGeoShell
+67 176 DyadicGeoCircles
+68 176 DyadicGeoCover
+69 176 GeoReach
+70 176 GeoCapPath
+71 176 CircleSix
+72 176 CircleFrame
+73 176 CircleBand
+74 176 CircleNeighbors
+75 176 CircleCount
+76 176 CircleArea
+77 176 GeoCollar
+78 176 GeoStarAnchored
+79 176 GeoCapMetric
+80 176 GeoCapEnergy
+81 176 GeoDiskMoment
+82 176 GeoGreen
+83 176 GeoGreenDisk
+84 176 GeoGreenPairs
+85 176 GeoGreenBlend
+86 176 GeoGreenSegment
+87 176 GeoGreenHalf
+'Thomson.DyadicGeo.DiskMoment.Green.half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+88 176 GeoGreenTransfer
+89 176 GeoGreenReference
+90 176 GeoGreenLocal
+'Thomson.DyadicGeo.DiskMoment.Green.chart_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+91 176 AnalyticEnergy
+92 176 Energy
+93 176 AnalyticEnergyExpansion
+94 176 AnalyticEnergyTransfer
+95 176 ZonalDistinctDiff
+96 176 ZonalDistinctRotation
+97 176 ZonalDistinct
+98 176 GeoRotations
+99 176 GeoLatitudeFrame
+100 176 GeoMeridian
+101 176 HoleMeanCore
+102 176 HoleSpan
+103 176 HoleMeanMoments
+104 176 HoleMean
+105 176 AnalyticEnergyHoles
+106 176 Arc
+107 176 CirclePenalty
+108 176 HoleExpansion
+109 176 CompetitorShell
+110 176 CompetitorFill
+111 176 CompetitorPartition
+112 176 CompetitorNeutral
+113 176 CompetitorRows
+114 176 CompetitorHex
+115 176 Competitor
+116 176 AnalyticEnergyAssembly
+117 176 StrainConclusion
+118 176 EmailRates
+119 176 ZonalDiag
+120 176 ZonalBasis
+121 176 ZonalSelf
+122 176 TriangleTheta
+123 176 EmailProof
+124 176 GeoWeakTests
+125 176 GeoForms
+126 176 GeoFlux
+127 176 GeoAxisHeight
+128 176 GeoAxis
+129 176 GeoBasis
+130 176 GeoVolumeCalc
+131 176 GeoNormalKernel
+132 176 GeoGnomonic
+133 176 GeoGnomonicJet
+134 176 GeoGnomonicBounds
+135 176 GeoGnomonicInverse
+136 176 GeoBallDomination
+137 176 GeoGnomonicMeasure
+138 176 GeoSourceKernel
+139 176 GeoRoundKernel
+140 176 GeoChordBump
+141 176 GeoPhase
+142 176 GeoVelocity
+143 176 GeoLatitudeOrbit
+144 176 GeoLatitude
+145 176 GeoBoundary
+146 176 GeoCharts
+147 176 GeoPolar
+148 176 GeoDevelop
+149 176 GeoTorsion
+150 176 GeoMaps
+151 176 GeoTangentKernel
+152 176 GeoZeroKernel
+153 176 GeoBumpMass
+154 176 GeoBumpScale
+155 176 GeoKernelBounds
+156 176 GeoBumpReference
+157 176 GeoWeightedKernel
+158 176 GeoGreenSky
+'Thomson.DyadicGeo.Gnomonic.sky_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+159 176 GeoKernelTransfer
+160 176 GeoKernelBase
+161 176 GeoFixedEstimate
+162 176 GeoKernelDisk
+163 176 GeoKernelMotion
+164 176 GeoLineLip
+165 176 GeoCapLip
+166 176 GeoFaceSign
+167 176 GeoPlaneDet
+168 176 GeoGnomonicDistortion
+169 176 GeoGnomonicGreen
+170 176 GeoAlignedKernel
+171 176 GeoKernelCaps
+172 176 GeoKernelDensity
+173 176 GeoMetricCovariant
+174 176 GeoFreePatch
+175 176 GeoAtlasPairs
+176 176 GeoPatchAudit
+'Thomson.DyadicGeo.DiskMoment.Green.half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.DiskMoment.Green.chart_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.DiskMoment.Green.metric_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.round_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.radial_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.bump_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.bump_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.bump_zero_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.tangent_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.localized_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.smooth_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.fixed_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Aligned.metric_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Aligned.positive_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Aligned.lipschitz_precomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.develop_anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Gnomonic.fixed_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.controls_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.SourceKernel.covariant_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Aligned.same_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Aligned.gnomonic_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.clean_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.clean_pair_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.diskError_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.CleanAtlas.at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.DyadicGeo.Free.smoothed_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checked 29 dependency reports. ['Classical.choice', 'Quot.sound', 'propext']
+Reading Mathlib before replay of 176 modules
+Checking 1/176 Coulomb (6)
+Checking 2/176 GeoDistortion (7)
+Checking 3/176 Hexagon (23)
+Checking 4/176 LocalGap (28)
+Checking 5/176 Marking (86)
+Checking 6/176 Upper (35)
+Checking 7/176 HexMarking (62)
+Checking 8/176 Angular (34)
+Checking 9/176 Packing (23)
+Checking 10/176 Shell (15)
+Checking 11/176 Order (22)
+Checking 12/176 Existence (10)
+Checking 13/176 Budget (13)
+Checking 14/176 DualTest (20)
+Checking 15/176 RadialStars (38)
+Checking 16/176 EmptyCap (26)
+Checking 17/176 FineStar (36)
+Checking 18/176 Neighbors (13)
+Checking 19/176 GeoStarOrientation (14)
+Checking 20/176 GeoStarLabels (29)
+Checking 21/176 GeoOverlap (44)
+Checking 22/176 GeoStarCone (4)
+Checking 23/176 GeoStarBall (6)
+Checking 24/176 GeoStarChart (11)
+Checking 25/176 GeoStarGlue (4)
+Checking 26/176 GeoStarCocycle (39)
+Checking 27/176 GeoStarContinuous (9)
+Checking 28/176 GeoFaceJet (15)
+Checking 29/176 Absorption (17)
+Checking 30/176 Holonomy (28)
+Checking 31/176 RoundCenter (65)
+Checking 32/176 CapLip (35)
+Checking 33/176 LegendreBound (57)
+Checking 34/176 LegendreProfile (50)
+Checking 35/176 LegendreModes (36)
+Checking 36/176 CapProfile (22)
+Checking 37/176 HeightLaw (15)
+Checking 38/176 CleanWindows (25)
+Checking 39/176 Charge (58)
+Checking 40/176 ChargedTest (4)
+Checking 41/176 Addition (36)
+Checking 42/176 CapLimit (7)
+Checking 43/176 CapEnergy (11)
+Checking 44/176 CapCost (4)
+Checking 45/176 Flux (10)
+Checking 46/176 Corner (14)
+Checking 47/176 EdgeAngles (9)
+Checking 48/176 InverseTolerance (23)
+Checking 49/176 Cumulative (34)
+Checking 50/176 StrainProduct (6)
+Checking 51/176 StrainCounts (33)
+Checking 52/176 StrainBridge (18)
+Checking 53/176 StrainSum (20)
+Checking 54/176 StrainGround (21)
+Checking 55/176 StrainFrame (9)
+Checking 56/176 StrainHex (9)
+Checking 57/176 DyadicGeo (30)
+Checking 58/176 DyadicGeoLocal (12)
+Checking 59/176 DyadicGeoAverage (16)
+Checking 60/176 GeoFaceMetric (12)
+Checking 61/176 GeoLayer (7)
+Checking 62/176 GeoFaceAE (10)
+Checking 63/176 GeoStarDisk (13)
+Checking 64/176 GeoStarCompatible (10)
+Checking 65/176 DyadicGeoModes (13)
+Checking 66/176 DyadicGeoShell (25)
+Checking 67/176 DyadicGeoCircles (13)
+Checking 68/176 DyadicGeoCover (20)
+Checking 69/176 GeoReach (8)
+Checking 70/176 GeoCapPath (1)
+Checking 71/176 CircleSix (18)
+Checking 72/176 CircleFrame (2)
+Checking 73/176 CircleBand (4)
+Checking 74/176 CircleNeighbors (15)
+Checking 75/176 CircleCount (19)
+Checking 76/176 CircleArea (15)
+Checking 77/176 GeoCollar (7)
+Checking 78/176 GeoStarAnchored (6)
+Checking 79/176 GeoCapMetric (5)
+Checking 80/176 GeoCapEnergy (11)
+Checking 81/176 GeoDiskMoment (42)
+Checking 82/176 GeoGreen (30)
+Checking 83/176 GeoGreenDisk (50)
+Checking 84/176 GeoGreenPairs (19)
+Checking 85/176 GeoGreenBlend (21)
+Checking 86/176 GeoGreenSegment (20)
+Checking 87/176 GeoGreenHalf (6)
+Checking 88/176 GeoGreenTransfer (34)
+Checking 89/176 GeoGreenReference (32)
+Checking 90/176 GeoGreenLocal (15)
+Checking 91/176 AnalyticEnergy (11)
+Checking 92/176 Energy (56)
+Checking 93/176 AnalyticEnergyExpansion (29)
+Checking 94/176 AnalyticEnergyTransfer (38)
+Checking 95/176 ZonalDistinctDiff (36)
+Checking 96/176 ZonalDistinctRotation (33)
+Checking 97/176 ZonalDistinct (13)
+Checking 98/176 GeoRotations (70)
+Checking 99/176 GeoLatitudeFrame (26)
+Checking 100/176 GeoMeridian (13)
+Checking 101/176 HoleMeanCore (14)
+Checking 102/176 HoleSpan (18)
+Checking 103/176 HoleMeanMoments (24)
+Checking 104/176 HoleMean (25)
+Checking 105/176 AnalyticEnergyHoles (19)
+Checking 106/176 Arc (7)
+Checking 107/176 CirclePenalty (15)
+Checking 108/176 HoleExpansion (12)
+Checking 109/176 CompetitorShell (26)
+Checking 110/176 CompetitorFill (16)
+Checking 111/176 CompetitorPartition (8)
+Checking 112/176 CompetitorNeutral (5)
+Checking 113/176 CompetitorRows (80)
+Checking 114/176 CompetitorHex (54)
+Checking 115/176 Competitor (37)
+Checking 116/176 AnalyticEnergyAssembly (4)
+Checking 117/176 StrainConclusion (6)
+Checking 118/176 EmailRates (53)
+Checking 119/176 ZonalDiag (10)
+Checking 120/176 ZonalBasis (92)
+Checking 121/176 ZonalSelf (13)
+Checking 122/176 TriangleTheta (53)
+Checking 123/176 EmailProof (5)
+Checking 124/176 GeoWeakTests (67)
+Checking 125/176 GeoForms (98)
+Checking 126/176 GeoFlux (13)
+Checking 127/176 GeoAxisHeight (9)
+Checking 128/176 GeoAxis (32)
+Checking 129/176 GeoBasis (26)
+Checking 130/176 GeoVolumeCalc (13)
+Checking 131/176 GeoNormalKernel (13)
+Checking 132/176 GeoGnomonic (46)
+Checking 133/176 GeoGnomonicJet (16)
+Checking 134/176 GeoGnomonicBounds (5)
+Checking 135/176 GeoGnomonicInverse (9)
+Checking 136/176 GeoBallDomination (1)
+Checking 137/176 GeoGnomonicMeasure (4)
+Checking 138/176 GeoSourceKernel (2)
+Checking 139/176 GeoRoundKernel (6)
+Checking 140/176 GeoChordBump (13)
+Checking 141/176 GeoPhase (3)
+Checking 142/176 GeoVelocity (1)
+Checking 143/176 GeoLatitudeOrbit (7)
+Checking 144/176 GeoLatitude (6)
+Checking 145/176 GeoBoundary (11)
+Checking 146/176 GeoCharts (3)
+Checking 147/176 GeoPolar (14)
+Checking 148/176 GeoDevelop (6)
+Checking 149/176 GeoTorsion (46)
+Checking 150/176 GeoMaps (22)
+Checking 151/176 GeoTangentKernel (3)
+Checking 152/176 GeoZeroKernel (11)
+Checking 153/176 GeoBumpMass (15)
+Checking 154/176 GeoBumpScale (5)
+Checking 155/176 GeoKernelBounds (2)
+Checking 156/176 GeoBumpReference (1)
+Checking 157/176 GeoWeightedKernel (6)
+Checking 158/176 GeoGreenSky (14)
+Checking 159/176 GeoKernelTransfer (9)
+Checking 160/176 GeoKernelBase (5)
+Checking 161/176 GeoFixedEstimate (2)
+Checking 162/176 GeoKernelDisk (1)
+Checking 163/176 GeoKernelMotion (3)
+Checking 164/176 GeoLineLip (1)
+Checking 165/176 GeoCapLip (7)
+Checking 166/176 GeoFaceSign (12)
+Checking 167/176 GeoPlaneDet (1)
+Checking 168/176 GeoGnomonicDistortion (10)
+Checking 169/176 GeoGnomonicGreen (6)
+Checking 170/176 GeoAlignedKernel (10)
+Checking 171/176 GeoKernelCaps (43)
+Checking 172/176 GeoKernelDensity (4)
+Checking 173/176 GeoMetricCovariant (3)
+Checking 174/176 GeoFreePatch (2)
+Checking 175/176 GeoAtlasPairs (9)
+Checking 176/176 GeoPatchAudit (0)
+Kernel replay completed. 3507 declarations. 6 unsafe or partial entries excluded by Lean.
+Clean compilation and kernel replay completed.

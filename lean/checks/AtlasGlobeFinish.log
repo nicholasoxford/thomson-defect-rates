@@ -1,0 +1,3 @@
+'Thomson.Competitor.Cylinder.Globe.cut_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Competitor.Cylinder.Globe.atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Competitor.Cylinder.Globe.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

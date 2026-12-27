@@ -1,0 +1,26 @@
+'OAI.AtomicTriangular.Construction.interpolation_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.large_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Email.Imported.rates_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson.Email.Imported.profile : Thomson.Email.AtomicProfile
+Thomson.Email.Imported.rates (charts : Thomson.Email.Atlas Thomson.Competitor.Planar.concrete)
+  (field : Thomson.DyadicGeo.CollarInput) : Thomson.Email.SimultaneousRates ∧ Thomson.Email.Schedule
+Thomson.Email.Imported.rates_local (charts : Thomson.Email.Atlas Thomson.Competitor.Planar.concrete)
+  (fields : Thomson.DyadicGeo.LocalInput) : Thomson.Email.SimultaneousRates ∧ Thomson.Email.Schedule
+Thomson.Email.Imported.lower :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (x : Thomson.Config n),
+      Thomson.Feasible x → ↑n ^ 2 - Thomson.Triangle.constant * ↑n * √↑n - √↑n / 1000000 ≤ Thomson.energy x
+Thomson.Email.Imported.penalty :
+  ∃ D,
+    0 < D ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (x : Thomson.Ground n),
+          Thomson.Trade.cost n x ≤ D * (1 + Thomson.h n * Thomson.Trade.remainder Thomson.Triangle.constant n x)

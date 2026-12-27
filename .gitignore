@@ -1,0 +1,4 @@
+/lean/.lake/
+/.verify/
+.DS_Store
+__pycache__/

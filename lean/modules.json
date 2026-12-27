@@ -1,0 +1,2672 @@
+{
+  "AbelArcOrigin": [
+    "AbelCurve"
+  ],
+  "AbelBeta": [
+    "HankelPlane"
+  ],
+  "AbelBetaMap": [
+    "AbelBeta"
+  ],
+  "AbelCompact": [
+    "ProjectionBridge"
+  ],
+  "AbelCurve": [
+    "AbelSquare"
+  ],
+  "AbelDiagonal": [
+    "AbelSmall"
+  ],
+  "AbelError": [
+    "AbelSecant"
+  ],
+  "AbelExtend": [
+    "AbelCurve"
+  ],
+  "AbelFlat": [
+    "HankelPlane"
+  ],
+  "AbelFlatRows": [
+    "AbelFlat",
+    "AbelSwap"
+  ],
+  "AbelIdentity": [
+    "AbelProfile",
+    "AbelScaledProjection",
+    "AbelSquaredProjection"
+  ],
+  "AbelIncrement": [
+    "AbelInject",
+    "AbelKernel",
+    "AbelRows"
+  ],
+  "AbelInject": [
+    "AbelTriangle"
+  ],
+  "AbelJoin": [
+    "ProjectionBridge"
+  ],
+  "AbelKernel": [
+    "AbelError",
+    "AbelParam"
+  ],
+  "AbelLift": [
+    "AbelProfile"
+  ],
+  "AbelParam": [
+    "AbelBetaMap",
+    "AbelSecant"
+  ],
+  "AbelPole": [
+    "AbelJoin",
+    "AbelProfile",
+    "AbelSmoothIncrement"
+  ],
+  "AbelProfile": [
+    "AbelArcOrigin",
+    "AbelExtend",
+    "AbelRestore",
+    "ProjectionBridge"
+  ],
+  "AbelRestore": [
+    "AbelIncrement",
+    "AbelSimplex"
+  ],
+  "AbelRows": [
+    "HankelPlane"
+  ],
+  "AbelScaledProjection": [
+    "AbelExtend",
+    "AbelInject",
+    "AbelSecant"
+  ],
+  "AbelSecant": [
+    "HankelPlane"
+  ],
+  "AbelSimplex": [
+    "AbelTriangle"
+  ],
+  "AbelSmall": [
+    "EmailRates"
+  ],
+  "AbelSmoothIncrement": [
+    "AbelRestore"
+  ],
+  "AbelSolution": [
+    "AbelCompact",
+    "AbelIdentity",
+    "AbelLift",
+    "AbelPole"
+  ],
+  "AbelSquare": [
+    "MehlerChange"
+  ],
+  "AbelSquaredProjection": [
+    "AbelInject",
+    "AbelSwap"
+  ],
+  "AbelSwap": [
+    "HankelPlane"
+  ],
+  "AbelTriangle": [
+    "AbelBetaMap"
+  ],
+  "AbelWave": [
+    "AbelSwap",
+    "Mehler",
+    "MehlerChange"
+  ],
+  "Absorption": [
+    "Shell"
+  ],
+  "Addition": [
+    "HeightLaw"
+  ],
+  "AnalyticEnergy": [
+    "CapEnergy"
+  ],
+  "AnalyticEnergyAssembly": [
+    "AnalyticEnergyTransfer",
+    "HoleMeanCore"
+  ],
+  "AnalyticEnergyExpansion": [
+    "AnalyticEnergy",
+    "Energy"
+  ],
+  "AnalyticEnergyHoles": [
+    "AnalyticEnergyExpansion",
+    "CircleArea"
+  ],
+  "AnalyticEnergyTransfer": [
+    "AnalyticEnergyExpansion"
+  ],
+  "Angular": [
+    "HexMarking"
+  ],
+  "Arc": [
+    "Hexagon"
+  ],
+  "AtlasAngle": [],
+  "AtlasArcs": [
+    "AtlasTubes"
+  ],
+  "AtlasArea": [
+    "CompetitorRows"
+  ],
+  "AtlasBatch": [
+    "AtlasCuts"
+  ],
+  "AtlasBlend": [],
+  "AtlasBlendBound": [
+    "AtlasBlend"
+  ],
+  "AtlasBlendChain": [
+    "AtlasBlend"
+  ],
+  "AtlasBlendLocal": [
+    "AtlasBlendChain"
+  ],
+  "AtlasBlendProduct": [],
+  "AtlasBlendPull": [
+    "AtlasBlendBound",
+    "AtlasBlendLocal",
+    "AtlasScaleNorm"
+  ],
+  "AtlasBoxDeriv": [
+    "AtlasBoxOpen",
+    "AtlasPerturb"
+  ],
+  "AtlasBoxOpen": [
+    "AtlasMixedBox"
+  ],
+  "AtlasBulk": [
+    "AtlasCubic"
+  ],
+  "AtlasChainBound": [
+    "AtlasChainScale",
+    "AtlasSubdivision"
+  ],
+  "AtlasChainPotential": [
+    "AtlasChainBound",
+    "AtlasOrientationCommon",
+    "AtlasPotential"
+  ],
+  "AtlasChainScale": [
+    "AtlasBlendPull",
+    "AtlasCoords",
+    "AtlasTwoScale"
+  ],
+  "AtlasChartDeriv": [
+    "AtlasCylinderBound",
+    "AtlasPartial"
+  ],
+  "AtlasChartLaw": [
+    "AtlasCylinder",
+    "AtlasUnitMeasure"
+  ],
+  "AtlasChord": [
+    "AtlasBulk",
+    "AtlasShift"
+  ],
+  "AtlasChordBalance": [
+    "AtlasChordSigns"
+  ],
+  "AtlasChordSigns": [
+    "AtlasChord"
+  ],
+  "AtlasCompareLines": [
+    "AtlasCurvePerturb",
+    "AtlasPaths"
+  ],
+  "AtlasComparison": [
+    "AtlasLeafSlope"
+  ],
+  "AtlasCoords": [
+    "AtlasCutoff",
+    "AtlasPolynomialNorm"
+  ],
+  "AtlasCoulomb": [
+    "AtlasDifference"
+  ],
+  "AtlasCoulombBound": [],
+  "AtlasCoulombPerturb": [
+    "AtlasCoulombBound"
+  ],
+  "AtlasCubic": [
+    "AtlasCylinder"
+  ],
+  "AtlasCurveBound": [
+    "AtlasCurveJet"
+  ],
+  "AtlasCurveJet": [
+    "AtlasCoulomb",
+    "AtlasCoulombBound"
+  ],
+  "AtlasCurvePerturb": [
+    "AtlasCoulombPerturb",
+    "AtlasCurveJet"
+  ],
+  "AtlasCutUnion": [
+    "AtlasBatch"
+  ],
+  "AtlasCutoff": [
+    "AtlasBlendProduct",
+    "AtlasPartial"
+  ],
+  "AtlasCuts": [
+    "AtlasDepth",
+    "AtlasSeam"
+  ],
+  "AtlasCylinder": [
+    "CellKernel"
+  ],
+  "AtlasCylinderArea": [
+    "CompetitorRows",
+    "GeoLatitude"
+  ],
+  "AtlasCylinderBound": [
+    "AtlasCylinderArea"
+  ],
+  "AtlasCylinderTile": [
+    "AtlasCylinderArea"
+  ],
+  "AtlasDebit": [
+    "CellLaw"
+  ],
+  "AtlasDepth": [
+    "AtlasTubes"
+  ],
+  "AtlasDifference": [],
+  "AtlasDisk": [
+    "CapLip",
+    "CompetitorRows"
+  ],
+  "AtlasDiskChord": [
+    "AtlasDiskTaylor"
+  ],
+  "AtlasDiskMatch": [
+    "AtlasWindow"
+  ],
+  "AtlasDiskTaylor": [
+    "AtlasWindow"
+  ],
+  "AtlasDiskVelocity": [
+    "AtlasDiskTaylor"
+  ],
+  "AtlasDiskWindow": [
+    "AtlasDiskChord",
+    "AtlasDiskMatch",
+    "AtlasDiskVelocity",
+    "AtlasGlobeLattice"
+  ],
+  "AtlasDyadicChain": [
+    "AtlasFamily",
+    "AtlasTaylorDeriv"
+  ],
+  "AtlasEdge": [
+    "AtlasEdgePot",
+    "AtlasWindow"
+  ],
+  "AtlasEdgeChain": [
+    "AtlasSegment"
+  ],
+  "AtlasEdgePieces": [
+    "AtlasSegmentPiece"
+  ],
+  "AtlasEdgePot": [
+    "CompetitorRows"
+  ],
+  "AtlasExterior": [
+    "AtlasPacking",
+    "AtlasPlanarPacking",
+    "AtlasRows"
+  ],
+  "AtlasFamily": [
+    "AtlasMatched",
+    "AtlasTaylorBounds"
+  ],
+  "AtlasFiber": [],
+  "AtlasGlobeArea": [
+    "AtlasChartLaw",
+    "AtlasGlobeInverse"
+  ],
+  "AtlasGlobeChord": [
+    "AtlasGlobeSite",
+    "AtlasLocal"
+  ],
+  "AtlasGlobeCover": [
+    "AtlasCylinderTile",
+    "AtlasGlobeRoot"
+  ],
+  "AtlasGlobeCuts": [
+    "AtlasGlobeCover"
+  ],
+  "AtlasGlobeDisk": [
+    "AtlasGlobeCuts"
+  ],
+  "AtlasGlobeFinish": [
+    "AtlasDiskWindow",
+    "AtlasGlobeMatch",
+    "AtlasGlobePaths",
+    "GoelInterior"
+  ],
+  "AtlasGlobeInverse": [
+    "AtlasGlobeDisk"
+  ],
+  "AtlasGlobeLattice": [
+    "AtlasGlobeArea"
+  ],
+  "AtlasGlobeMatch": [
+    "AtlasDiskMatch",
+    "AtlasEdge",
+    "AtlasGlobeChord",
+    "AtlasGlobeTiles",
+    "AtlasGlobeTranslate"
+  ],
+  "AtlasGlobeMesh": [
+    "AtlasCutUnion",
+    "AtlasWireDepth"
+  ],
+  "AtlasGlobeOverlap": [
+    "AtlasGlobeSite"
+  ],
+  "AtlasGlobePaths": [
+    "AtlasChartDeriv",
+    "AtlasGlobeArea",
+    "AtlasInverseCost",
+    "AtlasInverseDerivative",
+    "AtlasPaths"
+  ],
+  "AtlasGlobeRoot": [
+    "AtlasGlobeMesh"
+  ],
+  "AtlasGlobeSite": [
+    "AtlasGlobeLattice"
+  ],
+  "AtlasGlobeTiles": [
+    "AtlasGlobeOverlap",
+    "AtlasTiles"
+  ],
+  "AtlasGlobeTranslate": [
+    "AtlasGlobeOverlap",
+    "AtlasPlanarPacking"
+  ],
+  "AtlasInlet": [
+    "AtlasSideDisk"
+  ],
+  "AtlasInverseCost": [
+    "AtlasPotential"
+  ],
+  "AtlasInverseDerivative": [
+    "AtlasPartial",
+    "AtlasPotential"
+  ],
+  "AtlasLeafAtlas": [
+    "AtlasLeafLevel"
+  ],
+  "AtlasLeafChart": [
+    "AtlasInlet"
+  ],
+  "AtlasLeafClearance": [
+    "AtlasLeafMatch"
+  ],
+  "AtlasLeafDisk": [
+    "AtlasLeafNeighbor"
+  ],
+  "AtlasLeafFork": [
+    "AtlasInlet"
+  ],
+  "AtlasLeafGrid": [
+    "AtlasLeafAtlas"
+  ],
+  "AtlasLeafLevel": [
+    "AtlasLeafFork",
+    "AtlasLeafScale"
+  ],
+  "AtlasLeafMatch": [
+    "AtlasLeafChart"
+  ],
+  "AtlasLeafNeighbor": [
+    "AtlasLeafGrid"
+  ],
+  "AtlasLeafScale": [
+    "AtlasLeafClearance"
+  ],
+  "AtlasLeafSlope": [
+    "AtlasAngle",
+    "AtlasOrientation",
+    "AtlasSegment"
+  ],
+  "AtlasLocal": [
+    "AtlasNear",
+    "AtlasRemote"
+  ],
+  "AtlasMatch": [
+    "AtlasCompareLines",
+    "AtlasRemote"
+  ],
+  "AtlasMatched": [
+    "AtlasComparison"
+  ],
+  "AtlasMixedBox": [
+    "AtlasFiber"
+  ],
+  "AtlasNear": [
+    "AtlasPlaneKernel",
+    "AtlasPush"
+  ],
+  "AtlasNetwork": [
+    "AtlasArcs"
+  ],
+  "AtlasOrientation": [],
+  "AtlasOrientationCommon": [
+    "AtlasCoords",
+    "AtlasSharedSide"
+  ],
+  "AtlasPacking": [
+    "AtlasDisk"
+  ],
+  "AtlasPartial": [],
+  "AtlasPaths": [
+    "AtlasCurveBound",
+    "AtlasExterior",
+    "AtlasPush"
+  ],
+  "AtlasPerturb": [
+    "AtlasMixedBox",
+    "AtlasRootDeriv"
+  ],
+  "AtlasPlanarLines": [
+    "AtlasCurveBound",
+    "AtlasPlanarPacking",
+    "AtlasPlaneKernel"
+  ],
+  "AtlasPlanarPacking": [
+    "CellLaw",
+    "CellTail"
+  ],
+  "AtlasPlaneKernel": [
+    "AtlasDebit",
+    "CellEven"
+  ],
+  "AtlasPolynomial": [
+    "AtlasPartial",
+    "AtlasTaylorTips"
+  ],
+  "AtlasPolynomialNorm": [
+    "AtlasPolynomial"
+  ],
+  "AtlasPotential": [
+    "AtlasBoxDeriv"
+  ],
+  "AtlasPush": [
+    "AtlasDebit",
+    "AtlasRows"
+  ],
+  "AtlasRemote": [
+    "AtlasPaths",
+    "AtlasPlanarLines"
+  ],
+  "AtlasRoot": [
+    "AtlasBulk"
+  ],
+  "AtlasRootDeriv": [
+    "AtlasRoot"
+  ],
+  "AtlasRounding": [
+    "CellLaw"
+  ],
+  "AtlasRows": [
+    "CellConcrete",
+    "CellEven",
+    "EmailRates"
+  ],
+  "AtlasScaleNorm": [
+    "AtlasBlendProduct",
+    "AtlasPolynomialNorm"
+  ],
+  "AtlasScales": [
+    "CompetitorRows"
+  ],
+  "AtlasSeam": [
+    "AtlasNetwork"
+  ],
+  "AtlasSegment": [
+    "AtlasChordBalance",
+    "AtlasRoot"
+  ],
+  "AtlasSegmentPiece": [
+    "AtlasChainBound",
+    "AtlasOrientationCommon"
+  ],
+  "AtlasSharedSide": [
+    "AtlasSubdivision"
+  ],
+  "AtlasShift": [
+    "AtlasCubic",
+    "AtlasRounding"
+  ],
+  "AtlasSideDisk": [
+    "AtlasSideTranslation"
+  ],
+  "AtlasSidePlateau": [
+    "AtlasSidePotential"
+  ],
+  "AtlasSidePotential": [
+    "AtlasChainPotential",
+    "AtlasEdgePieces"
+  ],
+  "AtlasSideTranslation": [
+    "AtlasSidePlateau"
+  ],
+  "AtlasSubdivision": [
+    "AtlasDyadicChain"
+  ],
+  "AtlasSurface": [
+    "AtlasTubes"
+  ],
+  "AtlasTangent": [
+    "AtlasCompareLines"
+  ],
+  "AtlasTaylor": [
+    "AtlasEdgeChain"
+  ],
+  "AtlasTaylorBounds": [
+    "AtlasTaylor"
+  ],
+  "AtlasTaylorDeriv": [
+    "AtlasRootDeriv",
+    "AtlasTaylorBounds"
+  ],
+  "AtlasTaylorTips": [
+    "AtlasTaylorDeriv"
+  ],
+  "AtlasTiles": [
+    "AtlasCuts",
+    "AtlasSurface",
+    "AtlasWindow"
+  ],
+  "AtlasTubes": [
+    "AtlasArea",
+    "AtlasDisk",
+    "AtlasScales"
+  ],
+  "AtlasTwoScale": [
+    "AtlasCutoff",
+    "AtlasScaleNorm"
+  ],
+  "AtlasUnitMeasure": [
+    "AtlasCylinderTile",
+    "CellCentered"
+  ],
+  "AtlasWindow": [
+    "AtlasLocal",
+    "AtlasMatch",
+    "AtlasTangent"
+  ],
+  "AtlasWire": [
+    "AtlasLeafDisk"
+  ],
+  "AtlasWireCuts": [
+    "AtlasWireSeam"
+  ],
+  "AtlasWireDepth": [
+    "AtlasWireCuts"
+  ],
+  "AtlasWireSeam": [
+    "AtlasWireSphere"
+  ],
+  "AtlasWireSphere": [
+    "AtlasBatch",
+    "AtlasCylinderBound",
+    "AtlasWire"
+  ],
+  "AtomicAssembly": [
+    "AtomicExtension",
+    "AtomicHankel",
+    "AtomicMargin",
+    "AtomicOrigin",
+    "GaussCoreDual",
+    "GaussCoreExtension",
+    "TailTheorem"
+  ],
+  "AtomicExtension": [
+    "AtomicProfile"
+  ],
+  "AtomicGap": [
+    "EmailRates"
+  ],
+  "AtomicHankel": [
+    "AtomicProfile",
+    "HankelGaussian"
+  ],
+  "AtomicImportedCombination": [
+    "AtomicImportedWave",
+    "SphericalCrystallization.External.Triangular.Schwartz.FourierPair"
+  ],
+  "AtomicImportedCorrection": [
+    "AtomicImportedTarget",
+    "SphericalCrystallization.External.Triangular.Construction.ActualInput"
+  ],
+  "AtomicImportedEnvelope": [
+    "AtomicImportedCombination",
+    "AtomicImportedSpectral",
+    "RadialControl"
+  ],
+  "AtomicImportedMargins": [
+    "SphericalCrystallization.External.Triangular.Signs.DeletedAccuracy",
+    "SphericalCrystallization.External.Triangular.Signs.Signs10",
+    "SphericalCrystallization.External.Triangular.Signs.Signs11"
+  ],
+  "AtomicImportedProof": [
+    "AtomicImportedEnvelope",
+    "AtomicImportedMargins",
+    "AtomicLower",
+    "GoelInterior",
+    "SphericalCrystallization.External.Triangular.Energy.Gaussian"
+  ],
+  "AtomicImportedSpectral": [
+    "AtomicImportedCorrection",
+    "SphericalCrystallization.External.Triangular.Construction.SpectralProduct",
+    "SphericalCrystallization.External.Triangular.Schwartz.InputCLM",
+    "WaveCommon"
+  ],
+  "AtomicImportedTarget": [
+    "SphericalCrystallization.External.Triangular.Certificate.ParamActual",
+    "SphericalCrystallization.External.Triangular.Envelope.TargetEnvelope"
+  ],
+  "AtomicImportedWave": [
+    "SphericalCrystallization.External.Triangular.Envelope.Analytic",
+    "SphericalCrystallization.External.Triangular.Schwartz.FourierCLM",
+    "WaveCommon"
+  ],
+  "AtomicLower": [
+    "AbelSolution"
+  ],
+  "AtomicMargin": [
+    "AtomicProfile"
+  ],
+  "AtomicOrigin": [
+    "AtomicProfile"
+  ],
+  "AtomicProfile": [
+    "GaussCore",
+    "JetCauchy",
+    "TriangleTheta"
+  ],
+  "BesselODE": [
+    "HankelPlane"
+  ],
+  "Budget": [
+    "Existence",
+    "Order",
+    "Shell",
+    "Upper"
+  ],
+  "CapCost": [
+    "CapEnergy",
+    "ChargedTest"
+  ],
+  "CapEnergy": [
+    "Addition",
+    "CapLimit",
+    "CapLip"
+  ],
+  "CapLimit": [
+    "HeightLaw"
+  ],
+  "CapLip": [
+    "RoundCenter"
+  ],
+  "CapProfile": [
+    "LegendreModes"
+  ],
+  "CellAverage": [
+    "CellGaussianTaylor",
+    "CellStrained"
+  ],
+  "CellCancellation": [
+    "CellGaussianTaylor",
+    "CellShift"
+  ],
+  "CellCentered": [
+    "CellTile"
+  ],
+  "CellConcrete": [
+    "CellCentered",
+    "CellOrbit",
+    "CellSums"
+  ],
+  "CellEven": [
+    "CellEwald",
+    "CellFar",
+    "CellQuarter",
+    "CellReflect",
+    "CellSmear",
+    "CellTail"
+  ],
+  "CellEwald": [
+    "CellAverage",
+    "CellHeatTail",
+    "CellMellin"
+  ],
+  "CellFar": [
+    "CellCancellation",
+    "CellInterchange",
+    "CellLaw"
+  ],
+  "CellGaussianTaylor": [
+    "CellKernel"
+  ],
+  "CellHeatTail": [
+    "CellKernel",
+    "TriangleTheta"
+  ],
+  "CellInterchange": [
+    "CellHeatTail"
+  ],
+  "CellKernel": [
+    "CompetitorHex"
+  ],
+  "CellLaw": [
+    "CellKernel"
+  ],
+  "CellMass": [
+    "CellMassMap"
+  ],
+  "CellMassMap": [
+    "CellKernel"
+  ],
+  "CellMellin": [
+    "TriangleTheta"
+  ],
+  "CellMix": [
+    "CellInterchange",
+    "CellLaw"
+  ],
+  "CellModular": [
+    "TriangleTheta"
+  ],
+  "CellNormalize": [
+    "CellKernel",
+    "Competitor"
+  ],
+  "CellOrbit": [
+    "CellMix",
+    "CellRotate"
+  ],
+  "CellQuarter": [
+    "CellKernel"
+  ],
+  "CellReflect": [
+    "CellCentered"
+  ],
+  "CellRotate": [
+    "CellLaw"
+  ],
+  "CellShift": [
+    "CellKernel"
+  ],
+  "CellSmear": [
+    "CellInterchange",
+    "CellLaw",
+    "CellStrained"
+  ],
+  "CellStrained": [
+    "CellKernel",
+    "CellModular"
+  ],
+  "CellSums": [
+    "CellEven",
+    "CellNormalize"
+  ],
+  "CellTail": [
+    "CellKernel",
+    "TriangleTheta"
+  ],
+  "CellTile": [
+    "CellMass",
+    "CellTileBase"
+  ],
+  "CellTileBase": [
+    "CellLaw",
+    "CellMassMap"
+  ],
+  "Charge": [
+    "CapLip"
+  ],
+  "ChargedTest": [
+    "Charge",
+    "CleanWindows"
+  ],
+  "CircleArea": [
+    "CapLip",
+    "CircleCount"
+  ],
+  "CircleBand": [
+    "CircleSix"
+  ],
+  "CircleCount": [
+    "CircleNeighbors"
+  ],
+  "CircleFrame": [
+    "CircleSix"
+  ],
+  "CircleNeighbors": [
+    "CircleBand",
+    "CircleFrame",
+    "StrainGround"
+  ],
+  "CirclePenalty": [
+    "Arc",
+    "CircleArea",
+    "Energy"
+  ],
+  "CircleSix": [
+    "RadialStars"
+  ],
+  "CleanWindows": [
+    "CapLip",
+    "HeightLaw",
+    "RadialStars"
+  ],
+  "CompactAverage": [
+    "HankelPlane"
+  ],
+  "CompactHankel": [
+    "CompactAverage",
+    "CompactPair",
+    "CompactPolar",
+    "HankelAngular"
+  ],
+  "CompactPair": [
+    "CompactQ",
+    "CompactSpatial"
+  ],
+  "CompactPolar": [
+    "CompactSpatial"
+  ],
+  "CompactQ": [
+    "EmailRates"
+  ],
+  "CompactSpatial": [
+    "HankelPlane"
+  ],
+  "Competitor": [
+    "CompetitorHex"
+  ],
+  "CompetitorFill": [
+    "CompetitorShell"
+  ],
+  "CompetitorHex": [
+    "CompetitorRows"
+  ],
+  "CompetitorNeutral": [
+    "CompetitorPartition"
+  ],
+  "CompetitorPartition": [
+    "CompetitorFill"
+  ],
+  "CompetitorRows": [
+    "CompetitorNeutral"
+  ],
+  "CompetitorShell": [
+    "Energy",
+    "HeightLaw"
+  ],
+  "Corner": [
+    "FineStar"
+  ],
+  "Coulomb": [],
+  "Cumulative": [
+    "InverseTolerance"
+  ],
+  "Cutoff": [
+    "HankelPlane"
+  ],
+  "DualTest": [
+    "Budget"
+  ],
+  "DyadicGeo": [
+    "CapCost",
+    "StrainGround",
+    "StrainHex"
+  ],
+  "DyadicGeoAverage": [
+    "DyadicGeoLocal"
+  ],
+  "DyadicGeoCircles": [
+    "DyadicGeoShell"
+  ],
+  "DyadicGeoCover": [
+    "DyadicGeoCircles"
+  ],
+  "DyadicGeoLocal": [
+    "DyadicGeo"
+  ],
+  "DyadicGeoModes": [
+    "DyadicGeoAverage"
+  ],
+  "DyadicGeoShell": [
+    "DyadicGeoModes"
+  ],
+  "EdgeAngles": [
+    "Corner",
+    "Flux"
+  ],
+  "EmailMetrics": [
+    "EmailProof"
+  ],
+  "EmailProof": [
+    "EmailRates",
+    "TriangleTheta",
+    "ZonalDiag",
+    "ZonalDistinct",
+    "ZonalSelf"
+  ],
+  "EmailRates": [
+    "AnalyticEnergyAssembly",
+    "Competitor",
+    "DyadicGeoCover",
+    "HoleExpansion",
+    "StrainConclusion"
+  ],
+  "EmptyCap": [
+    "RadialStars"
+  ],
+  "Energy": [
+    "Shell"
+  ],
+  "Existence": [
+    "Coulomb"
+  ],
+  "FineStar": [
+    "EmptyCap"
+  ],
+  "Flux": [
+    "RadialStars"
+  ],
+  "GaussCore": [
+    "HankelPlane"
+  ],
+  "GaussCoreDual": [
+    "GaussCore",
+    "HankelGaussian"
+  ],
+  "GaussCoreExtension": [
+    "GaussCore",
+    "JetCauchy"
+  ],
+  "GeoAlignedKernel": [
+    "GeoGnomonicGreen",
+    "GeoKernelDisk",
+    "GeoKernelMotion"
+  ],
+  "GeoAssemble": [
+    "GeoStretchLocal",
+    "GeoTensorPatches",
+    "GoelMaps"
+  ],
+  "GeoAtlasPairs": [
+    "GeoGreenSky",
+    "GeoKernelCaps"
+  ],
+  "GeoAxis": [],
+  "GeoAxisHeight": [
+    "GeoFlux"
+  ],
+  "GeoBallDomination": [],
+  "GeoBasis": [
+    "GeoAxis",
+    "GeoAxisHeight",
+    "GeoMeridian"
+  ],
+  "GeoBoundary": [
+    "GeoFlux",
+    "GeoLatitude",
+    "GeoLayer",
+    "GeoPhase"
+  ],
+  "GeoBumpMass": [
+    "CapLip",
+    "GeoChordBump",
+    "GeoZeroKernel"
+  ],
+  "GeoBumpReference": [
+    "GeoKernelBounds"
+  ],
+  "GeoBumpScale": [
+    "GeoBumpMass"
+  ],
+  "GeoCapLip": [
+    "GeoCapMetric",
+    "GeoLineLip"
+  ],
+  "GeoCapMetric": [
+    "GeoFaceAE",
+    "GeoStarAnchored"
+  ],
+  "GeoCapPath": [
+    "DyadicGeoCover"
+  ],
+  "GeoChartMap": [
+    "GeoBasis",
+    "GeoColumn",
+    "GeoGerms",
+    "GeoMaps"
+  ],
+  "GeoCharts": [
+    "GeoBoundary",
+    "GeoVelocity"
+  ],
+  "GeoChordBump": [
+    "GeoRoundKernel"
+  ],
+  "GeoCofactor": [],
+  "GeoCollar": [
+    "CircleArea",
+    "GeoCapPath",
+    "GeoReach"
+  ],
+  "GeoColumn": [
+    "GeoTorsion"
+  ],
+  "GeoConnection": [
+    "GeoAxis",
+    "GeoStress",
+    "GeoTorsion"
+  ],
+  "GeoDeepAudit": [
+    "GeoAssemble"
+  ],
+  "GeoDevelop": [
+    "GeoCharts",
+    "GeoPolar"
+  ],
+  "GeoDiskMoment": [],
+  "GeoDistortion": [
+    "Coulomb"
+  ],
+  "GeoDyadicBounds": [
+    "GeoDyadicWeights"
+  ],
+  "GeoDyadicCut": [
+    "DyadicGeo",
+    "GeoWeightedKernel",
+    "StrainSum"
+  ],
+  "GeoDyadicDistance": [
+    "GeoCollar",
+    "GeoDyadicWeights"
+  ],
+  "GeoDyadicMap": [
+    "GeoDyadicBounds",
+    "GeoDyadicDistance",
+    "GeoKernelMotion"
+  ],
+  "GeoDyadicWeights": [
+    "GeoDyadicCut"
+  ],
+  "GeoFaceAE": [
+    "GeoFaceMetric",
+    "GeoLayer"
+  ],
+  "GeoFaceJet": [
+    "GeoStarContinuous"
+  ],
+  "GeoFaceMetric": [
+    "DyadicGeoAverage",
+    "GeoDistortion",
+    "GeoFaceJet"
+  ],
+  "GeoFaceSign": [
+    "GeoCapMetric",
+    "GeoVolumeCalc"
+  ],
+  "GeoFastRates": [
+    "GeoAssemble"
+  ],
+  "GeoFixedEstimate": [
+    "GeoKernelBase"
+  ],
+  "GeoFlux": [
+    "GeoForms"
+  ],
+  "GeoForms": [
+    "GeoRotations",
+    "GeoWeakTests"
+  ],
+  "GeoFrameAxes": [
+    "GeoGnomonic",
+    "GeoSpinExtension"
+  ],
+  "GeoFrameGram": [
+    "GeoFrameAxes",
+    "GeoFrameRaw",
+    "GeoSpinRecover"
+  ],
+  "GeoFrameParallel": [
+    "GeoFrameTransport"
+  ],
+  "GeoFrameRaw": [
+    "GeoBasis",
+    "GeoKernelTransfer"
+  ],
+  "GeoFrameTensor": [
+    "GeoFrameGram",
+    "GeoPolarBounds"
+  ],
+  "GeoFrameTransport": [
+    "GeoFrameAxes"
+  ],
+  "GeoGerms": [
+    "GeoConnection"
+  ],
+  "GeoGlobalTensor": [
+    "GeoOrientShell",
+    "GeoStretchRaw"
+  ],
+  "GeoGnomonic": [
+    "GeoBasis",
+    "GeoDiskMoment",
+    "GeoNormalKernel",
+    "GeoVolumeCalc"
+  ],
+  "GeoGnomonicBounds": [
+    "GeoGnomonicJet"
+  ],
+  "GeoGnomonicDistortion": [
+    "GeoCapLip",
+    "GeoFaceSign",
+    "GeoGnomonicMeasure",
+    "GeoPlaneDet",
+    "GeoWeightedKernel"
+  ],
+  "GeoGnomonicGreen": [
+    "GeoGnomonicDistortion"
+  ],
+  "GeoGnomonicInverse": [
+    "GeoGnomonicBounds",
+    "GeoGreenBlend"
+  ],
+  "GeoGnomonicJet": [
+    "GeoGnomonic"
+  ],
+  "GeoGnomonicMeasure": [
+    "GeoBallDomination",
+    "GeoGnomonicInverse",
+    "GeoGreenReference"
+  ],
+  "GeoGreen": [
+    "GeoDiskMoment"
+  ],
+  "GeoGreenBlend": [
+    "GeoGreenPairs"
+  ],
+  "GeoGreenDisk": [
+    "GeoGreen"
+  ],
+  "GeoGreenHalf": [
+    "GeoGreenSegment"
+  ],
+  "GeoGreenLocal": [
+    "GeoGreenReference"
+  ],
+  "GeoGreenPairs": [
+    "GeoGreenDisk"
+  ],
+  "GeoGreenReference": [
+    "GeoGreenHalf",
+    "GeoGreenTransfer"
+  ],
+  "GeoGreenSegment": [
+    "GeoGreenBlend"
+  ],
+  "GeoGreenSky": [
+    "GeoGnomonicMeasure",
+    "GeoGreenLocal",
+    "GeoWeightedKernel"
+  ],
+  "GeoGreenTransfer": [
+    "GeoDiskMoment"
+  ],
+  "GeoKernelBase": [
+    "GeoKernelTransfer"
+  ],
+  "GeoKernelBounds": [
+    "GeoBumpScale"
+  ],
+  "GeoKernelCaps": [
+    "GeoAlignedKernel"
+  ],
+  "GeoKernelDensity": [
+    "GeoKernelCaps"
+  ],
+  "GeoKernelDisk": [
+    "GeoFixedEstimate",
+    "GeoGreenSky"
+  ],
+  "GeoKernelMotion": [
+    "GeoCapMetric",
+    "GeoWeightedKernel"
+  ],
+  "GeoKernelTransfer": [
+    "GeoWeightedKernel"
+  ],
+  "GeoLatitude": [
+    "GeoLatitudeOrbit"
+  ],
+  "GeoLatitudeFrame": [
+    "GeoRotations",
+    "HeightLaw"
+  ],
+  "GeoLatitudeOrbit": [
+    "GeoLatitudeFrame"
+  ],
+  "GeoLayer": [
+    "HeightLaw"
+  ],
+  "GeoLineLip": [],
+  "GeoMaps": [
+    "GeoTorsion"
+  ],
+  "GeoMeridian": [
+    "GeoLatitudeFrame"
+  ],
+  "GeoMetricCovariant": [
+    "GeoKernelTransfer"
+  ],
+  "GeoMetricHessian": [
+    "GeoAlignedKernel",
+    "GeoMetricCovariant"
+  ],
+  "GeoMixBounds": [
+    "GeoMixProduct"
+  ],
+  "GeoMixJets": [
+    "GeoDyadicMap"
+  ],
+  "GeoMixMetric": [
+    "GeoKernelDensity",
+    "GeoMixMoments",
+    "GeoMixRefScreen"
+  ],
+  "GeoMixMoments": [
+    "GeoAtlasPairs",
+    "GeoMixBounds"
+  ],
+  "GeoMixPatch": [
+    "GeoChartMap",
+    "GeoMixPatchRoom"
+  ],
+  "GeoMixPatchDomain": [
+    "GeoDyadicDistance"
+  ],
+  "GeoMixPatchMetric": [
+    "GeoMixMetric",
+    "GeoMixPatch"
+  ],
+  "GeoMixPatchRoom": [
+    "GeoKernelCaps",
+    "GeoMixPatchDomain",
+    "GeoMixRefWidth"
+  ],
+  "GeoMixProduct": [
+    "GeoMixTests"
+  ],
+  "GeoMixRef": [
+    "GeoMixJets",
+    "GeoMixRefMetric"
+  ],
+  "GeoMixRefFactor": [
+    "GeoMixRefWidth"
+  ],
+  "GeoMixRefMetric": [
+    "GeoKernelBase",
+    "GeoMixRefFactor"
+  ],
+  "GeoMixRefScreen": [
+    "GeoGreenSky",
+    "GeoMixRef"
+  ],
+  "GeoMixRefWidth": [
+    "GeoDyadicMap"
+  ],
+  "GeoMixRep": [
+    "GeoMixJets",
+    "GeoMixRefWidth"
+  ],
+  "GeoMixSmall": [
+    "GeoMixMetric",
+    "InverseTolerance"
+  ],
+  "GeoMixTests": [
+    "GeoMixRep"
+  ],
+  "GeoNormalKernel": [
+    "GeoFaceAE"
+  ],
+  "GeoOrientShell": [
+    "GeoMixPatchMetric",
+    "GeoMixSmall",
+    "GeoPositiveCharts",
+    "GeoSpinExtension"
+  ],
+  "GeoOverlap": [
+    "FineStar"
+  ],
+  "GeoPhase": [],
+  "GeoPlaneDet": [
+    "GeoGreenDisk"
+  ],
+  "GeoPolar": [
+    "GeoVelocity"
+  ],
+  "GeoPolarAxisDerivative": [
+    "GeoFrameAxes",
+    "GeoMaps",
+    "GeoPolarPath"
+  ],
+  "GeoPolarBounds": [
+    "GeoMetricHessian"
+  ],
+  "GeoPolarContractions": [
+    "GeoConnection",
+    "GeoPolarBounds"
+  ],
+  "GeoPolarPath": [
+    "GeoConnection"
+  ],
+  "GeoPositiveCharts": [
+    "GeoReflection"
+  ],
+  "GeoReach": [
+    "DyadicGeoCover",
+    "RadialStars"
+  ],
+  "GeoReflection": [
+    "GeoChartMap",
+    "GeoMetricHessian"
+  ],
+  "GeoRotations": [
+    "ZonalDistinct"
+  ],
+  "GeoRoundKernel": [
+    "GeoSourceKernel",
+    "HeightLaw"
+  ],
+  "GeoSmooth": [
+    "GeoForms"
+  ],
+  "GeoSourceKernel": [],
+  "GeoSpinBounds": [
+    "GeoSpinRecover"
+  ],
+  "GeoSpinExtension": [
+    "GeoBasis",
+    "GeoSmooth"
+  ],
+  "GeoSpinRecover": [
+    "GeoConnection"
+  ],
+  "GeoStarAnchored": [
+    "GeoCollar",
+    "GeoStarCompatible",
+    "GeoStarContinuous"
+  ],
+  "GeoStarBall": [
+    "GeoStarCone"
+  ],
+  "GeoStarChart": [
+    "GeoStarBall",
+    "GeoStarLabels"
+  ],
+  "GeoStarCocycle": [
+    "GeoStarChart",
+    "GeoStarGlue"
+  ],
+  "GeoStarCompatible": [
+    "GeoStarDisk"
+  ],
+  "GeoStarCone": [
+    "GeoOverlap"
+  ],
+  "GeoStarContinuous": [
+    "GeoStarCocycle"
+  ],
+  "GeoStarDisk": [
+    "GeoStarCocycle"
+  ],
+  "GeoStarGlue": [],
+  "GeoStarLabels": [
+    "GeoStarOrientation"
+  ],
+  "GeoStarOrientation": [
+    "Neighbors"
+  ],
+  "GeoStress": [
+    "GeoCofactor",
+    "GeoSmooth"
+  ],
+  "GeoStretchBuild": [
+    "GeoSpinBounds"
+  ],
+  "GeoStretchLocal": [
+    "GeoFrameParallel",
+    "GeoFrameTensor",
+    "GeoPolarAxisDerivative",
+    "GeoPositiveCharts",
+    "GeoStretchRaw",
+    "GeoStretchSizes"
+  ],
+  "GeoStretchRaw": [
+    "GeoFrameRaw",
+    "GeoSpinExtension"
+  ],
+  "GeoStretchSizes": [
+    "GeoStretchWeights"
+  ],
+  "GeoStretchWeights": [
+    "GeoDyadicBounds",
+    "GeoDyadicDistance",
+    "GeoPolarContractions",
+    "GeoSpinExtension",
+    "GeoStretchBuild"
+  ],
+  "GeoTangentKernel": [
+    "GeoMaps",
+    "GeoNormalKernel",
+    "GeoRoundKernel"
+  ],
+  "GeoTensorPatches": [
+    "GeoGlobalTensor",
+    "GeoStretchSizes"
+  ],
+  "GeoTorsion": [
+    "GeoDevelop"
+  ],
+  "GeoVelocity": [
+    "GeoPhase"
+  ],
+  "GeoVolumeCalc": [
+    "GeoStarOrientation"
+  ],
+  "GeoWeakTests": [
+    "DyadicGeoShell",
+    "EmailProof",
+    "HoleSpan",
+    "RoundCenter"
+  ],
+  "GeoWeightedKernel": [
+    "GeoBumpReference",
+    "GeoGreenTransfer"
+  ],
+  "GeoZeroKernel": [
+    "GeoTangentKernel"
+  ],
+  "GoelAngular": [
+    "GeoForms",
+    "GeoWeakTests",
+    "GoelInverse"
+  ],
+  "GoelAtomic": [
+    "AtomicAssembly",
+    "GoelEmail"
+  ],
+  "GoelBoth": [
+    "Arc",
+    "GoelLink"
+  ],
+  "GoelCollar": [
+    "GeoCollar",
+    "GoelAngular",
+    "InverseTolerance"
+  ],
+  "GoelCounts": [
+    "GoelExact"
+  ],
+  "GoelDistance": [
+    "Arc",
+    "GoelLink"
+  ],
+  "GoelEmail": [
+    "GoelCounts",
+    "HankelTransfer"
+  ],
+  "GoelExact": [
+    "EmailMetrics",
+    "GoelBoth",
+    "GoelDistance",
+    "GoelWitness"
+  ],
+  "GoelInterior": [
+    "AtlasEdge",
+    "GoelMaps"
+  ],
+  "GoelInverse": [
+    "AbelSolution",
+    "GoelProjection"
+  ],
+  "GoelLink": [
+    "SphericalCrystallization.Defs",
+    "StrainConclusion"
+  ],
+  "GoelMaps": [
+    "GeoChartMap",
+    "GoelStretch"
+  ],
+  "GoelPhase": [
+    "AtlasRows",
+    "GeoBoundary",
+    "GoelPlanar"
+  ],
+  "GoelPlanar": [
+    "CellConcrete",
+    "GoelCollar",
+    "RadialControl"
+  ],
+  "GoelProjection": [
+    "GoelAtomic",
+    "ProjectionBridge"
+  ],
+  "GoelRates": [
+    "StrainGround"
+  ],
+  "GoelStretch": [
+    "GeoGerms",
+    "GoelTiles"
+  ],
+  "GoelSurface": [
+    "AtlasSurface",
+    "AtlasWindow",
+    "GeoDevelop",
+    "GoelPhase"
+  ],
+  "GoelTiles": [
+    "AtlasTiles",
+    "GoelSurface"
+  ],
+  "GoelWitness": [
+    "GoelLink",
+    "GoelRates"
+  ],
+  "HankelAngular": [
+    "HankelPlane"
+  ],
+  "HankelCutoff": [
+    "AbelDiagonal",
+    "CompactSpatial",
+    "Cutoff"
+  ],
+  "HankelGaussian": [
+    "HankelPlane"
+  ],
+  "HankelPlane": [
+    "AtomicGap"
+  ],
+  "HankelTransfer": [
+    "CompactHankel",
+    "EmailProof",
+    "HankelCutoff"
+  ],
+  "HeightLaw": [
+    "CapProfile",
+    "RoundCenter"
+  ],
+  "HexMarking": [
+    "Hexagon",
+    "LocalGap",
+    "Upper"
+  ],
+  "Hexagon": [
+    "Coulomb"
+  ],
+  "HoleExpansion": [
+    "AnalyticEnergyHoles",
+    "CirclePenalty",
+    "HoleMean",
+    "HoleSpan"
+  ],
+  "HoleMean": [
+    "HoleMeanMoments"
+  ],
+  "HoleMeanCore": [
+    "Addition",
+    "Shell"
+  ],
+  "HoleMeanMoments": [
+    "HoleMeanCore"
+  ],
+  "HoleSpan": [
+    "HoleMeanCore"
+  ],
+  "Holonomy": [
+    "Absorption"
+  ],
+  "InverseTolerance": [
+    "EdgeAngles",
+    "Neighbors"
+  ],
+  "JetCauchy": [
+    "RadialJet"
+  ],
+  "JetFlux": [
+    "RadialJet"
+  ],
+  "JetRamp": [
+    "RadialJet"
+  ],
+  "LegendreBound": [],
+  "LegendreModes": [
+    "LegendreProfile"
+  ],
+  "LegendreProfile": [
+    "LegendreBound"
+  ],
+  "LocalGap": [],
+  "Marking": [],
+  "Mehler": [
+    "HankelPlane"
+  ],
+  "MehlerChange": [
+    "HankelPlane"
+  ],
+  "MehlerMass": [
+    "HankelTransfer"
+  ],
+  "MehlerRows": [
+    "AbelSwap",
+    "Mehler",
+    "MehlerChange"
+  ],
+  "Neighbors": [
+    "FineStar"
+  ],
+  "Order": [
+    "Hexagon"
+  ],
+  "Packing": [
+    "HexMarking"
+  ],
+  "ProjectionBridge": [
+    "AtomicAssembly",
+    "ProjectionTransfer"
+  ],
+  "ProjectionTransfer": [
+    "AbelFlatRows",
+    "AbelWave",
+    "MehlerMass",
+    "MehlerRows"
+  ],
+  "RadialAssembly": [
+    "RadialBounds",
+    "RadialPair"
+  ],
+  "RadialBounds": [
+    "AtomicProfile",
+    "RadialPairCore"
+  ],
+  "RadialControl": [
+    "RadialAssembly",
+    "RadialDisk",
+    "RadialWeight"
+  ],
+  "RadialDisk": [
+    "RadialBounds"
+  ],
+  "RadialFourier": [
+    "HankelGaussian"
+  ],
+  "RadialJet": [
+    "HankelCutoff"
+  ],
+  "RadialPair": [
+    "RadialFourier",
+    "RadialPairCore"
+  ],
+  "RadialPairCore": [
+    "HankelGaussian",
+    "RadialScale"
+  ],
+  "RadialParts": [
+    "BesselODE",
+    "JetFlux",
+    "RadialSegment"
+  ],
+  "RadialScale": [
+    "HankelPlane"
+  ],
+  "RadialSegment": [
+    "RadialJet"
+  ],
+  "RadialStars": [
+    "Angular",
+    "DualTest",
+    "Packing"
+  ],
+  "RadialWeight": [
+    "RadialBounds"
+  ],
+  "RoundCenter": [
+    "Holonomy"
+  ],
+  "Shell": [
+    "Hexagon"
+  ],
+  "SphericalCrystallization.Defs": [],
+  "SphericalCrystallization.External.Triangular.Auxiliary.Bernstein": [
+    "SphericalCrystallization.External.Triangular.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Auxiliary.ExponentialTail": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Auxiliary.IntegralBounds": [
+    "SphericalCrystallization.External.Triangular.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Auxiliary.MatrixNorm": [
+    "SphericalCrystallization.External.Triangular.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Auxiliary.PolynomialShift": [
+    "SphericalCrystallization.External.Triangular.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Basic": [],
+  "SphericalCrystallization.External.Triangular.Certificate.Inverse": [
+    "SphericalCrystallization.External.Triangular.Certificate.JetMatrix",
+    "SphericalCrystallization.External.Triangular.Certificate.MatrixInterval"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.JetMatrix": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveJetsData"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.MatrixInterval": [
+    "SphericalCrystallization.External.Triangular.Auxiliary.MatrixNorm",
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.Param": [
+    "SphericalCrystallization.External.Triangular.Construction.RepetitionOperators"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.ParamA": [
+    "SphericalCrystallization.External.Triangular.Certificate.ParamU"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.ParamActual": [
+    "SphericalCrystallization.External.Triangular.Certificate.PolytopeInterval"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.ParamInterval": [
+    "SphericalCrystallization.External.Triangular.Certificate.Inverse"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.ParamNorm": [
+    "SphericalCrystallization.External.Triangular.Certificate.ParamA",
+    "SphericalCrystallization.External.Triangular.Certificate.ParamNormBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.ParamNormBase": [
+    "SphericalCrystallization.External.Triangular.Certificate.PolytopeInterval"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.ParamRHS": [
+    "SphericalCrystallization.External.Triangular.Certificate.ParamInterval"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.ParamU": [
+    "SphericalCrystallization.External.Triangular.Certificate.ParamRHS"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.Polytope": [
+    "SphericalCrystallization.External.Triangular.Certificate.Param"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.PolytopeInterval": [
+    "SphericalCrystallization.External.Triangular.Auxiliary.Bernstein",
+    "SphericalCrystallization.External.Triangular.Certificate.Polytope"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.TargetInterval": [
+    "SphericalCrystallization.External.Triangular.Envelope.TargetEnvelope"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.WaveExpData": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals": [
+    "SphericalCrystallization.External.Triangular.Basic",
+    "SphericalCrystallization.FastIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Certificate.WaveJetsData": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveExpData"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.ActualCorrection": [
+    "SphericalCrystallization.External.Triangular.Certificate.ParamActual",
+    "SphericalCrystallization.External.Triangular.Certificate.ParamNorm",
+    "SphericalCrystallization.External.Triangular.Certificate.TargetInterval",
+    "SphericalCrystallization.External.Triangular.Construction.ConcreteSchur"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.ActualInput": [
+    "SphericalCrystallization.External.Triangular.Construction.ActualCorrection"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.ActualInterpolation": [
+    "SphericalCrystallization.External.Triangular.Construction.FiniteInterpolation"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.ActualTail": [
+    "SphericalCrystallization.External.Triangular.Construction.ActualInput"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.AtomicCurvature": [
+    "SphericalCrystallization.External.Triangular.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.BlockOperators": [
+    "SphericalCrystallization.External.Triangular.Certificate.Inverse",
+    "SphericalCrystallization.External.Triangular.Construction.L1Matrix",
+    "SphericalCrystallization.External.Triangular.Envelope.KernelBounds"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.CoefficientAddition": [
+    "SphericalCrystallization.External.Triangular.Construction.ActualInterpolation",
+    "SphericalCrystallization.External.Triangular.Construction.FinitePairBridge"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.ConcreteSchur": [
+    "SphericalCrystallization.External.Triangular.Construction.RepetitionOperators",
+    "SphericalCrystallization.External.Triangular.Construction.Schur"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.CurvatureAnalytic": [
+    "SphericalCrystallization.External.Triangular.Construction.AtomicCurvature",
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes",
+    "SphericalCrystallization.External.Triangular.Envelope.TailEnvelopeSeries"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes": [
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeWaves",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorPhase"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.CurvatureEnvelope": [
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureAnalytic",
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureSums",
+    "SphericalCrystallization.External.Triangular.Taylor.CoefficientSpectral"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.CurvatureSums": [
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorms",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeSumsBase",
+    "SphericalCrystallization.External.Triangular.Taylor.CurvatureData00",
+    "SphericalCrystallization.External.Triangular.Taylor.CurvatureData01",
+    "SphericalCrystallization.External.Triangular.Taylor.CurvatureData10",
+    "SphericalCrystallization.External.Triangular.Taylor.CurvatureData11"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.DirectCoordinates": [
+    "SphericalCrystallization.External.Triangular.Construction.DirectWaveJets",
+    "SphericalCrystallization.External.Triangular.Construction.NormalizedJets"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.DirectWaveJets": [
+    "SphericalCrystallization.External.Triangular.Construction.FiniteJets",
+    "SphericalCrystallization.External.Triangular.Construction.NodeJets",
+    "SphericalCrystallization.External.Triangular.Construction.TailEnumeration",
+    "SphericalCrystallization.External.Triangular.Taylor.WaveFunction"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FarCurvature": [
+    "SphericalCrystallization.External.Triangular.Construction.ActualInterpolation",
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureEnvelope",
+    "SphericalCrystallization.External.Triangular.Signs.SineGridAnalytic"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FiniteAssembly": [
+    "SphericalCrystallization.External.Triangular.Construction.FiniteProjection"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FiniteCoordinates": [
+    "SphericalCrystallization.External.Triangular.Construction.DirectCoordinates"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FiniteInterpolation": [
+    "SphericalCrystallization.External.Triangular.Construction.FiniteAssembly",
+    "SphericalCrystallization.External.Triangular.Construction.FiniteSystem",
+    "SphericalCrystallization.External.Triangular.Construction.FiniteTargetBridge",
+    "SphericalCrystallization.External.Triangular.Construction.TailInterpolation"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FiniteJets": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FinitePairBridge": [
+    "SphericalCrystallization.External.Triangular.Taylor.CoefficientSpectral"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FiniteProjection": [
+    "SphericalCrystallization.External.Triangular.Construction.TailCoordinates"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FiniteRemainder": [
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureAnalytic",
+    "SphericalCrystallization.External.Triangular.Signs.DeletedJets",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderPre",
+    "SphericalCrystallization.External.Triangular.Taylor.CoefficientSpectral"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FiniteSystem": [
+    "SphericalCrystallization.External.Triangular.Certificate.Inverse"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.FiniteTargetBridge": [
+    "SphericalCrystallization.External.Triangular.Construction.ActualCorrection"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.L1Kernel": [
+    "SphericalCrystallization.External.Triangular.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.L1Matrix": [
+    "SphericalCrystallization.External.Triangular.Auxiliary.MatrixNorm",
+    "SphericalCrystallization.External.Triangular.Construction.L1Kernel"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.NodeJets": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.Normalization": [
+    "SphericalCrystallization.External.Triangular.Schwartz.FourierPair",
+    "SphericalCrystallization.External.Triangular.Signs.FarSigns"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.NormalizedJets": [
+    "SphericalCrystallization.External.Triangular.Taylor.CoefficientSpectral"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.PeriodicJets": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.Repetition": [
+    "SphericalCrystallization.External.Triangular.Envelope.KernelBounds"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.RepetitionBound": [
+    "SphericalCrystallization.External.Triangular.Construction.Repetition"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.RepetitionOperators": [
+    "SphericalCrystallization.External.Triangular.Construction.BlockOperators",
+    "SphericalCrystallization.External.Triangular.Construction.RepetitionBound"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.Schur": [
+    "SphericalCrystallization.External.Triangular.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.SpectralJetBridge": [
+    "SphericalCrystallization.External.Triangular.Construction.NormalizedJets"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.SpectralProduct": [
+    "SphericalCrystallization.External.Triangular.Construction.SpectralJetBridge"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.TailCoordinates": [
+    "SphericalCrystallization.External.Triangular.Construction.FiniteCoordinates",
+    "SphericalCrystallization.External.Triangular.Construction.SpectralProduct"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.TailEnumeration": [
+    "SphericalCrystallization.External.Triangular.Construction.PeriodicJets",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.TailInterpolation": [
+    "SphericalCrystallization.External.Triangular.Construction.ActualTail",
+    "SphericalCrystallization.External.Triangular.Construction.TailCoordinates"
+  ],
+  "SphericalCrystallization.External.Triangular.Construction.TailJetVector": [
+    "SphericalCrystallization.External.Triangular.Envelope.JetEnvelopeAnalytic",
+    "SphericalCrystallization.External.Triangular.Schwartz.SpectralEnvelope"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Basic": [],
+  "SphericalCrystallization.External.Triangular.Energy.Cutoff": [
+    "SphericalCrystallization.External.Triangular.Energy.Spectral"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Definitions": [
+    "SphericalCrystallization.External.Triangular.Basic",
+    "SphericalCrystallization.External.Triangular.Energy.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Density": [
+    "SphericalCrystallization.External.Triangular.Energy.Cutoff"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Gaussian": [
+    "SphericalCrystallization.External.Triangular.Energy.Definitions",
+    "SphericalCrystallization.External.Triangular.Energy.GaussianPoisson",
+    "SphericalCrystallization.External.Triangular.Energy.Lattice",
+    "SphericalCrystallization.External.Triangular.Energy.Schwartz"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.GaussianPoisson": [
+    "SphericalCrystallization.External.Triangular.Energy.PairPoisson",
+    "SphericalCrystallization.External.Triangular.Schwartz.GaussianPair"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Lattice": [
+    "SphericalCrystallization.External.Triangular.Energy.Mixtures"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.LatticePoisson": [
+    "SphericalCrystallization.External.Triangular.Energy.Theta",
+    "SphericalCrystallization.External.Triangular.Envelope.Analytic",
+    "SphericalCrystallization.External.Triangular.Lattice.LatticeGeometry",
+    "SphericalCrystallization.External.Triangular.Schwartz.FourierPair"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Mixtures": [
+    "SphericalCrystallization.External.Triangular.Energy.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.PairPoisson": [
+    "SphericalCrystallization.External.Triangular.Energy.LatticePoisson"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Schwartz": [
+    "SphericalCrystallization.External.Triangular.Basic",
+    "SphericalCrystallization.External.Triangular.Energy.Density"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Spectral": [
+    "SphericalCrystallization.External.Triangular.Energy.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Energy.Theta": [],
+  "SphericalCrystallization.External.Triangular.Envelope.Analytic": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals",
+    "SphericalCrystallization.External.Triangular.Envelope.Basic"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.Basic": [],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes": [
+    "SphericalCrystallization.External.Triangular.Envelope.Analytic"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm0": [
+    "SphericalCrystallization.External.Triangular.Certificate.JetMatrix"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm1": [
+    "SphericalCrystallization.External.Triangular.Certificate.JetMatrix"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm2": [
+    "SphericalCrystallization.External.Triangular.Certificate.JetMatrix"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorms": [
+    "SphericalCrystallization.External.Triangular.Construction.PeriodicJets",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm0",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm1",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorm2"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiB": [
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeWaves"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiC": [
+    "SphericalCrystallization.External.Triangular.Construction.PeriodicJets",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeWaves"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiD": [
+    "SphericalCrystallization.External.Triangular.Construction.PeriodicJets",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeWaves"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopeSums": [
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorms",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiB",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiC",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopePsiD",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeSumsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopeSumsBase": [
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.EnvelopeWaves": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveExpData"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.JetEnvelopeAnalytic": [
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.KernelBounds": [
+    "SphericalCrystallization.External.Triangular.Construction.TailJetVector",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeSums",
+    "SphericalCrystallization.External.Triangular.Envelope.TailEnvelopeSeries"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.TailEnvelopeSeries": [
+    "SphericalCrystallization.External.Triangular.Construction.TailEnumeration",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeSumsBase",
+    "SphericalCrystallization.External.Triangular.Envelope.JetEnvelopeAnalytic",
+    "SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM"
+  ],
+  "SphericalCrystallization.External.Triangular.Envelope.TargetEnvelope": [
+    "SphericalCrystallization.External.Triangular.Construction.L1Kernel",
+    "SphericalCrystallization.External.Triangular.Envelope.KernelBounds"
+  ],
+  "SphericalCrystallization.External.Triangular.Lattice.LatticeGeometry": [
+    "SphericalCrystallization.External.Triangular.Basic",
+    "SphericalCrystallization.External.Triangular.Energy.Mixtures"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.FourierCLM": [
+    "SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.FourierPair": [
+    "SphericalCrystallization.External.Triangular.Schwartz.FourierCLM",
+    "SphericalCrystallization.External.Triangular.Schwartz.InputCLM",
+    "SphericalCrystallization.External.Triangular.Schwartz.Realness"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.Gaussian": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.GaussianPair": [
+    "SphericalCrystallization.External.Triangular.Construction.Normalization",
+    "SphericalCrystallization.External.Triangular.Lattice.LatticeGeometry"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.InputCLM": [
+    "SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.Realness": [
+    "SphericalCrystallization.External.Triangular.Schwartz.Regularity"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.Regularity": [
+    "SphericalCrystallization.External.Triangular.Schwartz.Gaussian"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM": [
+    "SphericalCrystallization.External.Triangular.Schwartz.TailSpectral"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.SpectralEnvelope": [
+    "SphericalCrystallization.External.Triangular.Auxiliary.IntegralBounds",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeBoxes",
+    "SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM"
+  ],
+  "SphericalCrystallization.External.Triangular.Schwartz.TailSpectral": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.DeletedAccuracy": [
+    "SphericalCrystallization.External.Triangular.Construction.CoefficientAddition",
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureEnvelope",
+    "SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorError"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.DeletedExponential": [
+    "SphericalCrystallization.External.Triangular.Auxiliary.ExponentialTail"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.DeletedJets": [
+    "SphericalCrystallization.External.Triangular.Signs.DeletedExponential",
+    "SphericalCrystallization.External.Triangular.Signs.DeletedQuotient"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.DeletedQuotient": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Exceptional": [
+    "SphericalCrystallization.External.Triangular.Auxiliary.PolynomialShift",
+    "SphericalCrystallization.External.Triangular.Certificate.Param",
+    "SphericalCrystallization.External.Triangular.Taylor.Taylor"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.ExceptionalComparison": [
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalSign0",
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalSign1",
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalSign2",
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalSign3"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval": [
+    "SphericalCrystallization.External.Triangular.Signs.Exceptional",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows00"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.ExceptionalSign0": [
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.ExceptionalSign1": [
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.ExceptionalSign2": [
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.ExceptionalSign3": [
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalInterval"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.FarSigns": [
+    "SphericalCrystallization.External.Triangular.Construction.FarCurvature",
+    "SphericalCrystallization.External.Triangular.Signs.NearSigns",
+    "SphericalCrystallization.External.Triangular.Signs.SineGlobal"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.GaussianDeleted": [
+    "SphericalCrystallization.External.Triangular.Construction.ActualInterpolation",
+    "SphericalCrystallization.External.Triangular.Signs.DeletedQuotient"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.NearSigns": [
+    "SphericalCrystallization.External.Triangular.Signs.ExceptionalComparison",
+    "SphericalCrystallization.External.Triangular.Signs.OrdinaryComparison"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.OrdinaryComparison": [
+    "SphericalCrystallization.External.Triangular.Signs.DeletedAccuracy",
+    "SphericalCrystallization.External.Triangular.Signs.GaussianDeleted",
+    "SphericalCrystallization.External.Triangular.Signs.Signs00",
+    "SphericalCrystallization.External.Triangular.Signs.Signs01",
+    "SphericalCrystallization.External.Triangular.Signs.Signs02",
+    "SphericalCrystallization.External.Triangular.Signs.Signs03",
+    "SphericalCrystallization.External.Triangular.Signs.Signs04",
+    "SphericalCrystallization.External.Triangular.Signs.Signs05",
+    "SphericalCrystallization.External.Triangular.Signs.Signs06",
+    "SphericalCrystallization.External.Triangular.Signs.Signs10",
+    "SphericalCrystallization.External.Triangular.Signs.Signs11",
+    "SphericalCrystallization.External.Triangular.Signs.Signs12",
+    "SphericalCrystallization.External.Triangular.Signs.Signs13",
+    "SphericalCrystallization.External.Triangular.Signs.Signs14",
+    "SphericalCrystallization.External.Triangular.Signs.Signs15",
+    "SphericalCrystallization.External.Triangular.Signs.Signs16"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderBoxes": [
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderData0": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderBoxes",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderNorm"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderData1": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderBoxes",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderNorm"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderData2": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderBoxes",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderNorm"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderData3": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderBoxes",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderNorm"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderData4": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderBoxes",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderNorm"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderData5": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderBoxes",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderNorm"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderData6": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderBoxes",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderNorm"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderNorm": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorPhase"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderPre": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderSums0",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderSums1",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderSums2",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderSums3",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderSums4",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderSums5",
+    "SphericalCrystallization.External.Triangular.Signs.RemainderSums6"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderSums0": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderData0"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderSums1": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderData1"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderSums2": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderData2"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderSums3": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderData3"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderSums4": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderData4"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderSums5": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderData5"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.RemainderSums6": [
+    "SphericalCrystallization.External.Triangular.Signs.RemainderData6"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SignBase": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs00": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows00"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs01": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows01"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs02": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows02"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs03": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows03"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs04": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows04"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs05": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows05"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs06": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows06"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs10": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows10"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs11": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows11"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs12": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows12"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs13": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows13"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs14": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows14"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs15": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows15"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.Signs16": [
+    "SphericalCrystallization.External.Triangular.Signs.SignBase",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRows16"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineBarrierBase": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineGlobal": [
+    "SphericalCrystallization.External.Triangular.Signs.SineGridAnalytic",
+    "SphericalCrystallization.External.Triangular.Signs.SineGridChecks",
+    "SphericalCrystallization.External.Triangular.Signs.SineGridCover"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineGrid0": [
+    "SphericalCrystallization.External.Triangular.Signs.SineGridDefs"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineGrid1": [
+    "SphericalCrystallization.External.Triangular.Signs.SineGridDefs"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineGrid2": [
+    "SphericalCrystallization.External.Triangular.Signs.SineGridDefs"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineGridAnalytic": [
+    "SphericalCrystallization.External.Triangular.Signs.SineGridDefs"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineGridChecks": [
+    "SphericalCrystallization.External.Triangular.Signs.SineGrid0",
+    "SphericalCrystallization.External.Triangular.Signs.SineGrid1",
+    "SphericalCrystallization.External.Triangular.Signs.SineGrid2"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineGridCover": [
+    "SphericalCrystallization.External.Triangular.Signs.SineGridDefs"
+  ],
+  "SphericalCrystallization.External.Triangular.Signs.SineGridDefs": [
+    "SphericalCrystallization.External.Triangular.Signs.SineBarrierBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.CoefficientSpectral": [
+    "SphericalCrystallization.External.Triangular.Construction.ActualInput",
+    "SphericalCrystallization.External.Triangular.Taylor.VariationBound",
+    "SphericalCrystallization.External.Triangular.Taylor.WaveFunction"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.CurvatureData00": [
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.CurvatureData01": [
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.CurvatureData10": [
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.CurvatureData11": [
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorError": [
+    "SphericalCrystallization.External.Triangular.Construction.FiniteAssembly",
+    "SphericalCrystallization.External.Triangular.Construction.FinitePairBridge",
+    "SphericalCrystallization.External.Triangular.Construction.FiniteRemainder"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorIdentity": [
+    "SphericalCrystallization.External.Triangular.Taylor.Taylor"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.Taylor": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveIntervals"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorExp": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorExp00",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorExp01",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorExp10",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorExp11"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorExp00": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorPhase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorExp01": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorPhase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorExp10": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorPhase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorExp11": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorPhase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorPhase": [
+    "SphericalCrystallization.External.Triangular.Taylor.Taylor"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows00": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows01": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows02": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows03": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows04": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows05": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows06": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows10": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows11": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows12": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows13": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows14": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows15": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRows16": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorRowsBase": [
+    "SphericalCrystallization.External.Triangular.Certificate.PolytopeInterval",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorSpectrum",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave00",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave01",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave10",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave11"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorSpectrum": [
+    "SphericalCrystallization.External.Triangular.Certificate.ParamA",
+    "SphericalCrystallization.External.Triangular.Taylor.Taylor"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave": [
+    "SphericalCrystallization.External.Triangular.Certificate.WaveExpData",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorExp"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave00": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave000",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave001",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave002",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave003",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave004",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave005",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave006"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave000": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave001": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave002": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave003": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave004": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave005": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave006": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave01": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave010",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave011",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave012",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave013",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave014",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave015",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave016"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave010": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave011": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave012": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave013": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave014": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave015": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave016": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave10": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave100",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave101",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave102",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave103",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave104",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave105",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave106"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave100": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave101": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave102": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave103": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave104": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave105": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave106": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave11": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave110",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave111",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave112",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave113",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave114",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave115",
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave116"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave110": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave111": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave112": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave113": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave114": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave115": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.TaylorWave116": [
+    "SphericalCrystallization.External.Triangular.Taylor.TaylorWave"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.VariationBound": [
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeNorms",
+    "SphericalCrystallization.External.Triangular.Envelope.EnvelopeSumsBase",
+    "SphericalCrystallization.External.Triangular.Schwartz.SpectralCLM"
+  ],
+  "SphericalCrystallization.External.Triangular.Taylor.WaveFunction": [
+    "SphericalCrystallization.External.Triangular.Construction.CurvatureBoxes",
+    "SphericalCrystallization.External.Triangular.Schwartz.FourierCLM",
+    "SphericalCrystallization.External.Triangular.Schwartz.InputCLM",
+    "SphericalCrystallization.External.Triangular.Taylor.FiniteTaylorIdentity"
+  ],
+  "SphericalCrystallization.FastIntervals": [],
+  "StrainBridge": [
+    "StrainCounts",
+    "StrainProduct"
+  ],
+  "StrainConclusion": [
+    "StrainGround",
+    "StrainHex"
+  ],
+  "StrainCounts": [],
+  "StrainFrame": [
+    "FineStar"
+  ],
+  "StrainGround": [
+    "Cumulative",
+    "Existence",
+    "StrainBridge",
+    "StrainSum"
+  ],
+  "StrainHex": [
+    "Cumulative",
+    "StrainCounts",
+    "StrainFrame"
+  ],
+  "StrainProduct": [],
+  "StrainSum": [
+    "StrainProduct"
+  ],
+  "TailIntegral": [
+    "JetRamp",
+    "RadialParts"
+  ],
+  "TailTheorem": [
+    "JetCauchy",
+    "TailIntegral"
+  ],
+  "ThomsonConclusion": [
+    "AtlasGlobeFinish",
+    "AtomicImportedProof",
+    "GeoFastRates"
+  ],
+  "TriangleTheta": [
+    "CompetitorHex"
+  ],
+  "Upper": [
+    "Coulomb",
+    "Marking"
+  ],
+  "WaveCommon": [],
+  "ZonalBasis": [
+    "Addition"
+  ],
+  "ZonalDiag": [
+    "Addition"
+  ],
+  "ZonalDistinct": [
+    "ZonalDistinctRotation"
+  ],
+  "ZonalDistinctDiff": [
+    "AnalyticEnergyTransfer"
+  ],
+  "ZonalDistinctRotation": [
+    "ZonalDistinctDiff"
+  ],
+  "ZonalSelf": [
+    "AnalyticEnergy",
+    "ZonalBasis"
+  ]
+}
