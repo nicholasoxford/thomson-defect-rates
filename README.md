@@ -6,6 +6,8 @@ How many points in a minimum-energy configuration of $N$ charges on the unit sph
 
 **Review status.** The original package includes Lean logs. A separate clean reproduction is in progress. No independent human review or claim of priority is implied. OpenAI's ChatGPT contributed extensively to developing the mathematics, finding proof strategies, writing Lean proofs and checking them. Codex prepared this repository and its additional audit tools.
 
+[Mathematical guide](docs/mathematics.md) · [Claim audit](docs/audit.md) · [Verification results](docs/reproduction.md) · [Open questions](docs/open-questions.md) · [Attribution](docs/sources.md)
+
 ## Read the statements first
 
 The [six final declarations](lean/proof/ThomsonConclusion.lean) start with `Thomson.Email.Verified.all_rates`. The [standalone statement checks](audit/Statements.lean) expose the exact quantifiers and the common-neighbor condition. All bounds below concern **every global minimizer**, eventually in $N$.
@@ -21,7 +23,7 @@ The [six final declarations](lean/proof/ThomsonConclusion.lean) start with `Thom
 
 ## Reproduce
 
-With Git, Python 3.10+, Bash and [elan](https://github.com/leanprover/elan) available, start in a clean clone.
+See the [complete verification instructions](docs/verification.md) for prerequisites, disk usage and the original serial verifier. With Git, Python 3.10+, Bash and [elan](https://github.com/leanprover/elan) available, start in a clean clone.
 
 ```sh
 python3 scripts/integrity.py     # Source files and graph only
