@@ -4,7 +4,7 @@
 
 How many points in a minimum-energy configuration of $N$ charges on the unit sphere fail to have a regular hexagonal neighborhood? The answer depends on how much error is allowed. This project studies the **Coulomb case** of [Dave Goel's Open Question 7.1, version 3](https://github.com/david44hello/paper_spherical-crystallization/blob/b2aed0b90d99f62d61a4859663d0321983a40e01/paper/spherical_crystallization_v3.tex#L718-L720).
 
-**Verification.** A [clean Linux build and kernel replay](https://github.com/nicholasoxford/thomson-defect-rates/actions/runs/52053487245) passed in 58 minutes at [8da9035](https://github.com/nicholasoxford/thomson-defect-rates/tree/8da903519abf687926802f7ecd14e0c6292cb88b). All 732 modules compiled. All 48 proof reports and 14 downstream reports use only Lean's three standard axioms. See the [measurements and limitations](docs/reproduction.md) and [full transcript](evidence/linux-8da9035.log).
+**Verification.** A [clean Linux build and kernel replay](https://github.com/nicholasoxford/thomson-defect-rates/actions/runs/52053487245) passed in 58 minutes at [8da9035](https://github.com/nicholasoxford/thomson-defect-rates/tree/8da903519abf687926802f7ecd14e0c6292cb88b). All 732 modules compiled. All 48 proof reports and 14 downstream reports use only Lean's three standard axioms. A second build on Apple silicon reproduced the reports. [Nanoda](evidence/nanoda-macos.log#L115-L124) accepted 83,284 exported declarations covering all six endpoints and the existence theorem. See the [measurements and limitations](docs/reproduction.md) and [Linux transcript](evidence/linux-8da9035.log).
 
 **Research status.** Independent mathematical review is invited. No priority claim is made. OpenAI's ChatGPT contributed extensively to developing the mathematics, finding proof strategies, writing Lean proofs and checking them. Codex prepared this repository and its additional audit tools.
 
@@ -30,6 +30,8 @@ See the [complete verification instructions](docs/verification.md) for prerequis
 ```sh
 python3 scripts/integrity.py     # Source files and graph only
 JOBS=2 bash scripts/verify.sh   # Full build, axiom checks, replay and statement checks
+# Optional, after the full build. Check Goel's types and run Nanoda.
+(cd lean && LEAN_NUM_THREADS=1 lake env python3 ../scripts/crosscheck.py)
 ```
 
 The [archive](archive/) contains the exact original files. [lean/](lean/) expands the ZIP without changes and adds the Lake lockfile. The original README and logs describe the state at capture, including earlier provisional language. The two workflows distinguish [source integrity](https://github.com/nicholasoxford/thomson-defect-rates/actions/workflows/check.yml) from [full Lean verification](https://github.com/nicholasoxford/thomson-defect-rates/actions/workflows/lean.yml).

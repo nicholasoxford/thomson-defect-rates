@@ -13,7 +13,7 @@ python3 scripts/integrity.py
 python3 -m unittest discover -s tests
 ```
 
-For an exact comparison, check out the recorded revision in [the results](reproduction.md). The integrity command checks the outer digests, every expanded ZIP member, the original manifest, 227 upstream digests and the proof import graph. It screens source text for placeholders and several ways to bypass ordinary proof checking. A source scan is only a warning system.
+For the recorded Linux run use `git checkout --detach 8da903519abf687926802f7ecd14e0c6292cb88b`. For all steps including the optional cross-check use `git checkout --detach 84556eb226bde25fd842e96edac2f515bf455a28`. The Lean sources, lockfile and full build and replay scripts are identical in these revisions. See [the results](reproduction.md). The integrity command checks the outer digests, every expanded ZIP member, the original manifest, 227 upstream digests and the proof import graph. It screens source text for placeholders and several ways to bypass ordinary proof checking. A source scan is only a warning system.
 
 To compare the actual upstream Git objects independently of the embedded manifest, use the following commands. The script reads the pinned commit even if the clone's working files change.
 

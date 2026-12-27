@@ -1,0 +1,124 @@
+Starting compatibility
+compatibility passed in 15.53s
+'Thomson.Audit.coulomb_minimizer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.lift_coulomb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.goel_coulomb_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.goel_coulomb_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson.Audit.goel_coulomb_hexagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Starting dependency walk
+dependency walk passed in 25.54s
+Visited 82328 declarations. Axioms: [Quot.sound, Classical.choice, propext]
+Thomson.Email.Imported.profile reached=true
+Thomson.Competitor.Cylinder.Globe.atlas reached=true
+Thomson.DyadicGeo.ShellMix.collar_input reached=true
+Thomson.Trade.from_sphere reached=false
+Thomson.Trade.cost_from_goel reached=false
+
+Starting leanexport
+leanexport passed in 66.12s
+Export size 754450309 bytes
+{'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': 'eb6cafb7290e8bd5f2937522d8d804f58f02bafc', 'version': '4.35.0'}}
+Export SHA256 18414debdaf4e5b571f624c01a490e2a23ad2bfad23a41c982fb9366891a18c8
+Starting Nanoda
+Nanoda passed in 1245.46s
+theorem Thomson.ground_nonempty (n : Nat) : Nonempty (Thomson.Ground n) := _
+
+theorem Thomson.Email.Verified.all_rates :
+  And Thomson.Email.SimultaneousRates Thomson.Email.Schedule :=
+  _
+
+theorem Thomson.Email.Verified.minimum_energy :
+  Exists
+    (fun (c : Real) =>
+    Exists
+      (fun (C : Real) =>
+      And (LT.lt (OfNat.ofNat 0) c)
+        (And (LT.lt (OfNat.ofNat 0) C)
+          (Filter.Eventually
+            (fun (n : Nat) =>
+            forall (x : Thomson.Ground n),
+            And
+              (LE.le (HMul.hMul c (Nat.cast n))
+                (HAdd.hAdd
+                  (HSub.hSub (Thomson.energy (Subtype.val x))
+                    (HPow.hPow (Nat.cast n) (OfNat.ofNat 2)))
+                  (HMul.hMul (HMul.hMul Thomson.Triangle.constant (Nat.cast n))
+                    (Real.sqrt (Nat.cast n)))))
+              (LE.le
+                (HAdd.hAdd
+                  (HSub.hSub (Thomson.energy (Subtype.val x))
+                    (HPow.hPow (Nat.cast n) (OfNat.ofNat 2)))
+                  (HMul.hMul (HMul.hMul Thomson.Triangle.constant (Nat.cast n))
+                    (Real.sqrt (Nat.cast n)))) (HMul.hMul C (Nat.cast n)))) Filter.atTop)))) :=
+  _
+
+theorem Thomson.Email.Verified.fixed_tolerance :
+  Exists
+    (fun (τ : Real) =>
+    And (LT.lt (OfNat.ofNat 0) τ)
+      (forall (ε : Real),
+      LT.lt (OfNat.ofNat 0) ε → LE.le ε τ → Exists
+        (fun (B : Real) =>
+        Filter.Eventually
+          (fun (n : Nat) =>
+          forall (x : Thomson.Ground n),
+          And
+            (LT.lt (OfNat.ofNat 1)
+              (HMul.hMul (Thomson.h n)
+                (Min.min (Nat.cast (Thomson.K n x ε))
+                  (Nat.cast (Thomson.Email.geodesicCount n x ε)))))
+            (LE.le
+              (HMul.hMul (Thomson.h n)
+                (Max.max (Nat.cast (Thomson.K n x ε))
+                  (Nat.cast (Thomson.Email.geodesicCount n x ε)))) B)) Filter.atTop))) :=
+  _
+
+theorem Thomson.Email.Verified.vanishing_tolerance (η : Nat → Real)
+  (positive : (forall (n : Nat), LT.lt (OfNat.ofNat 0) (η n)))
+  (limit : Filter.Tendsto η Filter.atTop (nhds (OfNat.ofNat 0))) (M : Real) :
+  Filter.Eventually
+    (fun (n : Nat) =>
+    forall (x : Thomson.Ground n),
+    And
+      (LT.lt M
+        (HMul.hMul (Thomson.h n)
+          (Min.min (Nat.cast (Thomson.K n x (η n)))
+            (Nat.cast (Thomson.Email.geodesicCount n x (η n))))))
+      (LT.lt M
+        (HMul.hMul (Thomson.h n)
+          (Nat.cast (Finset.card (Thomson.Email.exceptionsFor n x (η n))))))) Filter.atTop :=
+  _
+
+theorem Thomson.Email.Verified.simultaneous_test :
+  Exists
+    (fun (τ : Real) =>
+    And (LT.lt (OfNat.ofNat 0) τ)
+      (forall (ε : Real),
+      LT.lt (OfNat.ofNat 0) ε → LE.le ε τ → Exists
+        (fun (B : Real) =>
+        Filter.Eventually
+          (fun (n : Nat) =>
+          forall (x : Thomson.Ground n),
+          And
+            (LT.lt (OfNat.ofNat 1)
+              (HMul.hMul (Thomson.h n)
+                (Nat.cast (Finset.card (Thomson.Email.exceptionsFor n x ε)))))
+            (LE.le
+              (HMul.hMul (Thomson.h n)
+                (Nat.cast (Finset.card (Thomson.Email.exceptionsFor n x ε)))) B))
+          Filter.atTop))) :=
+  _
+
+theorem Thomson.Email.Verified.schedule : Thomson.Email.Schedule := _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 83284 declarations with no errors
+
+Independent checker reported success and printed all seven requested declarations.
