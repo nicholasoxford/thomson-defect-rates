@@ -1,0 +1,42 @@
+name: Full Lean verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['lean/**', 'archive/**']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      JOBS: "3"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install pinned elan
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 -o elan.tar.gz https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz' | sha256sum -c -
+          tar xzf elan.tar.gz
+          ./elan-init -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build all sources, audit, replay and check statements
+        shell: bash
+        run: |
+          set -eo pipefail
+          df -h .
+          free -h
+          /usr/bin/time -v bash scripts/verify.sh 2>&1 | tee verification.log
+          du -sh .verify lean/.lake "$HOME/.elan"
+          git diff --exit-code
+      - name: Retain the transcript for inspection
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lean-verification
+          path: verification.log
+          retention-days: 30

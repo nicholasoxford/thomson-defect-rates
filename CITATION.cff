@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Cite the exact Git revision used. This is a research formalization under review, developed with extensive assistance from OpenAI's ChatGPT."
+title: "Defect rates and the Coulomb energy remainder on the sphere"
+type: software
+authors:
+  - family-names: Oxford
+    given-names: Nicholas
+repository-code: "https://github.com/nicholasoxford/thomson-defect-rates"
+abstract: >-
+  Lean 4 sources for fixed and vanishing tolerance defect counts, an
+  exceptional-set criterion and a two-sided remainder estimate for global
+  Thomson minimizers on the unit two-sphere. Developed with extensive
+  mathematical and formalization assistance from OpenAI's ChatGPT.
+keywords:
+  - Thomson problem
+  - spherical crystallization
+  - Lean 4
+  - Coulomb energy
+references:
+  - type: article
+    authors:
+      - family-names: Goel
+        given-names: Dave
+    title: "Gruber's Hexagonal Conjecture Holds on Spheres and Fails on Disks"
+    year: 2026
+    doi: "10.5281/zenodo.25586793"
+    url: "https://github.com/david44hello/paper_spherical-crystallization/tree/v3"
+  - type: software
+    authors:
+      - name: OpenAI
+    title: "An atomic certificate for triangular-lattice universal optimality"
+    repository-code: "https://github.com/openai/math"
+    commit: "25d68c071b4859f800ddbe07a3d51f37830104d2"
