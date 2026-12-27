@@ -2,3 +2,4 @@
 /.verify/
 .DS_Store
 __pycache__/
+/paper/build/

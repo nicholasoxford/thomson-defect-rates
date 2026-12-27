@@ -6,7 +6,7 @@ How many points in a minimum-energy configuration of $N$ charges on the unit sph
 
 **Review status.** The original package includes Lean logs. A separate clean reproduction is in progress. No independent human review or claim of priority is implied. OpenAI's ChatGPT contributed extensively to developing the mathematics, finding proof strategies, writing Lean proofs and checking them. Codex prepared this repository and its additional audit tools.
 
-[Mathematical guide](docs/mathematics.md) · [Claim audit](docs/audit.md) · [Verification results](docs/reproduction.md) · [Open questions](docs/open-questions.md) · [Attribution](docs/sources.md)
+[Four-page note (PDF)](paper/defect-rates.pdf) · [Mathematical guide](docs/mathematics.md) · [Claim audit](docs/audit.md) · [Verification results](docs/reproduction.md) · [Open questions](docs/open-questions.md) · [Attribution](docs/sources.md)
 
 ## Read the statements first
 

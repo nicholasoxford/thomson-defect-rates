@@ -76,3 +76,14 @@ The untouched ZIP alone requires `lake update` to generate its missing manifest 
 [Archive integrity](../.github/workflows/check.yml) runs without Lean on pushes and pull requests. [Full Lean verification](../.github/workflows/lean.yml) runs for main-branch changes under `lean/` or `archive/` and can be started manually. The full job starts without a project object cache, reports time and memory using GNU time and retains the console transcript for 30 days. A green integrity workflow alone says nothing about the full build.
 
 A missing dependency, failed cache download, exhausted disk, killed compiler or timeout is an incomplete check. A Lean type error, unexpected axiom, missing report, mismatched declaration or replay error requires investigation. Keep the first failing module and its log. Never repair a run by skipping a module, relaxing the axiom allowlist, deleting a hypothesis or copying a prior project's objects into the build.
+
+## Typesetting the note
+
+The [four-page mathematical guide](../paper/defect-rates.pdf) links to fixed proof sources. To typeset its [source](../paper/defect-rates.tex) with a TeX Live installation including the newtx fonts, run the following from the repository root. The PDF is separate from the verification.
+
+```bash
+mkdir -p paper/build
+cd paper
+pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build defect-rates.tex
+pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build defect-rates.tex
+```

@@ -14,6 +14,12 @@ Dave Goel, *Gruber's Hexagonal Conjecture Holds on Spheres and Fails on Disks*, 
 
 The reference repository separates its [claim map](https://github.com/david44hello/paper_spherical-crystallization/blob/b2aed0b90d99f62d61a4859663d0321983a40e01/lean/CLAIM_MAP.tsv), axiom reports and verification instructions from its paper. Here the [audit](audit.md) and [typed statements](../audit/Statements.lean) serve that reading order. Goel's comparator checks and external registrations concern his own work.
 
+## Related results
+
+The second term in the spherical energy expansion has a substantial history. [Brauchart, Hardin and Saff, Conjecture 3](https://arxiv.org/pdf/1202.4037#page=11) specializes at $d=2$, $s=1$ to an expansion through order $N^{3/2}$ with an $o(N^{3/2})$ remainder. [Kitamura's formalization](https://github.com/KitaKen1/riesz-energy-spheres) covers this regime, as [Goel notes](https://github.com/david44hello/paper_spherical-crystallization/blob/b2aed0b90d99f62d61a4859663d0321983a40e01/paper/spherical_crystallization_v3.tex#L215-L218). The result under review bounds the remainder above and below by positive multiples of $N$ using the explicit triangular integral in [TriangleTheta](../lean/proof/TriangleTheta.lean). This audit has not checked a Lean identity with Kitamura's zeta-function notation or replayed his development.
+
+For background on defects, [Bausch et al.](https://arxiv.org/abs/cond-mat/0303289) report experiments on spherical crystals. [Calef et al.](https://arxiv.org/abs/1307.0409) study the numerical energy differences between stable and low-energy configurations and discuss nonhexagonal Voronoi cells. Their observations concern different tests and populations. None of these works is imported as an assumption. These references give context, without establishing priority.
+
 ## What is bundled
 
 The expanded tree includes 505 project modules and the following 227 files under [SphericalCrystallization](../lean/proof/SphericalCrystallization/). All are compared to [Goel v3](https://github.com/david44hello/paper_spherical-crystallization/tree/b2aed0b90d99f62d61a4859663d0321983a40e01) at commit `b2aed0b90d99f62d61a4859663d0321983a40e01`. The same source bytes were present at the inspected main-branch commit `f641c3496b29e4790565ac9a0e60f5cd95199e4e`.

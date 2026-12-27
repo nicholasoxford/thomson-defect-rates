@@ -1,0 +1,179 @@
+% Compile twice with pdflatex. This file is a mathematical guide, not a Lean input.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.03in,headheight=15pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{fancyhdr,xcolor,booktabs,tabularx}
+\definecolor{link}{HTML}{105372}
+\definecolor{muted}{HTML}{485660}
+\usepackage[unicode,colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,
+  pdftitle={Defect rates and the Coulomb energy remainder on the sphere},
+  pdfauthor={Nicholas Oxford},pdfsubject={A guide to a Lean formalization for review}]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\color{muted}\scshape Coulomb minimizers on the sphere}
+\rhead{\small\color{muted}Nicholas Oxford}
+\lfoot{\small\color{muted}Mathematical review note \enspace$\cdot$\enspace December 2026}
+\rfoot{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\repo}{https://github.com/nicholasoxford/thomson-defect-rates}
+\newcommand{\snapshot}{8da903519abf687926802f7ecd14e0c6292cb88b}
+\newcommand{\file}[2]{\href{\repo/blob/\snapshot/lean/proof/#1.lean}{#2}}
+\newcommand{\goel}{https://github.com/david44hello/paper_spherical-crystallization/blob/b2aed0b90d99f62d61a4859663d0321983a40e01}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\tri}{C_{\triangle}}
+\newcommand{\KG}{K_{\mathrm G}}
+\newcommand{\Kc}{K_{\mathrm c}}
+\newcommand{\Ka}{K_{\mathrm a}}
+\newtheorem{theorem}{Theorem}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.4pt plus 1pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\begin{document}
+{\color{link}\small\scshape A guide to the Lean formalization \hfill For independent review}\par
+\vspace{5pt}
+{\LARGE\bfseries Defect rates and the Coulomb energy\\[2pt] remainder on the sphere\par}
+\vspace{4pt}
+{\large Nicholas Oxford}\par
+{\small Developed with extensive mathematical and formalization assistance from OpenAI's ChatGPT.}
+\vspace{3pt}
+
+\textbf{Abstract.}
+For minimum Coulomb energy on the unit sphere, the number of failed hexagonal neighborhoods depends on the required accuracy. At a sufficiently small fixed relative error the count has order $\sqrt N$. If the error must vanish uniformly, no constant multiple of $\sqrt N$ exceptions suffices. The distinction addresses the Coulomb case of Goel's Open Question~7.1~\cite{goel}. We state the precise tests and explain how the geometric and analytic estimates in the accompanying Lean development yield these results and a positive linear energy remainder.
+
+\section*{1.\quad What counts as a defect?}
+For $N\ge1$ let $x=(x_1,\ldots,x_N)$ consist of distinct points on $S^2\subset\R^3$. Use chord distance
+$d_{\mathrm c}(p,q)=\|p-q\|$ and arc distance $d_{\mathrm a}(p,q)=2\arcsin(\|p-q\|/2)$. Set
+\[
+ U(x)=\sum_{i\ne j}\frac{1}{\|x_i-x_j\|},\quad
+ U_N=\min_x U(x),\quad h=N^{-1/2},\quad
+ \sigma=\sqrt{\frac{8\pi}{\sqrt3}}\,h .
+\]
+Both orders of a pair count. The area per site of the triangular lattice at spacing $\sigma$ is $4\pi/N$. We consider all global minimizers. Their existence at every size is proved in \file{Existence}{Existence}.
+
+Fix a site $p$ and tolerance $\eta>0$. Require exactly six other points in the closed ball of radius $1.1\sigma$. An enumeration $y_0,\ldots,y_5$ of those points must satisfy, for every $k$ modulo six,
+\[
+ d(p,y_k),\,d(y_k,y_{k+1})\ \in\ [(1-\eta)\sigma,(1+\eta)\sigma].
+\]
+Let $\Kc(x,\eta)$ and $\Ka(x,\eta)$ count failures separately in the two metrics, requiring cyclic angular order in a tangent frame. For $\KG(x,\eta)$ use Goel's test. One enumeration must meet the ball and length conditions for both chord and intrinsic path distance. The enumeration itself specifies adjacency, with no extra tangent-order requirement. The three counts are kept separate.
+
+\begin{theorem}[Tolerance dichotomy]
+For each count $K$ there is $\tau>0$ such that, for each fixed $0<\eta\le\tau$, there are $B_\eta,N_\eta$ with
+\[
+ \sqrt N<K(x,\eta)\le B_\eta\sqrt N
+ \qquad(N\ge N_\eta,\ U(x)=U_N).
+\]
+For every positive sequence $\eta_N\to0$ and every real $M$, eventually $K(x,\eta_N)>M\sqrt N$ for every minimizer.
+\end{theorem}
+The order of the quantifiers matters. The second assertion allows an arbitrarily slowly decreasing or oscillating tolerance. There is no uniform upper constant as the tolerance decreases to zero.
+
+\newpage
+\section*{2.\quad Exceptional sets and the energy expansion}
+Goel's equation (1.2) calls for the relative errors to vanish uniformly over retained sites and neighbor labels. Fix a sequence of minimizers $x^{(N)}$. A \emph{witness} consists of real tolerances $\varepsilon_N\to0$ and subsets $E_N$ of the labels with $|E_N|/N\to0$, such that every site outside $E_N$ satisfies the shared test at $\varepsilon_N$ (using the same closed inequalities even for real tolerances). A real sequence $b_N$ is an \emph{allowance} for a witness if $|E_N|\le b_N$ eventually. The sets may contain more than the failures.
+
+\begin{theorem}[Exact allowance criterion]
+For every sequence of minimizers and every real sequence $b_N$, a witness with allowance $b_N$ exists if and only if
+\[
+ \frac{b_N}{\sqrt N}\longrightarrow+\infty .
+\]
+\end{theorem}
+
+\begin{proof}
+For necessity, enlarge the tolerances to $|\varepsilon_N|+1/(N+1)$. The resulting failure set is contained in $E_N$. Theorem~1 yields the required divergence. This handles the absence of a positivity hypothesis in Goel's definition.
+
+Conversely choose fixed tolerances $t_j\downarrow0$ in the range of Theorem~1. For each $j\ge1$ take $N_j$ sufficiently large that for all $N\ge N_j$ and all minimizers,
+\[
+ \KG(x,t_j)\le B_{t_j}\sqrt N\le b_N,\qquad
+ B_{t_j}/\sqrt N < 1/j.
+\]
+Choose the $N_j$ strictly increasing. Use $t_j$ on $[N_j,N_{j+1})$ and exempt precisely the failures. Exempt all sites for the finitely many earlier sizes. This gives a witness. The corresponding diagonal argument for the two cyclic counts yields one nonincreasing positive schedule, independent of the minimizer, with both exceptional fractions uniformly tending to zero.
+\end{proof}
+
+Thus even a very large fixed multiple of $\sqrt N$ fails for uniform vanishing error. An allowance of $\sqrt N\log(N+1)$ works for \emph{some} shrinking schedule. The upper bound need not apply to a prescribed schedule. This reconciles the two answers to the question about square-root growth.
+
+\subsection*{The triangular coefficient}
+For $Q(a,b)=a^2+ab+b^2$ put
+\[
+ \theta(t)=\sum_{(a,b)\in\Z^2\setminus\{(0,0)\}}
+ \exp\!\left(-\frac{2\pi t}{\sqrt3}Q(a,b)\right),\qquad
+ \tri=\frac{2-\int_1^\infty \theta(t)t^{-1/2}\,dt}{\sqrt\pi}.
+\]
+The factor $2/\sqrt3$ normalizes the covolume to one. The origin is omitted. The summability, integrability and bounds $1<\tri<2/\sqrt\pi$ are in \file{TriangleTheta}{TriangleTheta}.
+
+\begin{theorem}[Ordered energy]
+There exist positive constants $c,C$ such that for all sufficiently large $N$,
+\[
+ cN\le R_N:=U_N-N^2+\tri N^{3/2}\le CN .
+\]
+\end{theorem}
+For unordered pairs divide the entire expansion by two. The theorem leaves convergence of $R_N/N$ open.
+
+\newpage
+\section*{3.\quad From local error to the three conclusions}
+Here is the deduction from the main estimates. The next page identifies their formal proofs. We suppress the dependence on $x$ in the counts.
+
+A site $i$ passes the radial test at $t\ge0$ when all other sites have chord distance at least $(1-t)\sigma$ and at least six have distance at most $(1+t)\sigma$. Define $e_i$ as the infimum of the union of the passing tolerances and $[10^{-5},\infty)$. This radial test admits ties. Write
+\[
+ S_t=\sum_i\min(e_i,t)^2,\qquad D_t=\#\{i:e_i>t\},\qquad \delta=1/200000.
+\]
+For $0<t\le\delta$, $D_t$ counts radial failures exactly, and $t^2D_t\le S_t\le S_\delta$. The definition and closedness are in \file{Cumulative}{Cumulative} and \file{StrainHex}{StrainHex}.
+
+\textbf{Three estimates.} The energy comparison and competitor construction give constants $D>0$ and $G>0$ such that, for all sufficiently large $N$ and every minimizer,
+\begin{align}
+ S_\delta &\le D(1+hR_N),\label{pen}\\
+ R_N &\le GN.\label{upper}
+\end{align}
+For each fixed $M\ge1$ there are $\kappa,\tau>0$ such that eventually, uniformly in all minimizers and all $0<t\le\tau$, the geometric estimate gives
+\begin{equation}
+ D_t\le M/h\quad\Longrightarrow\quad \kappa\le ht^2 S_t .
+ \label{obstruction}
+\end{equation}
+
+\textbf{Energy.} Use \eqref{obstruction} for $M=1$ and a fixed $0<t\le\min(\delta,\tau)$. If $D_t>1/h$ then $hS_\delta>t^2$. Otherwise $hS_\delta\ge\kappa/t^2$. Hence $a=\min(t^2,\kappa/t^2)>0$ satisfies
+\[
+ a\le hS_\delta\le D(h+R_N/N).
+\]
+For large $N$, $Dh\le a/2$, so $R_N\ge aN/(2D)$. This establishes the lower bound independently of \eqref{upper}. Together with \eqref{upper} it proves Theorem~3 and gives $hS_\delta\le D(1+G)=:B$.
+
+\textbf{Lower counts.} Fix $M\ge1$. Choose $0<t\le\min(\delta,\tau)$ so small that $Bt^2<\kappa$. Then \eqref{obstruction} forces $D_t>M/h$. A shared or chordal pass at a smaller positive tolerance implies a radial pass at $t$. For arc distance a tolerance $\eta$ with $\eta+8\sigma^2\le t$ also suffices by \file{EmailMetrics}{the radial comparison}. Eventually this includes every $0<\eta\le t/2$. Taking $M=1$ gives the fixed lower bound. Allowing arbitrary $M$ gives divergence for every shrinking sequence.
+
+\textbf{Upper counts.} At sufficiently small fixed $\eta>0$, \file{StrainHex}{the geometric comparison} eventually gives
+\[
+ \Kc(\eta)\le7D_{\eta/256}\le\frac{7\cdot256^2 B}{h\eta^2}.
+\]
+For sufficiently large $N$ and small fixed tolerance, a cyclic chord witness transfers to the arc test and to a common witness with a relative tolerance loss of $8\sigma^2$. For fixed $\eta$, start at $\eta/2$ and take $N$ large. This proves Theorem~1. The derivation makes no claim about sharp rates in $\eta$.
+
+\newpage
+\section*{4.\quad Where to check the proof}
+The links below point to a fixed source revision~\cite{oxford}. The deductions on page~3 leave the main analytic and geometric work to the Lean development. This note is a guide to that work.
+
+\textbf{Energy penalty (1).} The \file{AtomicImportedProof}{interpolation profile} combines a Gaussian Fourier pair, lattice contact, a quantitative margin and an envelope. It uses Goel's adaptation of the OpenAI triangular certificate~\cite{openai}. The proof \file{AtomicImportedProof}{subtracts the origin} to match $\theta$. The \file{AbelSolution}{inverse transform} and \file{AtomicLower}{spherical comparison} give the penalty. The lower estimate for arbitrary configurations alone is insufficient for the sign of the linear remainder.
+
+\textbf{Competitors (2).} The \file{AtlasGlobeFinish}{global construction} produces a feasible configuration at every sufficiently large integer size. It uses cylindrical area coordinates and centered triangular-lattice parallelograms. \file{AtlasGlobeArea}{Cell masses}, \file{AtlasCuts}{weighted cut estimates} and \file{AtlasGlobeMatch}{local matching} are useful checkpoints. Minimality transfers the estimate to every ground state.
+
+\textbf{Obstruction (3).} The \file{GeoGreenHalf}{planar pair bound} controls squared distance distortion using the signed area and speeds. The sign excludes folding. The \file{GeoAssemble}{field construction} gives a field at each scale before choosing any qualifying circle. The \file{GoelCollar}{period constraint} involves a multiple of $\pi/3$ and the spherical curvature term. The integer may vary with the circle. The \file{StrainBridge}{shell argument} converts this into the product estimate (3).
+
+\textbf{Statement audit.} In \file{ThomsonConclusion}{ThomsonConclusion}, the closed declaration \texttt{Thomson.Email.Verified.all\_rates} applies the reduction to the constructed charts and collar input. The Gaussian profile has already been supplied. \file{GoelLink}{GoelLink} identifies ordered energy at exponent one. \file{GoelWitness}{The witness equivalence} holds by definitional equality with Goel's predicate. The \href{\repo/blob/\snapshot/audit/Statements.lean}{downstream checks} display Theorem~2 without the bundled predicate. See the \href{\repo/blob/main/docs/verification.md}{reproduction instructions} and \href{\repo/blob/main/docs/reproduction.md}{run record}.
+
+\textbf{Earlier work.} In the Coulomb case, the two-term expansion conjectured by Brauchart, Hardin and Saff~\cite{bhs} has an $o(N^{3/2})$ error. Kitamura~\cite{kit} gives a Lean proof in this regime. Theorem~3 concerns the sign and size of the remainder after these two terms. Neither its order bound nor the defect counts imply a limiting third coefficient.
+
+\textbf{Scope and disclosure.} These claims concern metric tests for Coulomb minimizers. A vertex of degree six can fail a metric test. The count of vertices of other degrees under arbitrary triangulation of hull faces, logarithmic minimizers and exact small configurations remain separate questions. Nicholas Oxford directed the research. OpenAI's ChatGPT developed substantial parts of the arguments and Lean proofs. Codex prepared the technical review and this exposition. Independent mathematical review is invited.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}
+\bibitem{goel} D. Goel, \href{https://doi.org/10.5281/zenodo.25586793}{\emph{Gruber's Hexagonal Conjecture Holds on Spheres and Fails on Disks}}, v3 (2026), Eq.~(1.2) and Open Question~7.1. \href{\goel/lean/SphericalCrystallization/Defs.lean}{Lean definitions}.
+\bibitem{openai} OpenAI, \emph{An atomic certificate for triangular-lattice universal optimality} (2026). \href{https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/Analysis/Triangular}{Source} and \href{\repo/blob/\snapshot/lean/Upstream-NOTICE}{adaptation notice}.
+\bibitem{oxford} N. Oxford, \emph{Defect rates and the Coulomb energy remainder on the sphere}, \href{\repo/tree/\snapshot}{Lean source revision \texttt{8da9035}} (2026). \url{https://github.com/nicholasoxford/thomson-defect-rates}.
+\bibitem{bhs} J. S. Brauchart, D. P. Hardin and E. B. Saff, \href{https://arxiv.org/abs/1202.4037}{\emph{The next-order term for optimal Riesz and logarithmic energy asymptotics on the sphere}} (2012), Conjecture 3.
+\bibitem{kit} K. Kitamura, \href{https://github.com/KitaKen1/riesz-energy-spheres}{\emph{Next-order Riesz and logarithmic energy on spheres of dimensions 2, 8 and 24}} (2026).
+\end{thebibliography}
+\endgroup
+\end{document}
