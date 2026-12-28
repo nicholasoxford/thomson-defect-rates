@@ -1,0 +1,120 @@
+version: "v0.4"
+project:
+  name: "Defect rates and the Coulomb energy remainder on the sphere"
+  description: >-
+    For global minimizers of the ordered Coulomb energy of N distinct points
+    on the unit sphere, the count of failed hexagonal neighborhoods has order
+    sqrt(N) at sufficiently small fixed relative tolerance. For every positive
+    tolerance sequence tending to zero, the count divided by sqrt(N) tends
+    uniformly to infinity. These statements hold for separate cyclic chord
+    and arc tests and for Goel's shared-neighbor test. For every sequence of
+    minimizers, a Goel witness with eventual exceptional-set allowance b(N)
+    exists exactly when b(N)/sqrt(N) tends to infinity. The minimum ordered
+    energy minus N squared plus the triangular coefficient times N to the
+    three-halves power is bounded above and below by positive multiples of N.
+  authors: ["Nicholas Oxford"]
+  responsible_maintainers: ["Nicholas Oxford"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.MG", "math.CA"]
+  msc2020: ["31C20", "52C35"]
+sources:
+  - title: "Defect rates and the Coulomb energy remainder on the sphere"
+    authors: ["Nicholas Oxford"]
+    id: "https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0"
+    type: "original-proof"
+    relationship: "other"
+    note: "The accompanying note explains the main deductions. The Lean development supplies the analytic and geometric estimates. No claim of priority."
+  - title: "Gruber's Hexagonal Conjecture Holds on Spheres and Fails on Disks"
+    authors: ["Dave Goel"]
+    id: "https://doi.org/10.5281/zenodo.25586793"
+    type: "preprint"
+    location: "Version 3, equation (1.2) and Open Question 7.1"
+    relationship: "background"
+    note: "Question, spacing and shared-neighbor definition. This submission treats the Coulomb case."
+  - title: "An atomic certificate for triangular-lattice universal optimality"
+    authors: ["OpenAI"]
+    id: "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/Analysis/Triangular"
+    type: "formalization"
+    relationship: "other"
+    note: "Used through Goel's Apache-licensed adaptation of the triangular certificate."
+  - title: "The next-order term for optimal Riesz and logarithmic energy asymptotics on the sphere"
+    authors: ["J. S. Brauchart", "D. P. Hardin", "E. B. Saff"]
+    id: "https://arxiv.org/abs/1202.4037"
+    type: "article"
+    relationship: "background"
+    location: "Conjecture 3"
+related_formalizations:
+  - id: "https://github.com/david44hello/paper_spherical-crystallization/tree/b2aed0b90d99f62d61a4859663d0321983a40e01/lean"
+    relationship: "builds-on"
+    note: "227 preserved Lean files, including the sphere definitions and 225 triangular certificate modules."
+  - id: "https://github.com/nicholasoxford/thomson-defect-rates/tree/62e71f133a844bba9600972b2fc8668a68d15626"
+    relationship: "adapts"
+    note: "The same proof development before the module port. The submitted snapshot contains all 732 proof files."
+  - id: "https://github.com/KitaKen1/riesz-energy-spheres"
+    relationship: "other"
+    note: "Kitamura's next-order asymptotics provide context for the separate order-N estimate."
+status:
+  scope: >-
+    Existence at every size, uniform large-N upper and lower bounds at fixed
+    small tolerance, divergence for every shrinking positive tolerance,
+    an exact witness criterion and an ordered-energy bound. No logarithmic
+    case, arbitrary triangulation degree claim or limiting linear coefficient.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI ChatGPT"]
+      framework: "ChatGPT"
+      tool_setup: "Extensive mathematical development, proof strategy, Lean implementation and iterative checking under human direction."
+      prompting_notes: "Investigate Goel's question, distinguish error regimes, and formalize and check the arguments."
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Codex"
+      tool_setup: "Statement audit, source comparison, clean builds, kernel checks, manuscript preparation, module conversion and Comparator packaging."
+  spend_usd: "not tracked"
+  notes: "Nicholas Oxford directed the project. AI systems made substantive mathematical and formal contributions. Exact model versions and original generation costs were not recorded here."
+fidelity:
+  divergences: >-
+    The shared test follows Goel v3. The other two tests additionally specify tangent
+    order and need not have identical counts. Energy is ordered. The number of
+    exceptional sites depends on whether the relative tolerance is fixed or tends
+    to zero. The allowance theorem quantifies over the same sets as the witness.
+review:
+  status: "agent-reviewed"
+  reviewers: ["OpenAI Codex"]
+  notes: >-
+    The original release was checked against Goel's types, built on Linux and macOS
+    and subjected to kernel replay and a Nanoda check of seven roots. These runs
+    precede this module conversion. The branch workflow tests this snapshot.
+    No independent human peer review or endorsement is claimed.
+alignment:
+  namespace: "Thomson.Audit"
+  statements:
+    - source: "Section 1, existence"
+      lean: "Thomson.Audit.minimizers_exist"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, cyclic tests"
+      lean: "Thomson.Audit.fixed"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, shared test"
+      lean: "Thomson.Audit.fixed_shared"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, vanishing tolerance"
+      lean: "Thomson.Audit.shrinking"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 2"
+      lean: "Thomson.Audit.shared_budget"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 3"
+      lean: "Thomson.Audit.ordered_energy"
+      module: "Solution"
+      status: "proved"
+acknowledgements: "Dave Goel for the problem, definitions and certificate adaptation. OpenAI for the original certificate, ChatGPT and Codex. The Lean and Mathlib communities for the proof infrastructure."

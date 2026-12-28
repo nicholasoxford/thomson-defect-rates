@@ -1,0 +1,36 @@
+# Defect rates and the Coulomb energy remainder on the sphere
+
+**Nicholas Oxford** · Palomar submission branch · Lean 4.35.0
+
+[Paper](https://github.com/nicholasoxford/thomson-defect-rates/releases/download/v1.0.0/defect-rates.pdf) · [Original release](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0) · [Challenge](Challenge.lean) · [Solution](Solution.lean) · [Metadata](formalization.yaml)
+
+This branch contains the complete development. It addresses the Coulomb case of Dave Goel's Open Question 7.1. First read the definitions in `Challenge.lean`. Its six deliberate `sorry` lines mark the statements submitted for comparison. All definitions there have explicit values. `Solution.lean` proves the statements through `ThomsonConclusion`. Neither it nor any proof module imports the Challenge. The two files must be compiled separately.
+
+## The six statements in `Thomson.Audit`
+
+* `minimizers_exist` proves existence at every size. A competitor is an injective family of unit vectors in three-space. In the double sum every off-diagonal pair appears in both orders. The diagonal adds zero.
+* `fixed` counts failures of the cyclic chord and arc tests separately. At each sufficiently small fixed positive tolerance both counts exceed √N and are at most a tolerance-dependent multiple of √N, eventually for every global minimizer.
+* `fixed_shared` gives these bounds when a single ordered set of neighbors must work in both metrics, using Goel's path metric and no separate angular-order assumption.
+* `shrinking` makes all three ratios to √N diverge for every positive tolerance sequence tending to zero, uniformly over the minimizers.
+* `shared_budget` characterizes the possible eventual upper bounds on the exceptional sets in Goel's definition. For each sequence of minimizers a witness exists precisely for allowances b(N) with b(N)/√N tending to infinity. The same sets occur in the size bound and the common-neighbor predicate.
+* `ordered_energy` gives a positive remainder of order N after subtracting N² and adding the triangular coefficient times N to the power 3/2. The coefficient is fixed by the origin-deleted theta sum and integral in the Challenge.
+
+The proofs leave the logarithmic case, the degree of vertices in arbitrary hull triangulations and convergence of the normalized energy remainder open. A fixed relative tolerance and a sequence tending to zero have different quantifiers.
+
+## Reproduce
+
+Use the pinned toolchain and manifest. With elan, Git, Python 3 and curl, run these commands from the root. Comparator additionally needs Linux with bubblewrap and user namespaces. The complete [mechanical workflow](.github/workflows/palomar.yml) applies the pinned Palomar checks, including the external kernels.
+
+```sh
+curl -fL https://raw.githubusercontent.com/nicholasoxford/thomson-defect-rates/62e71f133a844bba9600972b2fc8668a68d15626/archive/Thomson-Combined.zip -o /tmp/Thomson-Combined.zip
+python3 scripts/check_port.py /tmp/Thomson-Combined.zip
+lake exe cache get
+lake build Challenge Solution
+lake comparator --config comparator.json
+```
+
+The port check verifies the archive digest and compares every proof file byte by byte after adding only the module header, public imports and the exposed public section to 498 legacy files. The remaining 234 files already use modules. The [verification record](https://github.com/nicholasoxford/thomson-defect-rates/blob/v1.0.0/docs/reproduction.md) describes the original tree. Results for this branch must be checked separately at its exact commit.
+
+Nicholas Oxford directed the research. OpenAI's ChatGPT contributed extensively to developing the mathematics, devising arguments and writing and testing Lean proofs. OpenAI Codex prepared the additional checks, technical exposition and module conversion. This is an AI-assisted research contribution awaiting independent mathematical review. No endorsement by any cited author is implied.
+
+The [Apache 2.0 license](LICENSE) applies to this branch. See [NOTICE](NOTICE) and the [original notice](Upstream-NOTICE) for Goel's sources and his adaptation of OpenAI's triangular certificate. The [release](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0) preserves the originals and credits, the companion paper under CC BY 4.0, and the original verification transcripts.

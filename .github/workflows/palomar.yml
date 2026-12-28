@@ -1,0 +1,30 @@
+name: Palomar mechanical verification
+on:
+  push:
+    branches: [codex/palomar]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    name: Compare proof bodies with the release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Compare all 732 modules with the checksum-pinned ZIP
+        run: |
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/nicholasoxford/thomson-defect-rates/62e71f133a844bba9600972b2fc8668a68d15626/archive/Thomson-Combined.zip -o "$RUNNER_TEMP/source.zip"
+          python3 scripts/check_port.py "$RUNNER_TEMP/source.zip"
+  palomar:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: preflight001
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

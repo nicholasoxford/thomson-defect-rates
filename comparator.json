@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Thomson.Audit.minimizers_exist",
+    "Thomson.Audit.ordered_energy",
+    "Thomson.Audit.fixed",
+    "Thomson.Audit.fixed_shared",
+    "Thomson.Audit.shrinking",
+    "Thomson.Audit.shared_budget"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

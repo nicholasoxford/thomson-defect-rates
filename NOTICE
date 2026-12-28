@@ -1,0 +1,12 @@
+Defect rates and the Coulomb energy remainder on the sphere
+Nicholas Oxford, 2026
+
+The mathematical arguments and proofs were developed with extensive
+assistance from OpenAI's ChatGPT. Codex prepared the module port, the
+independent statement file and the comparison and verification tooling.
+
+Files under Proof/SphericalCrystallization are unchanged from Dave Goel's
+v3 distribution, including his adaptation of the OpenAI triangular-lattice
+certificate. Challenge.lean extracts four of his definitions for direct
+comparison. See Upstream-LICENSE and Upstream-NOTICE for original attribution
+and scope. The cited paper and source archive are separate distributions.
