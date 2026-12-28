@@ -531,3 +531,9 @@ name = "Challenge"
 
 [[lean_lib]]
 name = "Solution"
+
+[[lean_lib]]
+name = "Verified"
+
+[[lean_lib]]
+name = "RegistryDefinitions"

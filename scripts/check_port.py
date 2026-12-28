@@ -56,22 +56,42 @@ def check_statements(path):
     original = path.read_bytes()
     if hashlib.sha256(original).hexdigest() != '00b5989199633b7544f2bdf527386f955aa9a2e6d805d7ef17a773aba1976e8c':
         raise ValueError("Unexpected statement client checksum")
+    verified = (ROOT / 'Verified.lean').read_text()
     solution = (ROOT / 'Solution.lean').read_text()
     challenge = (ROOT / 'Challenge.lean').read_text()
+    registry = (ROOT / 'RegistryDefinitions.lean').read_text()
     claims = json.loads((ROOT / 'comparator.json').read_text())['theorem_names']
-    bodies = re.findall(r'^theorem .*?(?=\n\n)', solution, re.M | re.S)
-    names = ['Thomson.Audit.' + theorem.split()[1] for theorem in bodies]
-    if len(set(names)) != 6 or names != claims:
+
+    def declarations(text):
+        return re.findall(r'^theorem .*?(?=\n\n)', text, re.M | re.S)
+
+    bodies = declarations(verified)
+    names = [body.split()[1] for body in bodies]
+    if len(set(names)) != 6 or ['DefectRates.Thomson.Audit.' + n for n in names] != claims:
         raise ValueError("Expected the six advertised theorems")
     if any(body.encode() not in original for body in bodies):
-        raise ValueError("Solution differs from the released declarations")
-    expected = [body.split(' :=', 1)[0] + ' := by\n  sorry' for body in bodies]
-    if re.findall(r'^theorem .*?(?=\n\n)', challenge, re.M | re.S) != expected:
-        raise ValueError("Challenge statements differ from the Solution")
-    if re.search(r'\b(axiom|admit|sorry|sorryAx|native_decide|Challenge)\b',
-                 re.sub(r'/-!.*?-/', '', solution, flags=re.S)):
-        raise ValueError("Unexpected dependency or escape in Solution")
-    print("Six released proofs, independent specifications and Comparator names match.")
+        raise ValueError("Verified differs from the released declarations")
+    sigs = [body.split(' :=', 1)[0] for body in bodies]
+    if declarations(challenge) != [s + ' := by\n  sorry' for s in sigs]:
+        raise ValueError("Challenge statements differ from the release")
+    arguments = {'shrinking': ' η pos lim M', 'shared_budget': ' x b'}
+    expected = [s + ' :=\n  _root_.Thomson.Audit.' + n + arguments.get(n, '')
+                for n, s in zip(names, sigs)]
+    if declarations(solution) != expected:
+        raise ValueError("Solution must apply each released theorem directly")
+
+    def definitions(text):
+        start = text.index('@[expose] public section')
+        end = text.index('\nend Thomson\n', start) + len('\nend Thomson\n')
+        return text[start:end]
+
+    if definitions(challenge) != definitions(registry):
+        raise ValueError("Different definitions in Challenge and RegistryDefinitions")
+    for source in [verified, registry, solution]:
+        if re.search(r'\b(axiom|admit|sorry|sorryAx|native_decide|Challenge)\b',
+                     re.sub(r'/-!.*?-/', '', source, flags=re.S)):
+            raise ValueError("Unexpected dependency or escape in the solution")
+    print("Six released proofs, direct applications, specifications and names match.")
 
 
 if __name__ == '__main__':

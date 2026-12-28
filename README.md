@@ -2,11 +2,13 @@
 
 **Nicholas Oxford** · Palomar submission branch · Lean 4.35.0
 
-[Paper](https://github.com/nicholasoxford/thomson-defect-rates/releases/download/v1.0.0/defect-rates.pdf) · [Original release](https://doi.org/10.5281/zenodo.25703556) · [Challenge](Challenge.lean) · [Solution](Solution.lean) · [Metadata](formalization.yaml)
+[Paper](https://github.com/nicholasoxford/thomson-defect-rates/releases/download/v1.0.0/defect-rates.pdf) · [Original release](https://doi.org/10.5281/zenodo.25703556) · [Challenge](Challenge.lean) · [Solution](Solution.lean) · [Original statements and proofs](Verified.lean) · [Metadata](formalization.yaml)
 
-This branch contains the complete development. It addresses the Coulomb case of Dave Goel's Open Question 7.1. First read the definitions in `Challenge.lean`. Its six deliberate `sorry` lines mark the statements submitted for comparison. All definitions there have explicit values. `Solution.lean` proves the statements through `ThomsonConclusion`. Neither it nor any proof module imports the Challenge. The two files must be compiled separately.
+This branch contains the complete development. It addresses the Coulomb case of Dave Goel's Open Question 7.1. First read the definitions in `Challenge.lean`. Its six deliberate `sorry` lines mark the statements submitted for comparison. All definitions there have explicit values. `Solution.lean` applies the six theorems in [Verified.lean](Verified.lean) directly. They have the original names in `Thomson.Audit` and import `ThomsonConclusion`. Neither the Solution nor any proof module imports the Challenge. Compile the Challenge and Solution separately.
 
-## The six statements in `Thomson.Audit`
+The [registry definitions](RegistryDefinitions.lean) reproduce the mathematical definitions from the Challenge in a separate compilation unit. They live in `DefectRates` so they can coexist with the original definitions. Lean can give auxiliary proofs for numerals different names when compiling many files instead of one. Comparator checks those names as well. The matching definition blocks give Comparator the same single-file presentation on each side. Lean accepts each released proof at the new type by definitional equality. No equivalence theorem or additional hypothesis intervenes.
+
+## The six statements in `DefectRates.Thomson.Audit`
 
 * `minimizers_exist` proves existence at every size. A competitor is an injective family of unit vectors in three-space. In the double sum every off-diagonal pair appears in both orders. The diagonal adds zero.
 * `fixed` counts failures of the cyclic chord and arc tests separately. At each sufficiently small fixed positive tolerance both counts exceed √N and are at most a tolerance-dependent multiple of √N, eventually for every global minimizer.
@@ -32,7 +34,7 @@ lake comparator --config comparator.json
 
 The port check verifies the archive digest and compares every proof file byte by byte after converting the module headers, public imports and exposed public sections of 498 legacy files. Two files need explicit imports that used to be available transitively. `GeoGreenDisk` imports the chain rule, power rules and mean value theorem. `CellTileBase` imports `PolarCoord` for Mathlib’s translation-invariant volume instance on the real plane. The `ThomsonPort` library uses Lean’s `backward.privateInPublic` migration option so exposed definitions can still use their existing private helpers. Warnings remain enabled. The Challenge uses neither this option nor any project imports. The remaining 234 files already use modules.
 
-The same script compares all six Solution declarations with their counterparts in the original downstream checks. It also checks the Challenge signatures and the list of theorems in `comparator.json`. This is a source comparison. The [verification record](https://github.com/nicholasoxford/thomson-defect-rates/blob/v1.0.0/docs/reproduction.md) describes the original tree. Results for this branch must be checked separately at its exact commit.
+The same script checks that all six declarations in `Verified.lean` occur verbatim in the release, each proof in `Solution.lean` applies its counterpart directly, the two definition blocks agree and the Challenge signatures and Comparator names match. This is a source comparison. The [verification record](https://github.com/nicholasoxford/thomson-defect-rates/blob/v1.0.0/docs/reproduction.md) describes the original tree. Results for this branch must be checked separately at its exact commit.
 
 Nicholas Oxford directed the research. OpenAI's ChatGPT contributed extensively to developing the mathematics, devising arguments and writing and testing Lean proofs. OpenAI Codex prepared the additional checks, technical exposition and module conversion. This is an AI-assisted research contribution awaiting independent mathematical review. No endorsement by any cited author is implied.
 

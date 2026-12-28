@@ -21,6 +21,8 @@ noncomputable section
 open Filter Topology Real MeasureTheory
 open scoped ENNReal
 
+namespace DefectRates
+
 namespace SphericalCrystallization
 
 /- The intrinsic metric from Goel v3. All four declarations retain his definitions. -/
@@ -186,3 +188,4 @@ theorem shared_budget (x : ∀ n, Ground n) (b : ℕ → ℝ) :
   sorry
 
 end Thomson.Audit
+end DefectRates
