@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse
 import hashlib
+import json
 import re
 import zipfile
 
@@ -19,8 +20,11 @@ def convert(data, filename):
     extra = b''
     if filename == 'GeoGreenDisk.lean':
         # Previously available only through transitive private imports.
-        extra = (b'public import Mathlib.Analysis.Calculus.Deriv.Pow\n'
+        extra = (b'public import Mathlib.Analysis.Calculus.Deriv.Comp\n'
+                 b'public import Mathlib.Analysis.Calculus.Deriv.Pow\n'
                  b'public import Mathlib.Analysis.Calculus.MeanValue\n')
+    elif filename == 'CellTileBase.lean':
+        extra = b'public import Mathlib.Analysis.SpecialFunctions.PolarCoord\n'
     return (b'module\n\n' + extra + re.sub(rb'^import ', b'public import ', start, flags=re.M)
             + b'\n\n@[expose] public section' + data[len(start):])
 
@@ -47,7 +51,33 @@ def check(archive):
           f'{len(files)-changed} byte-identical, no other changes.')
 
 
+def check_statements(path):
+    """All six proved declarations must be verbatim in the archived client."""
+    original = path.read_bytes()
+    if hashlib.sha256(original).hexdigest() != '00b5989199633b7544f2bdf527386f955aa9a2e6d805d7ef17a773aba1976e8c':
+        raise ValueError("Unexpected statement client checksum")
+    solution = (ROOT / 'Solution.lean').read_text()
+    challenge = (ROOT / 'Challenge.lean').read_text()
+    claims = json.loads((ROOT / 'comparator.json').read_text())['theorem_names']
+    bodies = re.findall(r'^theorem .*?(?=\n\n)', solution, re.M | re.S)
+    names = ['Thomson.Audit.' + theorem.split()[1] for theorem in bodies]
+    if len(set(names)) != 6 or names != claims:
+        raise ValueError("Expected the six advertised theorems")
+    if any(body.encode() not in original for body in bodies):
+        raise ValueError("Solution differs from the released declarations")
+    expected = [body.split(' :=', 1)[0] + ' := by\n  sorry' for body in bodies]
+    if re.findall(r'^theorem .*?(?=\n\n)', challenge, re.M | re.S) != expected:
+        raise ValueError("Challenge statements differ from the Solution")
+    if re.search(r'\b(axiom|admit|sorry|sorryAx|native_decide|Challenge)\b',
+                 re.sub(r'/-!.*?-/', '', solution, flags=re.S)):
+        raise ValueError("Unexpected dependency or escape in Solution")
+    print("Six released proofs, independent specifications and Comparator names match.")
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive', type=Path)
-    check(parser.parse_args().archive)
+    parser.add_argument('statements', type=Path)
+    args = parser.parse_args()
+    check(args.archive)
+    check_statements(args.statements)

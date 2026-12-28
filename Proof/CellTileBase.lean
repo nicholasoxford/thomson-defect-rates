@@ -1,5 +1,6 @@
 module
 
+public import Mathlib.Analysis.SpecialFunctions.PolarCoord
 public import CellMassMap
 public import CellLaw
 public import Mathlib.MeasureTheory.Group.Integral

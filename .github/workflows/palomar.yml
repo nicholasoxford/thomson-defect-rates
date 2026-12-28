@@ -17,7 +17,8 @@ jobs:
       - name: Compare all 732 modules with the checksum-pinned ZIP
         run: |
           curl -fsSL --retry 3 https://raw.githubusercontent.com/nicholasoxford/thomson-defect-rates/62e71f133a844bba9600972b2fc8668a68d15626/archive/Thomson-Combined.zip -o "$RUNNER_TEMP/source.zip"
-          python3 scripts/check_port.py "$RUNNER_TEMP/source.zip"
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/nicholasoxford/thomson-defect-rates/62e71f133a844bba9600972b2fc8668a68d15626/audit/Statements.lean -o "$RUNNER_TEMP/Statements.lean"
+          python3 scripts/check_port.py "$RUNNER_TEMP/source.zip" "$RUNNER_TEMP/Statements.lean"
   palomar:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
