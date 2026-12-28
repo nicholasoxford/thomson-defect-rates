@@ -1,6 +1,6 @@
 # Defect rates and the Coulomb energy remainder on the sphere
 
-**Nicholas Oxford** · Lean 4.35.0 · [Version 1.0.0](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25703556](https://doi.org/10.5281/zenodo.25703556) · Independent mathematical review invited
+**[Nicholas Oxford](https://orcid.org/0009-0002-1234-468X)** · [Hexagon preprint](https://hexagonmath.org/2612.10339v1) · Lean 4.35.0 · [Version 1.0.0](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25703556](https://doi.org/10.5281/zenodo.25703556) · Independent mathematical review invited
 
 How many points in a minimum-energy configuration of $N$ charges on the unit sphere fail to have a regular hexagonal neighborhood? The answer depends on how much error is allowed. This project studies the **Coulomb case** of [Dave Goel's Open Question 7.1, version 3](https://github.com/david44hello/paper_spherical-crystallization/blob/b2aed0b90d99f62d61a4859663d0321983a40e01/paper/spherical_crystallization_v3.tex#L718-L720).
 

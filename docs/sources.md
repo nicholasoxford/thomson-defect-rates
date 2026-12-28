@@ -47,6 +47,10 @@ The original [upstream license](../lean/Upstream-LICENSE), [Apache 2.0 text](../
 
 ## How to cite this release
 
-Nicholas Oxford (2026). *Defect rates and the Coulomb energy remainder on the sphere* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25703556](https://doi.org/10.5281/zenodo.25703556)
+**Paper.** [Nicholas Oxford](https://orcid.org/0009-0002-1234-468X) (2026). *Defect rates and the Coulomb energy remainder on the sphere*. Hexagon preprint [hexagon:2612.10339v1](https://hexagonmath.org/2612.10339v1). [PDF](https://hexagonmath.org/pdf/2612.10339v1) · [BibTeX](https://hexagonmath.org/api/bibtex/2612.10339v1).
+
+The [Hexagon source ZIP](https://hexagonmath.org/src/2612.10339v1) contains `main.tex`, byte-identical to [the release source](https://github.com/nicholasoxford/thomson-defect-rates/blob/v1.0.0/paper/defect-rates.tex). Hexagon compiled its own PDF and added the preprint identifier. The public record discloses that AI generated most of the text and a human checked and understood some parts.
+
+**Lean formalization and verification archive.** Nicholas Oxford (2026). *Defect rates and the Coulomb energy remainder on the sphere* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25703556](https://doi.org/10.5281/zenodo.25703556)
 
 This version corresponds to [commit 62e71f1](https://github.com/nicholasoxford/thomson-defect-rates/tree/62e71f133a844bba9600972b2fc8668a68d15626) and the [GitHub release](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0). The [all-versions DOI](https://doi.org/10.5281/zenodo.25703555) identifies the project across versions. The version DOI was assigned after the snapshot was frozen and appears in the [current citation metadata](../CITATION.cff). Goel’s DOI above is for his separate work.

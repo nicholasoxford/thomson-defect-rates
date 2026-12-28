@@ -11,6 +11,7 @@ url: "https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0
 authors:
   - family-names: Oxford
     given-names: Nicholas
+    orcid: "https://orcid.org/0009-0002-1234-468X"
 repository-code: "https://github.com/nicholasoxford/thomson-defect-rates"
 abstract: >-
   Lean 4 sources for fixed and vanishing tolerance defect counts, an
@@ -23,6 +24,16 @@ keywords:
   - Lean 4
   - Coulomb energy
 references:
+  - type: article
+    status: preprint
+    authors:
+      - family-names: Oxford
+        given-names: Nicholas
+        orcid: "https://orcid.org/0009-0002-1234-468X"
+    title: "Defect rates and the Coulomb energy remainder on the sphere"
+    year: 2026
+    url: "https://hexagonmath.org/2612.10339v1"
+    license: CC-BY-4.0
   - type: article
     authors:
       - family-names: Goel
