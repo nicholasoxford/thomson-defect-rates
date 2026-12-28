@@ -1,6 +1,6 @@
 # Defect rates and the Coulomb energy remainder on the sphere
 
-**Nicholas Oxford** · Lean 4.35.0 · Research formalization under review
+**Nicholas Oxford** · Lean 4.35.0 · [Version 1.0.0](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0) · Independent mathematical review invited
 
 How many points in a minimum-energy configuration of $N$ charges on the unit sphere fail to have a regular hexagonal neighborhood? The answer depends on how much error is allowed. This project studies the **Coulomb case** of [Dave Goel's Open Question 7.1, version 3](https://github.com/david44hello/paper_spherical-crystallization/blob/b2aed0b90d99f62d61a4859663d0321983a40e01/paper/spherical_crystallization_v3.tex#L718-L720).
 
@@ -36,4 +36,4 @@ JOBS=2 bash scripts/verify.sh   # Full build, axiom checks, replay and statement
 
 The [archive](archive/) contains the exact original files. [lean/](lean/) expands the ZIP without changes and adds the Lake lockfile. The original README and logs describe the state at capture, including earlier provisional language. The two workflows distinguish [source integrity](https://github.com/nicholasoxford/thomson-defect-rates/actions/workflows/check.yml) from [full Lean verification](https://github.com/nicholasoxford/thomson-defect-rates/actions/workflows/lean.yml).
 
-The 227 files from Goel v3 include adapted OpenAI triangular-lattice certificate sources. See the retained [license](lean/Upstream-LICENSE), [Apache 2.0 text](lean/Upstream-LICENSE-APACHE) and [notice](lean/Upstream-NOTICE). No additional license is granted here for original material. Cite the exact revision using [CITATION.cff](CITATION.cff).
+The 227 files from Goel v3 include adapted OpenAI triangular-lattice certificate sources. See the retained [license](lean/Upstream-LICENSE), [Apache 2.0 text](lean/Upstream-LICENSE-APACHE) and [notice](lean/Upstream-NOTICE). Oxford’s code and repository documentation are licensed under [Apache 2.0](LICENSE). The [paper](paper/LICENSE.md) is licensed under CC BY 4.0. See [NOTICE](NOTICE) and cite the version or commit using [CITATION.cff](CITATION.cff).

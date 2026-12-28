@@ -43,6 +43,6 @@ The bundled census and replay tools acknowledge their adaptation from [LeanCheck
 
 ## Attribution and reuse
 
-The original [upstream license](../lean/Upstream-LICENSE), [Apache 2.0 text](../lean/Upstream-LICENSE-APACHE), [notice](../lean/Upstream-NOTICE), source headers and [upstream digests](../lean/Upstream-SHA256.txt) are preserved. Paths in the upstream notice refer to Goel's distribution, which includes additional material outside this subset. Goel's manuscript and figures have separate terms and are linked here. No license has been selected for the new work. Upstream licenses continue to apply to their respective components.
+The original [upstream license](../lean/Upstream-LICENSE), [Apache 2.0 text](../lean/Upstream-LICENSE-APACHE), [notice](../lean/Upstream-NOTICE), source headers and [upstream digests](../lean/Upstream-SHA256.txt) are preserved. Paths in the upstream notice refer to Goel's distribution, which includes additional material outside this subset. Goel's manuscript and figures have separate terms and are linked here. Nicholas Oxford’s code, verification scripts and documentation are licensed under [Apache 2.0](../LICENSE). The [paper and TeX source](../paper/LICENSE.md) are available under CC BY 4.0. See [NOTICE](../NOTICE). All upstream components retain their licenses.
 
-Use [CITATION.cff](../CITATION.cff) with the Git commit actually examined. No DOI or formal publication is asserted for this repository.
+Cite the [versioned source release](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0) or the Git commit examined using [CITATION.cff](../CITATION.cff). The DOI for Goel’s source in this file and in the citation metadata refers only to that source.

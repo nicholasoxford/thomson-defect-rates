@@ -1,0 +1,15 @@
+Defect rates and the Coulomb energy remainder on the sphere
+Nicholas Oxford, 2026
+
+OpenAI's ChatGPT contributed extensively to the mathematical arguments and
+Lean implementation. Codex prepared the additional audit and exposition.
+
+The Apache License, Version 2.0 applies to Oxford's contributions to the
+formalization, verification software and repository documentation, including
+the corresponding material preserved in the source archive. The paper in
+paper/ is licensed separately under CC BY 4.0, as stated in that directory.
+
+The distribution includes Lean sources by Dave Goel, including his adaptation
+of OpenAI's triangular-lattice certificate. See lean/Upstream-NOTICE for the
+original attributions and docs/sources.md for the specific files included.
+Upstream copyright and license terms remain in force.

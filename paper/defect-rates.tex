@@ -9,7 +9,7 @@
 \definecolor{muted}{HTML}{485660}
 \usepackage[unicode,colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,
   pdftitle={Defect rates and the Coulomb energy remainder on the sphere},
-  pdfauthor={Nicholas Oxford},pdfsubject={A guide to a Lean formalization for review}]{hyperref}
+  pdfauthor={Nicholas Oxford},pdfsubject={Coulomb minimizers and hexagonal neighborhoods, with Lean proofs}]{hyperref}
 \input{glyphtounicode}
 \pdfgentounicode=1
 \pdfinfoomitdate=1
@@ -17,11 +17,11 @@
 \pagestyle{fancy}\fancyhf{}
 \lhead{\small\color{muted}\scshape Coulomb minimizers on the sphere}
 \rhead{\small\color{muted}Nicholas Oxford}
-\lfoot{\small\color{muted}Mathematical review note \enspace$\cdot$\enspace December 2026}
+\lfoot{\small\color{muted}Version 1.0.0 \enspace$\cdot$\enspace December 2026 \enspace$\cdot$\enspace \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
 \rfoot{\small\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
 \newcommand{\repo}{https://github.com/nicholasoxford/thomson-defect-rates}
-\newcommand{\snapshot}{8da903519abf687926802f7ecd14e0c6292cb88b}
+\newcommand{\snapshot}{v1.0.0}
 \newcommand{\file}[2]{\href{\repo/blob/\snapshot/lean/proof/#1.lean}{#2}}
 \newcommand{\goel}{https://github.com/david44hello/paper_spherical-crystallization/blob/b2aed0b90d99f62d61a4859663d0321983a40e01}
 \newcommand{\R}{\mathbb R}
@@ -38,7 +38,7 @@
 \setlength{\emergencystretch}{1.5em}
 \raggedbottom
 \begin{document}
-{\color{link}\small\scshape A guide to the Lean formalization \hfill For independent review}\par
+{\color{link}\small\scshape Geometric analysis \hfill \href{\repo/releases/tag/v1.0.0}{Lean formalization and verification files}}\par
 \vspace{5pt}
 {\LARGE\bfseries Defect rates and the Coulomb energy\\[2pt] remainder on the sphere\par}
 \vspace{4pt}
@@ -94,7 +94,7 @@ Conversely choose fixed tolerances $t_j\downarrow0$ in the range of Theorem~1. F
  \KG(x,t_j)\le B_{t_j}\sqrt N\le b_N,\qquad
  B_{t_j}/\sqrt N < 1/j.
 \]
-Choose the $N_j$ strictly increasing. Use $t_j$ on $[N_j,N_{j+1})$ and exempt precisely the failures. Exempt all sites for the finitely many earlier sizes. This gives a witness. The corresponding diagonal argument for the two cyclic counts yields one nonincreasing positive schedule, independent of the minimizer, with both exceptional fractions uniformly tending to zero.
+Choose the $N_j$ strictly increasing. Use $t_j$ on $[N_j,N_{j+1})$ and exempt precisely the failures. Exempt all sites for the finitely many earlier sizes. This gives a witness. For the two cyclic counts the same construction, with a common upper constant at each step, gives a nonincreasing positive schedule independent of the minimizer. Both exceptional fractions then tend uniformly to zero.
 \end{proof}
 
 Thus even a very large fixed multiple of $\sqrt N$ fails for uniform vanishing error. An allowance of $\sqrt N\log(N+1)$ works for \emph{some} shrinking schedule. The upper bound need not apply to a prescribed schedule. This reconciles the two answers to the question about square-root growth.
@@ -153,7 +153,7 @@ For sufficiently large $N$ and small fixed tolerance, a cyclic chord witness tra
 
 \newpage
 \section*{4.\quad Where to check the proof}
-The links below point to a fixed source revision~\cite{oxford}. The deductions on page~3 leave the main analytic and geometric work to the Lean development. This note is a guide to that work.
+The three estimates on page~3 have machine-checked proofs in the accompanying Lean development~\cite{oxford}. Here we identify the arguments and their dependencies.
 
 \textbf{Energy penalty (1).} The \file{AtomicImportedProof}{interpolation profile} combines a Gaussian Fourier pair, lattice contact, a quantitative margin and an envelope. It uses Goel's adaptation of the OpenAI triangular certificate~\cite{openai}. The proof \file{AtomicImportedProof}{subtracts the origin} to match $\theta$. The \file{AbelSolution}{inverse transform} and \file{AtomicLower}{spherical comparison} give the penalty. The lower estimate for arbitrary configurations alone is insufficient for the sign of the linear remainder.
 
@@ -161,7 +161,7 @@ The links below point to a fixed source revision~\cite{oxford}. The deductions o
 
 \textbf{Obstruction (3).} The \file{GeoGreenHalf}{planar pair bound} controls squared distance distortion using the signed area and speeds. The sign excludes folding. The \file{GeoAssemble}{field construction} gives a field at each scale before choosing any qualifying circle. The \file{GoelCollar}{period constraint} involves a multiple of $\pi/3$ and the spherical curvature term. The integer may vary with the circle. The \file{StrainBridge}{shell argument} converts this into the product estimate (3).
 
-\textbf{Statement audit.} In \file{ThomsonConclusion}{ThomsonConclusion}, the closed declaration \texttt{Thomson.Email.Verified.all\_rates} applies the reduction to the constructed charts and collar input. The Gaussian profile has already been supplied. \file{GoelLink}{GoelLink} identifies ordered energy at exponent one. \file{GoelWitness}{The witness equivalence} holds by definitional equality with Goel's predicate. The \href{\repo/blob/\snapshot/audit/Statements.lean}{downstream checks} display Theorem~2 without the bundled predicate. See the \href{\repo/blob/main/docs/verification.md}{reproduction instructions} and \href{\repo/blob/main/docs/reproduction.md}{run record}.
+\textbf{Statement audit.} In \file{ThomsonConclusion}{ThomsonConclusion}, the closed declaration \texttt{Thomson.Email.Verified.all\_rates} applies the reduction to the constructed charts and collar input. The Gaussian profile has already been supplied. \file{GoelLink}{GoelLink} identifies ordered energy at exponent one. \file{GoelWitness}{The witness equivalence} holds by definitional equality with Goel's predicate. The \href{\repo/blob/\snapshot/audit/Statements.lean}{statement checks} expand Theorem~2. A \href{\repo/blob/\snapshot/audit/Compatibility.lean}{second check} proves it in Goel's types. See the \href{\repo/blob/\snapshot/docs/verification.md}{reproduction instructions} and \href{\repo/blob/\snapshot/docs/reproduction.md}{run record}.
 
 \textbf{Earlier work.} In the Coulomb case, the two-term expansion conjectured by Brauchart, Hardin and Saff~\cite{bhs} has an $o(N^{3/2})$ error. Kitamura~\cite{kit} gives a Lean proof in this regime. Theorem~3 concerns the sign and size of the remainder after these two terms. Neither its order bound nor the defect counts imply a limiting third coefficient.
 
@@ -171,7 +171,7 @@ The links below point to a fixed source revision~\cite{oxford}. The deductions o
 \begin{thebibliography}{9}\setlength{\itemsep}{2pt}
 \bibitem{goel} D. Goel, \href{https://doi.org/10.5281/zenodo.25586793}{\emph{Gruber's Hexagonal Conjecture Holds on Spheres and Fails on Disks}}, v3 (2026), Eq.~(1.2) and Open Question~7.1. \href{\goel/lean/SphericalCrystallization/Defs.lean}{Lean definitions}.
 \bibitem{openai} OpenAI, \emph{An atomic certificate for triangular-lattice universal optimality} (2026). \href{https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/Analysis/Triangular}{Source} and \href{\repo/blob/\snapshot/lean/Upstream-NOTICE}{adaptation notice}.
-\bibitem{oxford} N. Oxford, \emph{Defect rates and the Coulomb energy remainder on the sphere}, \href{\repo/tree/\snapshot}{Lean source revision \texttt{8da9035}} (2026). \url{https://github.com/nicholasoxford/thomson-defect-rates}.
+\bibitem{oxford} N. Oxford, \emph{Defect rates and the Coulomb energy remainder on the sphere}, \href{\repo/tree/\snapshot}{Lean formalization v1.0.0} (2026). \url{https://github.com/nicholasoxford/thomson-defect-rates}.
 \bibitem{bhs} J. S. Brauchart, D. P. Hardin and E. B. Saff, \href{https://arxiv.org/abs/1202.4037}{\emph{The next-order term for optimal Riesz and logarithmic energy asymptotics on the sphere}} (2012), Conjecture 3.
 \bibitem{kit} K. Kitamura, \href{https://github.com/KitaKen1/riesz-energy-spheres}{\emph{Next-order Riesz and logarithmic energy on spheres of dimensions 2, 8 and 24}} (2026).
 \end{thebibliography}

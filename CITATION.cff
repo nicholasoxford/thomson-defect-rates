@@ -1,7 +1,11 @@
 cff-version: 1.2.0
-message: "Cite the exact Git revision used. This is a research formalization under review, developed with extensive assistance from OpenAI's ChatGPT."
+message: "Cite the software version or exact Git revision used. Developed with extensive assistance from OpenAI's ChatGPT. The accompanying paper is separately licensed CC BY 4.0."
 title: "Defect rates and the Coulomb energy remainder on the sphere"
 type: software
+version: "1.0.0"
+date-released: 2026-12-28
+license: Apache-2.0
+url: "https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0"
 authors:
   - family-names: Oxford
     given-names: Nicholas
