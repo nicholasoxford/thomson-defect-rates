@@ -45,4 +45,8 @@ The bundled census and replay tools acknowledge their adaptation from [LeanCheck
 
 The original [upstream license](../lean/Upstream-LICENSE), [Apache 2.0 text](../lean/Upstream-LICENSE-APACHE), [notice](../lean/Upstream-NOTICE), source headers and [upstream digests](../lean/Upstream-SHA256.txt) are preserved. Paths in the upstream notice refer to Goel's distribution, which includes additional material outside this subset. Goel's manuscript and figures have separate terms and are linked here. Nicholas Oxford’s code, verification scripts and documentation are licensed under [Apache 2.0](../LICENSE). The [paper and TeX source](../paper/LICENSE.md) are available under CC BY 4.0. See [NOTICE](../NOTICE). All upstream components retain their licenses.
 
-Cite the [versioned source release](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0) or the Git commit examined using [CITATION.cff](../CITATION.cff). The DOI for Goel’s source in this file and in the citation metadata refers only to that source.
+## How to cite this release
+
+Nicholas Oxford (2026). *Defect rates and the Coulomb energy remainder on the sphere* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25703556](https://doi.org/10.5281/zenodo.25703556)
+
+This version corresponds to [commit 62e71f1](https://github.com/nicholasoxford/thomson-defect-rates/tree/62e71f133a844bba9600972b2fc8668a68d15626) and the [GitHub release](https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0). The [all-versions DOI](https://doi.org/10.5281/zenodo.25703555) identifies the project across versions. The version DOI was assigned after the snapshot was frozen and appears in the [current citation metadata](../CITATION.cff). Goel’s DOI above is for his separate work.

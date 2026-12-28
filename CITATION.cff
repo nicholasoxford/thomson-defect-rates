@@ -3,6 +3,8 @@ message: "Cite the software version or exact Git revision used. Developed with e
 title: "Defect rates and the Coulomb energy remainder on the sphere"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25703556"
+commit: "62e71f133a844bba9600972b2fc8668a68d15626"
 date-released: 2026-12-28
 license: Apache-2.0
 url: "https://github.com/nicholasoxford/thomson-defect-rates/releases/tag/v1.0.0"
