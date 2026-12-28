@@ -58,6 +58,26 @@ The [combined diagnostic and axiom output](../evidence/macos-reports.log) includ
 * The [printed types](../evidence/nanoda-macos.log#L25-L113) omit proof bodies by design. An underscore in this diagnostic output is a display convention. Nanoda checked the exported terms and the driver required all seven names in the output. Only the [three permitted axioms](../evidence/nanoda-macos.log#L115-L122) were reported.
 * This is a separate checker for the exported dependency closure. Its count includes library and associated declarations. It has a different scope from the direct reference walk and the project-only census. The result depends on faithful export and correct identification of the propositions. It supplies no human review of that identification.
 
+## Palomar mechanical preflight
+
+[GitHub Actions run 52223425044](https://github.com/nicholasoxford/thomson-defect-rates/actions/runs/52223425044) passed on 28 December 2026 UTC in **1 h 33 min 58 s** from queue to completion. This was a mechanical test of the [module port at ba31804](https://github.com/nicholasoxford/thomson-defect-rates/tree/ba318041de7b55eaab9882d5a373911e37a0c667) using the [pinned Palomar workflow](https://github.com/nicholasoxford/thomson-defect-rates/blob/ba318041de7b55eaab9882d5a373911e37a0c667/.github/workflows/palomar.yml). It establishes neither registry acceptance nor independent mathematical review.
+
+**What was compared.** The [six statements](https://github.com/nicholasoxford/thomson-defect-rates/blob/ba318041de7b55eaab9882d5a373911e37a0c667/Challenge.lean#L134) have fully specified definitions. Only their proofs are omitted in this standalone file, with six explicit `sorry` markers. The [solution](https://github.com/nicholasoxford/thomson-defect-rates/blob/ba318041de7b55eaab9882d5a373911e37a0c667/Solution.lean) does not import it. The solution uses a separately compiled [copy of the definitions](https://github.com/nicholasoxford/thomson-defect-rates/blob/ba318041de7b55eaab9882d5a373911e37a0c667/RegistryDefinitions.lean) and applies the [six released theorems](https://github.com/nicholasoxford/thomson-defect-rates/blob/ba318041de7b55eaab9882d5a373911e37a0c667/Verified.lean) directly. This requires definitional equality. The arrangement keeps compiler-generated names for auxiliary numeral proofs consistent across the two exports. There are no definition holes. Only `propext`, `Classical.choice` and `Quot.sound` are permitted.
+
+**Source comparison.** The [port check](https://github.com/nicholasoxford/thomson-defect-rates/blob/ba318041de7b55eaab9882d5a373911e37a0c667/scripts/check_port.py) matched all 732 proof modules to the digest-pinned archive. Of these, 234 match byte for byte and 498 have module header, visibility or import changes. It also matched the six proved declarations verbatim to [the released client](https://github.com/nicholasoxford/thomson-defect-rates/blob/v1.0.0/audit/Statements.lean). The [branch instructions](https://github.com/nicholasoxford/thomson-defect-rates/blob/ba318041de7b55eaab9882d5a373911e37a0c667/README.md#reproduce) give the commands to repeat both checks.
+
+| Phase | Elapsed seconds | Peak memory (GiB) |
+| --- | ---: | ---: |
+| Build solution | 1,843.312 | 9.48 |
+| Export solution | 63.115 | 5.80 |
+| Compare statements and run the Lean kernel | 2,109.550 | 3.85 |
+| con-ron | 599.718 | 3.75 |
+| NanoDa | 763.482 | 8.77 |
+
+These are selected phases from the `palomar-standard-v1` report. They exclude setup and workflow overhead. The Lean kernel accepted the solution. con-ron accepted 80,888 declarations on its first attempt and NanoDa also accepted the export. The seven-root Apple silicon check above used a different set of entry points. Declaration counts from the two exports should be read separately.
+
+The Actions artifact `mechanical-report-preflight001` contains `mechanical-report.json` with SHA-256 `5e3f0abea93fbec3df8fe91ef5596719e2dd2c46526b4bed2813143a0dd30f6e`. GitHub limits artifact retention. Repeating the workflow creates a new report with its own timestamps and digest.
+
 ## Evidence supplied in the ZIP
 
 The [archived logs](../lean/checks/) report 21,727 distinct safe names, 85 repetitions and 14 compiler-generated partial recursion helpers. The replayed profile and upper groups report 18,877 and 8,556 declarations respectively. The 316 shared modules make the counts nonadditive. The log labelled `aggregate.log` describes the 552-module profile group. It does not document a single clean build of the whole archive. The [historical README](../lean/README.md) explicitly identifies that limitation.

@@ -6,6 +6,8 @@ How many points in a minimum-energy configuration of $N$ charges on the unit sph
 
 **Verification.** A [clean Linux build and kernel replay](https://github.com/nicholasoxford/thomson-defect-rates/actions/runs/52053487245) passed in 58 minutes at [8da9035](https://github.com/nicholasoxford/thomson-defect-rates/tree/8da903519abf687926802f7ecd14e0c6292cb88b). All 732 modules compiled. All 48 proof reports and 14 downstream reports use only Lean's three standard axioms. A second build on Apple silicon reproduced the reports. [Nanoda](evidence/nanoda-macos.log#L115-L124) accepted 83,284 exported declarations covering all six endpoints and the existence theorem. See the [measurements and limitations](docs/reproduction.md) and [Linux transcript](evidence/linux-8da9035.log).
 
+**Statement comparison.** On a [separate module port](docs/reproduction.md#palomar-mechanical-preflight), Lean checked all six results against a standalone specification. The Lean kernel, con-ron and NanoDa accepted the exported solution. The [original statements](audit/Statements.lean) and archive are unchanged.
+
 **Research status.** Independent mathematical review is invited. No priority claim is made. OpenAI's ChatGPT contributed extensively to developing the mathematics, finding proof strategies, writing Lean proofs and checking them. Codex prepared this repository and its additional audit tools.
 
 [Four-page note (PDF)](paper/defect-rates.pdf) · [Mathematical guide](docs/mathematics.md) · [Claim audit](docs/audit.md) · [Verification results](docs/reproduction.md) · [Open questions](docs/open-questions.md) · [Attribution](docs/sources.md)
