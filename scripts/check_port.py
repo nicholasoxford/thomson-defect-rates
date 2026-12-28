@@ -9,14 +9,19 @@ DIGEST = '1ef15196cd711b194600fa4fd82217ff4eb88c2f04336eb50661287e2ebd202e'
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def convert(data):
+def convert(data, filename):
     if re.search(rb'^module[ \t]*$', data, re.M):
         return data
     imports = list(re.finditer(rb'^import .+$', data, re.M))
     if not imports:
         raise ValueError("missing imports")
     start = data[:imports[-1].end()]
-    return (b'module\n\n' + re.sub(rb'^import ', b'public import ', start, flags=re.M)
+    extra = b''
+    if filename == 'GeoGreenDisk.lean':
+        # Previously available only through transitive private imports.
+        extra = (b'public import Mathlib.Analysis.Calculus.Deriv.Pow\n'
+                 b'public import Mathlib.Analysis.Calculus.MeanValue\n')
+    return (b'module\n\n' + extra + re.sub(rb'^import ', b'public import ', start, flags=re.M)
             + b'\n\n@[expose] public section' + data[len(start):])
 
 
@@ -33,7 +38,7 @@ def check(archive):
             p = ROOT / 'Proof' / name.split('proof/', 1)[1]
             files.add(p)
             current = p.read_bytes()
-            if convert(original) != current:
+            if convert(original, p.name) != current:
                 raise ValueError(f'Unexpected change to {p.name}')
             changed += current != original
     if len(files) != 732 or files != set((ROOT / 'Proof').rglob('*.lean')):

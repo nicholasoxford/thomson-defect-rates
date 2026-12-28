@@ -15,6 +15,9 @@ leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
 [[lean_lib]]
 name = "ThomsonPort"
 srcDir = "Proof"
+# Legacy exposed definitions refer to module-private helpers. Export those
+# dependencies using Lean's module migration option, keeping warnings enabled.
+leanOptions = { backward.privateInPublic = true }
 roots = [
   "AbelArcOrigin",
   "AbelBeta",

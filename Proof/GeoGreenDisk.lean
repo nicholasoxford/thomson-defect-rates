@@ -1,5 +1,7 @@
 module
 
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Analysis.Calculus.MeanValue
 public import GeoGreen
 public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 

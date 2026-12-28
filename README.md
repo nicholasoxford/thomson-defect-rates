@@ -29,7 +29,7 @@ lake build Challenge Solution
 lake comparator --config comparator.json
 ```
 
-The port check verifies the archive digest and compares every proof file byte by byte after adding only the module header, public imports and the exposed public section to 498 legacy files. The remaining 234 files already use modules. The [verification record](https://github.com/nicholasoxford/thomson-defect-rates/blob/v1.0.0/docs/reproduction.md) describes the original tree. Results for this branch must be checked separately at its exact commit.
+The port check verifies the archive digest and compares every proof file byte by byte after converting the module headers, public imports and exposed public sections of 498 legacy files. `GeoGreenDisk` imports the derivative power rules and mean value theorem explicitly because the module system hides those transitive imports. The `ThomsonPort` library uses Lean’s `backward.privateInPublic` migration option so exposed definitions can still use their existing private helpers. Warnings remain enabled. The Challenge uses neither this option nor any project imports. The remaining 234 files already use modules. The [verification record](https://github.com/nicholasoxford/thomson-defect-rates/blob/v1.0.0/docs/reproduction.md) describes the original tree. Results for this branch must be checked separately at its exact commit.
 
 Nicholas Oxford directed the research. OpenAI's ChatGPT contributed extensively to developing the mathematics, devising arguments and writing and testing Lean proofs. OpenAI Codex prepared the additional checks, technical exposition and module conversion. This is an AI-assisted research contribution awaiting independent mathematical review. No endorsement by any cited author is implied.
 
